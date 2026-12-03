@@ -534,6 +534,7 @@ Partial Class FUtama
         Me.RibbonControl1.ExpandCollapseItem.Id = 0
         Me.RibbonControl1.Items.AddRange(New DevExpress.XtraBars.BarItem() {Me.RibbonControl1.ExpandCollapseItem, Me.BBICust, Me.BBIKota, Me.BBIProp, Me.BBISal, Me.BBISupp, Me.BBIJnsCust, Me.BBIJnsPot, Me.BBIBank, Me.BBIMPeriod, Me.BBITipeDoc, Me.BBIFtBB, Me.BBIJualL2, Me.BBIRtrPenjBB, Me.BBISJKBB, Me.BBISOBB, Me.BBIBOMAsli, Me.BBIBPB, Me.BBIRPB, Me.BBITrBB, Me.BBIDPPBB, Me.BBIOpBB, Me.BBIAdjBB, Me.BBIUsers, Me.BBIHakAkses, Me.BBIMenu, Me.BBISalBB, Me.BBISalBJ, Me.BBISalPiutCust, Me.BBISalHutSupp, Me.BBIPerusahaan, Me.BBIKoneksi, Me.BBIUbahPass, Me.BBIGudang, Me.BBIKodeDoc, Me.BBICurrency, Me.BBIRtrBB, Me.BBISJMBB, Me.BBILapSupp, Me.BBIPosisi, Me.BBISetPeriod, Me.BSIVersi, Me.BSIInfo, Me.BSIUser, Me.BSITanggal, Me.BSIServer, Me.BSIDB, Me.BarSubItem44, Me.BBIKSBB, Me.BBIKSBBNom, Me.BBIPersBB, Me.BBIPersBBNom, Me.BBIPersenSAkhBB, Me.BBISAkhBulan, Me.BBIRekalBB, Me.BBIRekPPnPO, Me.BBITagihBB, Me.BBIArusBB, Me.BBIRekPakaiBB, Me.BBIRekTrmBB, Me.BBIRtrTagihBB, Me.BBIBkPemb, Me.BBITransBal, Me.BBIKrtHutSupp, Me.BBIMtdBayar, Me.BBIBayarHut, Me.BBIBankAcc, Me.BBIArusHut, Me.BBIRekRtrBB, Me.BBIRekDPPPenj, Me.BBIOmsPnd, Me.BarSubItem1, Me.BBIBahan, Me.BBIJenis, Me.BarSubItem2, Me.BBIBJCr, Me.BBIBJJO, Me.BBIBJOwn, Me.BarSubItem3, Me.BBIUbahHargaCr, Me.BBIUbahHargaJO, Me.BBIUbahHargaOwn, Me.BarSubItem4, Me.BBIPromoCr, Me.BBIPromoJO, Me.BBIPromoOwn, Me.BarSubItem6, Me.BBIConvCr, Me.BBIConvJO, Me.BBIConvOwn, Me.BarSubItem7, Me.BBITrArtCr, Me.BBITrArtJO, Me.BBITrArtOwn, Me.BarSubItem8, Me.BBIFtCr, Me.BBIFtJO, Me.BBIFtOwn, Me.BarSubItem9, Me.BBIRtrBJCr, Me.BBIRtrBJJO, Me.BBIRtrBJOwn, Me.BarSubItem10, Me.BBIDOCr, Me.BBIDOJO, Me.BBIDOOwn, Me.BarSubItem11, Me.BBIPOCr, Me.BBIPOJO, Me.BBIPOOwn, Me.BarSubItem12, Me.BBIBSTBCr, Me.BBIBSTBJO, Me.BBIBSTBOwn, Me.BarSubItem13, Me.BBITrmBJCr, Me.BBITrmBJJO, Me.BBITrmBJOwn, Me.BarSubItem14, Me.BBIDPPCr, Me.BBIDPPJO, Me.BBIDPPOwn, Me.BarSubItem15, Me.BBIOpBJCr, Me.BBIOpBJJO, Me.BBIOpBJOwn, Me.BarSubItem16, Me.BBIAdjBJCr, Me.BBIAdjBJJO, Me.BBIAdjBJOwn, Me.BarSubItem17, Me.BBICashCr, Me.BBICashJO, Me.BBICashOwn, Me.BarSubItem18, Me.BBIBGCr, Me.BBIBGJO, Me.BBIBGOwn, Me.BarSubItem19, Me.BBIByrPiutCr, Me.BBIByrPiutJO, Me.BBIByrPiutOwn, Me.BBISpec, Me.BBIModel, Me.BBISampReq, Me.BarSubItem5, Me.BBIBrgAss, Me.BBIBrgSat, Me.BBIBrgWrn, Me.BBIBrgJns, Me.BBIBrgKat, Me.BBIBrgMerk, Me.BBIDivisi, Me.BBIKomp, Me.BBIStyle, Me.BarSubItem20, Me.BBILapBrgCr, Me.BBILapBrgJO, Me.BBILapBrgOwn, Me.BarSubItem21, Me.BBILapCustCr, Me.BBILapCustJO, Me.BBILapCustOwn, Me.BarSubItem22, Me.BBIArusBJCr, Me.BBIArusBJJO, Me.BBIArusBJOwn, Me.BarSubItem23, Me.BBIKSBJCr, Me.BBIKSBJJO, Me.BBIKSBJOwn, Me.BarSubItem46, Me.BBIStokCr, Me.BBIStokJO, Me.BBIStokOwn, Me.BarSubItem24, Me.BBIStokHargaCr, Me.BBIStokHargaJO, Me.BBIStokHargaOwn, Me.BarSubItem25, Me.BBIRekTrmBJCr, Me.BBIRekTrmBJJO, Me.BBIRekTrmBJOwn, Me.BarSubItem26, Me.BBIRekTransBJCr, Me.BBIRekTransBJJO, Me.BBIRekTransBJOwn, Me.BarSubItem27, Me.BBITrFtCr, Me.BBITrFtJO, Me.BBITrFtOwn, Me.BarSubItem28, Me.BBIBkPenjCr, Me.BBIBkPenjJO, Me.BBIBkPenjOwn, Me.BarSubItem29, Me.BBIOmsBlCr, Me.BBIOmsBlJO, Me.BBIOmsBlOwn, Me.BarSubItem30, Me.BBIOmsThCr, Me.BBIOmsThJO, Me.BBIOmsThOwn, Me.BarSubItem31, Me.BBIOmsQtyArtCr, Me.BBIOmsQtyArtJO, Me.BBIOmsQtyArtOwn, Me.BarSubItem32, Me.BBIOmsLkpCr, Me.BBIOmsLkpJO, Me.BBIOmsLkpOwn, Me.BarSubItem33, Me.BBIOmsSlCr, Me.BBIOmsSlJO, Me.BBIOmsSlOwn, Me.BarSubItem34, Me.BBIOutsPOCr, Me.BBIOutsPOJO, Me.BBIOutsPOOwn, Me.BarSubItem35, Me.BBIKrtPiutCustCr, Me.BBIKrtPiutCustJO, Me.BBIKrtPiutCustOwn, Me.BarSubItem36, Me.BBISTDPPCr, Me.BBISTDPPJO, Me.BBISTDPPOwn, Me.BarSubItem37, Me.BBIRekDetByrCr, Me.BBIRekDetByrJO, Me.BBIRekDetByrOwn, Me.BarSubItem38, Me.BBIRekPiutAccCr, Me.BBIRekPiutAccJO, Me.BBIRekPiutAccOwn, Me.BarSubItem39, Me.BBIArusPiutCr, Me.BBIArusPiutJO, Me.BBIArusPiutOwn, Me.BarSubItem40, Me.BBIRekPPnPenjCr, Me.BBIRekPPnPenjJO, Me.BBIRekPPnPenjOwn, Me.BarSubItem41, Me.BBISisaPiutCr, Me.BBISisaPiutJO, Me.BBISisaPiutOwn, Me.BarSubItem42, Me.BBIRtrQtyArtCr, Me.BBIRtrQtyArtJO, Me.BBIRtrQtyArtOwn, Me.BBIRekSampReq, Me.BarSubItem43, Me.BBITopJualCr, Me.BBITopJualJO, Me.BBITopJualOwn, Me.BBISinkronData, Me.BBIBackup, Me.BBIRestore, Me.BBILogin, Me.BBILogout, Me.BBIBJPromosi, Me.BBIUbahHargaPromosi, Me.BBIBCTrmBB, Me.BBIBCPakaiBB, Me.BBIBCTrmBJ, Me.BBIBCJualBJ, Me.BBIBCMutBB, Me.BBIBCMutBJ, Me.BBIBCWaste, Me.BBIWaste, Me.BBITAG, Me.BBIRekBOM, Me.BBIBOMVsBPB, Me.BBIBOMVsLPB, Me.BarSubItem45, Me.BBIJRCr, Me.BBIJRJO, Me.BBIJROwn, Me.BBIBCSubkontrak, Me.BBIOmsBlGab, Me.BBIOmsThGab, Me.BarSubItem47, Me.BBIRekByrCr, Me.BBIRekByrJO, Me.BBIRekByrOwn, Me.BBIOpPromosi, Me.BBIAdjPromosi, Me.BBIRekDetPakaiBB, Me.BBIByrPiutSlg, Me.BBIJMHutang, Me.BBIStokHargaAll, Me.BBIBOMvsLPBvsBPB, Me.BarSubItem48, Me.BBIJMCr, Me.BBIJMJO, Me.BBIJMOwn, Me.BBIRekPOCr, Me.BBIRekPOJO, Me.BBIRekPOOwn, Me.BBIBGL2, Me.BBICashL2, Me.BBIJML2, Me.BBIByrPiutL2, Me.BBIOmsLkpL2, Me.BBIArusPiutL2, Me.BBIRekDetByrL2, Me.BBIKrtPiutCustL2, Me.BBIUmurHut, Me.BarSubItem50, Me.BBIUmrPiutCr, Me.BBIUmrPiutJO, Me.BBIUmrPiutOwn, Me.BBIUmrPiutL2, Me.BBIBkPenjL2, Me.BarSubItem51, Me.BBIOutsPO, Me.BBIOutsPOHarga, Me.BBIArusPiutPnjBB, Me.BBIRekDetByrPnjBB, Me.BBIKrtPiutCustPnjBB, Me.BBIBGPnjBB, Me.BBICashPnjBB, Me.BBIJMPnjBB, Me.BBIByrPiutPnjBB, Me.BBIRekLPBBB, Me.BarSubItem49, Me.BBINewCustCr, Me.BBINewCustJO, Me.BBINewCustOwn, Me.BBIRekDetByrHut, Me.BarSubItem52, Me.BBIRekDetTrmBBQty, Me.BBIRekDetTrmBBQtyHarga, Me.BBIJadwalPO, Me.BarSubItem53, Me.BarSubItem54, Me.BarSubItem65, Me.BBIPOBBNS, Me.BBIPOBBStock, Me.BarSubItem55, Me.BBITrmBBNS, Me.BBITrmBBStock, Me.BBIKatTKL, Me.BBIHslProd, Me.BBIKatalogBB, Me.BBILOH, Me.BarSubItem56, Me.BBIHProdPerJam, Me.BBIHProdTarget, Me.BBIHProdTKL, Me.BBIReqProd, Me.BBIWIP, Me.BBITrmSR, Me.BarSubItem57, Me.BBIRekalBJ, Me.BarSubItem58, Me.BBISchPPIC, Me.BBISchProd2, Me.BBISchTool, Me.BarSubItem59, Me.BBISchAcc, Me.BBISchBott, Me.BBISchFin, Me.BBISchLeat, Me.BBISchSint, Me.BBILapProd, Me.BarSubItem60, Me.BBIPRTool, Me.BarSubItem61, Me.BBIMesin, Me.BBITooling, Me.BBIUmum, Me.BBISparepart, Me.BarSubItem62, Me.BarSubItem63, Me.BBIPOSpMNS, Me.BBIPOSpMStock, Me.BarSubItem64, Me.BBIPRSpMNS, Me.BBIPRSpMStock, Me.BarSubItem66, Me.BBIFtSpM, Me.BarSubItem67, Me.BBISOSpM, Me.BarSubItem68, Me.BarSubItem69, Me.BarSubItem70, Me.BBIRtrSpM, Me.BBIRtrPenjSpM, Me.BarSubItem71, Me.BarSubItem72, Me.BBISJKSpM, Me.BBISJMSpM, Me.BarSubItem73, Me.BBIBPSpM, Me.BarSubItem74, Me.BBIRPSpM, Me.BarSubItem75, Me.BarSubItem76, Me.BBITrmSpMNS, Me.BBITrmSpMStock, Me.BarSubItem77, Me.BBITrSpM, Me.BarSubItem78, Me.BBITAGSpM, Me.BarSubItem79, Me.BBILapQRBB, Me.BBILapQRSpM, Me.BBIReqT, Me.BarSubItem80, Me.BBIRekSpM, Me.BBILDetCCTek, Me.BarSubItem81, Me.BarSubItem82, Me.BBIMemo, Me.BBITrlGrd, Me.BBITrlPs, Me.BarSubItem83, Me.BBILRekCCTek, Me.BBIOutsSO, Me.BBILKetLate, Me.BBIScKB, Me.BarSubItem84, Me.BBIDPPSpM, Me.BBISchProd, Me.BarSubItem85, Me.BBIBOMstsPO, Me.BBIPOBlmSelesaiBOM, Me.BBISchPrSamp, Me.BBIRekImp, Me.BBIRtrJualL2, Me.BEIPB, Me.BBIArusPiutAll, Me.BBIUmrPiutPnjBhn, Me.BBIUmrPiutAll, Me.BBIStokAll, Me.BBIRekTransBB, Me.BarSubItem86, Me.BBIBOMTam, Me.BarButtonItem1, Me.BarSubItem87, Me.BarSubItem88, Me.BBIJam, Me.BBIProses, Me.BBIDisHslProd, Me.BBIHProdIn, Me.BBIProsKrj, Me.BarSubItem89, Me.BBILHslProdBOM, Me.BBILHslProdPros, Me.BarSubItem90, Me.BBIOutsSPK, Me.BBISPKBtlBlmAppMkt, Me.BBISPKBlmLns})
         Me.RibbonControl1.Location = New System.Drawing.Point(0, 0)
+        Me.RibbonControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.RibbonControl1.MaxItemId = 211
         Me.RibbonControl1.Name = "RibbonControl1"
         Me.RibbonControl1.Pages.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPage() {Me.RPMaster, Me.RPPembPenj, Me.RPProdTrm, Me.RPFinance, Me.RPBeaCukai, Me.RPLMaster, Me.RPLRekap, Me.RPLTrans, Me.RPLHutPiut, Me.RPSetting})
@@ -541,7 +542,7 @@ Partial Class FUtama
         Me.RibbonControl1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonControlStyle.Office2013
         Me.RibbonControl1.ShowExpandCollapseButton = DevExpress.Utils.DefaultBoolean.[True]
         Me.RibbonControl1.ShowToolbarCustomizeItem = False
-        Me.RibbonControl1.Size = New System.Drawing.Size(1376, 147)
+        Me.RibbonControl1.Size = New System.Drawing.Size(1605, 159)
         Me.RibbonControl1.StatusBar = Me.RibbonStatusBar1
         Me.RibbonControl1.Toolbar.ShowCustomizeItem = False
         Me.RibbonControl1.ToolbarLocation = DevExpress.XtraBars.Ribbon.RibbonQuickAccessToolbarLocation.Above
@@ -4687,10 +4688,11 @@ Partial Class FUtama
         Me.RibbonStatusBar1.ItemLinks.Add(Me.BSIPort)
         Me.RibbonStatusBar1.ItemLinks.Add(Me.BSIDB)
         Me.RibbonStatusBar1.ItemLinks.Add(Me.BEIPB)
-        Me.RibbonStatusBar1.Location = New System.Drawing.Point(0, 746)
+        Me.RibbonStatusBar1.Location = New System.Drawing.Point(0, 924)
+        Me.RibbonStatusBar1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.RibbonStatusBar1.Name = "RibbonStatusBar1"
         Me.RibbonStatusBar1.Ribbon = Me.RibbonControl1
-        Me.RibbonStatusBar1.Size = New System.Drawing.Size(1376, 27)
+        Me.RibbonStatusBar1.Size = New System.Drawing.Size(1605, 27)
         '
         'BSIPort
         '
@@ -4717,10 +4719,11 @@ Partial Class FUtama
         '
         Me.PictureEdit1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.PictureEdit1.EditValue = Global.KBIS.My.Resources.Resources.BG_GBPS
-        Me.PictureEdit1.Location = New System.Drawing.Point(0, 147)
+        Me.PictureEdit1.Location = New System.Drawing.Point(0, 159)
+        Me.PictureEdit1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.PictureEdit1.MenuManager = Me.RibbonControl1
         Me.PictureEdit1.Name = "PictureEdit1"
-        Me.PictureEdit1.Size = New System.Drawing.Size(1376, 599)
+        Me.PictureEdit1.Size = New System.Drawing.Size(1605, 765)
         Me.PictureEdit1.TabIndex = 3
         '
         'Timer1
@@ -4737,14 +4740,15 @@ Partial Class FUtama
         '
         'FUtama
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1376, 773)
+        Me.ClientSize = New System.Drawing.Size(1605, 951)
         Me.Controls.Add(Me.PictureEdit1)
         Me.Controls.Add(Me.RibbonStatusBar1)
         Me.Controls.Add(Me.RibbonControl1)
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.IsMdiContainer = True
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.Name = "FUtama"
         Me.Ribbon = Me.RibbonControl1
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen

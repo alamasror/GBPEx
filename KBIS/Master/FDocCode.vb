@@ -67,7 +67,7 @@ Public Class FDocCode
 
     Public Sub FillDt()
         Dim cmsl As SqlDataAdapter
-        cmsl = New SqlDataAdapter("Select CodeID,DC.Ket,DC.DocID,TD.Ket As TipeDok,FormDate,Pj,Gol,CabID,Manuall,DC.InsDate,DC.InsBy,DC.UpdDate, DC.UpdByFrom M_DocCode DC Inner Join M_TipeDoc TD On DC.DocID=TD.DocID", koneksi)
+        cmsl = New SqlDataAdapter("Select CodeID,DC.Ket,DC.DocID,TD.Ket As TipeDok,FormDate,Pj,Gol,CabID,Manuall,DC.InsDate,DC.InsBy,DC.UpdDate, DC.UpdBy From M_DocCode DC Inner Join M_TipeDoc TD On DC.DocID=TD.DocID", koneksi)
 
         cmsl.TableMappings.Add("Table", "M_DocCode")
         'DsMaster = New System.Data.DataSet
@@ -277,5 +277,9 @@ Public Class FDocCode
         If e.KeyChar = "'" Then
             e.Handled = True
         End If
+    End Sub
+
+    Private Sub BVTKodeDoc_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTKodeDoc_s.SelectedChanged
+
     End Sub
 End Class

@@ -2307,8 +2307,8 @@ Public Class FTagihanBB
             Me.TBPersenPPn.EditValue = 0
             Me.RBPPn.EditValue = "Non PPn"
 
-            XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            Exit Sub
+            'XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            'Exit Sub
         ElseIf Me.RBPPn.EditValue = "Exclude" Then
             Me.TBPersenPPn.Properties.ReadOnly = False
             Me.TBPersenPPn.EditValue = MainModule.PersenPPn
@@ -2881,4 +2881,11 @@ Public Class FTagihanBB
     End Sub
 
     
+    Private Sub BVTTagihan_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTTagihan_s.SelectedChanged
+
+    End Sub
+
+    Private Sub BVTTagihan_e_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTTagihan_e.SelectedChanged
+
+    End Sub
 End Class

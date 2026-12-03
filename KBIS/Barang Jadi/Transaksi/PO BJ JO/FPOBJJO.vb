@@ -1327,11 +1327,14 @@ Public Class FPOBJJO
                         Me.GridControl1.EmbeddedNavigator.Buttons.Remove.Enabled = False
                         Me.GridView1.Columns("Qty").OptionsColumn.AllowEdit = False
                         Me.GridView1.Columns("QtyPol").OptionsColumn.AllowEdit = False
+                        Me.GridView1.Columns("HarSat").OptionsColumn.AllowEdit = True
 
                     ElseIf Me.GridView1.GetRowCellValue(e.FocusedRowHandle, "JmlBOM") = 0 Then
                         Me.GridControl1.EmbeddedNavigator.Buttons.Remove.Enabled = True
                         Me.GridView1.Columns("Qty").OptionsColumn.AllowEdit = True
                         Me.GridView1.Columns("QtyPol").OptionsColumn.AllowEdit = True
+                        Me.GridView1.Columns("HarSat").OptionsColumn.AllowEdit = True
+
 
                     End If
                 End If
@@ -1342,10 +1345,10 @@ Public Class FPOBJJO
         If Me.RBPPn.EditValue = "Include" Then
             Me.TBPersenPPn.Properties.ReadOnly = True
             Me.TBPersenPPn.EditValue = 0
-            Me.RBPPn.EditValue = "Non PPn"
+            'Me.RBPPn.EditValue = "Non PPn"
 
-            XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            Exit Sub
+            'XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            'Exit Sub
         ElseIf Me.RBPPn.EditValue = "Exclude" Then
             Me.TBPersenPPn.Properties.ReadOnly = False
             Me.TBPersenPPn.EditValue = MainModule.PersenPPn
@@ -1391,4 +1394,11 @@ Public Class FPOBJJO
         HitPPn()
     End Sub
 
+    Private Sub BVTPO_e_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTPO_e.SelectedChanged
+
+    End Sub
+
+    Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
 End Class

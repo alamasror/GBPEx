@@ -685,12 +685,26 @@ Public Class FGiro
     End Sub
 
     Private Sub SLUCust_Leave(sender As Object, e As EventArgs) Handles SLUCust.Leave
+
+ Dim dt As New DataTable
+        Dim da As New SqlDataAdapter("Select Alamat From M_Cust Where CustID='" & SLUCust.EditValue & "'", koneksi)
+        da.Fill(dt)
+
+        If dt.Rows.Count > 0 Then
+            MAlamat.Text = dt.Rows(0)("Alamat").ToString()
+        Else
+            MAlamat.Text = ""
+        End If
+
+
         Dim i : For i = Me.GridView1.RowCount - 1 To 0 Step -1
             ReDim Preserve arrPar(arrPar.GetUpperBound(0) + 1)
             arrPar(arrPar.GetUpperBound(0)) = Me.GridView1.GetRowCellValue(i, "BGIDD")
 
             Me.GridView1.DeleteRow(i)
         Next
+
+
     End Sub
 
     Private Sub BEdJualID_KeyPress(sender As Object, e As KeyPressEventArgs) Handles BEdJualID.KeyPress
@@ -797,5 +811,13 @@ Public Class FGiro
         If e.KeyChar = "'" Then
             e.Handled = True
         End If
+    End Sub
+
+    Private Sub MAlamat_EditValueChanged(sender As Object, e As EventArgs) Handles MAlamat.EditValueChanged
+
+    End Sub
+
+    Private Sub SLUCust_EditValueChanged(sender As Object, e As EventArgs) Handles SLUCust.EditValueChanged
+
     End Sub
 End Class

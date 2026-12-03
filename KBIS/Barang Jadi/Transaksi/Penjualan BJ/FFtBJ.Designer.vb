@@ -1241,6 +1241,7 @@ Partial Class FFtBJ
         Me.LayoutControl3.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControl3.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl3.Name = "LayoutControl3"
+        Me.LayoutControl3.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(653, 35, 250, 350)
         Me.LayoutControl3.Root = Me.LayoutControlGroup3
         Me.LayoutControl3.Size = New System.Drawing.Size(1267, 123)
         Me.LayoutControl3.TabIndex = 0
@@ -2057,7 +2058,7 @@ Partial Class FFtBJ
         Me.LayoutControlItem43.Location = New System.Drawing.Point(187, 0)
         Me.LayoutControlItem43.Name = "LayoutControlItem43"
         Me.LayoutControlItem43.Size = New System.Drawing.Size(215, 26)
-        Me.LayoutControlItem43.Text = "ID PO"
+        Me.LayoutControlItem43.Text = "ID SO"
         Me.LayoutControlItem43.TextSize = New System.Drawing.Size(65, 16)
         '
         'XtraTabPage2

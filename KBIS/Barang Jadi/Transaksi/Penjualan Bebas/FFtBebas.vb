@@ -243,9 +243,11 @@ Public Class FFtBebas
         ElseIf Me.RBPPn.EditValue = "Include" Then
             'Me.TBTotDPP.EditValue = Math.Round(Me.TBTotAkhir.EditValue / ((100 + Me.TBPersenPPn.EditValue) / 100), 2, MidpointRounding.AwayFromZero)
             'Me.TBTotPPn.EditValue = Math.Round(Me.TBTotAkhir.EditValue - (Me.TBTotAkhir.EditValue / ((100 + Me.TBPersenPPn.EditValue) / 100)), 2, MidpointRounding.AwayFromZero)
+            'Me.TBTotDPP.EditValue = Me.TBTotAkhir.EditValue
+            'Me.TBTotPPn.EditValue = Math.Round(Me.TBTotDPP.EditValue * Me.TBPersenPPn.EditValue / 100, 2, MidpointRounding.AwayFromZero)
+            'Me.TBTotAkhir.EditValue = Me.TBTotSbDisc.EditValue - Me.TBTotDisc.EditValue - Me.TBTamDiscRp.EditValue - Me.TBTamDiscPRp.EditValue + Me.TBTotPPn.EditValue
             Me.TBTotDPP.EditValue = Me.TBTotAkhir.EditValue
-            Me.TBTotPPn.EditValue = Math.Round(Me.TBTotDPP.EditValue * Me.TBPersenPPn.EditValue / 100, 2, MidpointRounding.AwayFromZero)
-            Me.TBTotAkhir.EditValue = Me.TBTotSbDisc.EditValue - Me.TBTotDisc.EditValue - Me.TBTamDiscRp.EditValue - Me.TBTamDiscPRp.EditValue + Me.TBTotPPn.EditValue
+
 
         ElseIf Me.RBPPn.EditValue = "Exclude" Then
             Me.TBTotDPP.EditValue = Me.TBTotAkhir.EditValue
@@ -943,8 +945,8 @@ Public Class FFtBebas
         'XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
         'Exit Sub
         If Me.RBPPn.EditValue = "Include" Then
-            Me.TBPersenPPn.Properties.ReadOnly = False
-            Me.TBPersenPPn.EditValue = MainModule.PersenPPn
+            Me.TBPersenPPn.Properties.ReadOnly = True
+            Me.TBPersenPPn.EditValue = 0
         ElseIf Me.RBPPn.EditValue = "Exclude" Then
             Me.TBPersenPPn.Properties.ReadOnly = False
             Me.TBPersenPPn.EditValue = MainModule.PersenPPn
@@ -978,12 +980,18 @@ Public Class FFtBebas
 
 
     Private Sub TBPersenPPn_Leave(sender As Object, e As EventArgs) Handles TBPersenPPn.Leave
-        If Me.RBPPn.EditValue <> "Non PPn" And Me.TBPersenPPn.EditValue <> MainModule.PersenPPn And Me.TBPersenPPn.EditValue <= 100 Then
+        If Me.RBPPn.EditValue <> "Non PPn" And Me.RBPPn.EditValue <> "Include" And Me.TBPersenPPn.EditValue <> MainModule.PersenPPn And Me.TBPersenPPn.EditValue <= 100 Then
             If XtraMessageBox.Show("Persen PPn Tidak Sesuai Dengan Yang Berlaku. Apakah Tetap Mau Diproses?", "Konfirmasi", MessageBoxButtons.YesNo, MessageBoxIcon.Question) = Windows.Forms.DialogResult.Yes Then
             Else
-                Me.RBPPn.EditValue = "Non PPn"
-                Me.TBPersenPPn.Properties.ReadOnly = True
-                Me.TBPersenPPn.EditValue = 0
+                If RBPPn.EditValue = "Include" Then
+                    Me.RBPPn.EditValue = "Non PPn"
+                    Me.TBPersenPPn.Properties.ReadOnly = True
+                    Me.TBPersenPPn.EditValue = 0
+                Else
+                    Me.RBPPn.EditValue = "Include"
+                    Me.TBPersenPPn.Properties.ReadOnly = True
+                    Me.TBPersenPPn.EditValue = 0
+                End If
             End If
         End If
 

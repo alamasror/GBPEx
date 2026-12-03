@@ -273,6 +273,7 @@ Public Class FTrmBJ
             Me.GridColumn11.Visible = False
             Me.CBOJns.Properties.Items.Clear()
             Me.CBOJns.Properties.Items.Add("Lain-Lain")
+            Me.CBOJns.Properties.Items.Add("PO")
         Else
             Me.GridColumn10.Visible = True
             Me.GridColumn11.Visible = True
@@ -335,7 +336,7 @@ Public Class FTrmBJ
 
         If Manual = True Then
             Me.CBOJns.EditValue = "Lain-Lain"
-            Me.LCIPO.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never
+            Me.LCIPO.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Always
 
         Else
             Me.CBOJns.EditValue = "PO"
@@ -542,7 +543,7 @@ Public Class FTrmBJ
                     .Parameters.Add("@JnsDoc", SqlDbType.VarChar).Value = Me.CBOJns.EditValue
                     .Parameters.Add("@SuppID", SqlDbType.VarChar).Value = Me.SLUSupp.EditValue
                     If Manual = True Then
-                        .Parameters.Add("@POID", SqlDbType.VarChar).Value = ""
+                        .Parameters.Add("@POID", SqlDbType.VarChar).Value = Me.SLUPOID.EditValue
                     Else
                         .Parameters.Add("@POID", SqlDbType.VarChar).Value = Me.SLUPOID.EditValue
                     End If
@@ -660,7 +661,7 @@ Public Class FTrmBJ
                     .Parameters.Add("@JnsDoc", SqlDbType.VarChar).Value = Me.CBOJns.EditValue
                     .Parameters.Add("@SuppID", SqlDbType.VarChar).Value = Me.SLUSupp.EditValue
                     If Manual = True Then
-                        .Parameters.Add("@POID", SqlDbType.VarChar).Value = ""
+                        .Parameters.Add("@POID", SqlDbType.VarChar).Value = Me.SLUPOID.EditValue
                     Else
                         .Parameters.Add("@POID", SqlDbType.VarChar).Value = Me.SLUPOID.EditValue
                     End If
@@ -1058,4 +1059,11 @@ Public Class FTrmBJ
         End If
     End Sub
 
+    Private Sub SLUPOID_EditValueChanged(sender As Object, e As EventArgs) Handles SLUPOID.EditValueChanged
+
+    End Sub
+
+    Private Sub BVTTrmBJ_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTTrmBJ_s.SelectedChanged
+
+    End Sub
 End Class

@@ -6370,6 +6370,24 @@ Public Class FUtama
 
     Private Sub BackgroundWorker2_DoWork1(ByVal sender As Object, ByVal e As System.ComponentModel.DoWorkEventArgs) Handles BackgroundWorker2.DoWork
         koneksi.Close()
+        Dim cmSPA As New SqlCommand("SPTransBalStokBB2")
+        cmSPA.CommandType = CommandType.StoredProcedure
+
+        With cmSPA
+            .Parameters.Add("@PeriodID", SqlDbType.Int).Value = MainModule.periodAktif
+            .Parameters.Add("@By", SqlDbType.VarChar).Value = MainModule.InisialAktif
+            .Parameters.Add("@Return", SqlDbType.Int)
+            .Parameters("@Return").Direction = ParameterDirection.Output
+            .Connection = koneksi
+            .CommandTimeout = 900000
+
+            With koneksi
+                .Open()
+                cmSPA.ExecuteNonQuery()
+                a = cmSPA.Parameters("@Return").Value
+                .Close()
+            End With
+        End With
 
         Dim cmSP As New SqlCommand("SPTransBalStokBB")
         cmSP.CommandType = CommandType.StoredProcedure

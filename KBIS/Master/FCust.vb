@@ -127,6 +127,19 @@ Public Class FCust
     End Sub
 
     Public Sub LUE()
+
+        Dim cmsl1 As SqlDataAdapter
+        cmsl1 = New SqlDataAdapter("select PropID,nama from M_Prop", koneksi)
+        cmsl1.TableMappings.Add("Table", "M_PropLUE")
+        'DsMaster = New System.Data.DataSet
+        cmsl1.Fill(DsMaster, "M_PropLUE")
+        DsMaster.Tables("M_PropLUE").Clear()
+        cmsl1.Fill(DsMaster, "M_PropLUE")
+
+        Me.TBPropFP.Properties.DataSource = DsMaster.Tables("M_PropLUE")
+        Me.TBPropFP.Properties.DisplayMember = "Nama"
+        Me.TBPropFP.Properties.ValueMember = "PropID"
+
         Dim cmsl As SqlDataAdapter
         cmsl = New SqlDataAdapter("Select KotaID,Nama From M_Kota", koneksi)
         cmsl.TableMappings.Add("Table", "M_KotaLUE")
@@ -138,6 +151,11 @@ Public Class FCust
         Me.SLUKota.Properties.DataSource = DsMaster.Tables("M_KotaLUE")
         Me.SLUKota.Properties.DisplayMember = "Nama"
         Me.SLUKota.Properties.ValueMember = "KotaID"
+
+
+        Me.TBKotaFP.Properties.DataSource = DsMaster.Tables("M_KotaLUE")
+        Me.TBKotaFP.Properties.DisplayMember = "Nama"
+        Me.TBKotaFP.Properties.ValueMember = "KotaID"
 
         cmsl = New SqlDataAdapter("Select JnsCustID,Nama,Harga From M_JnsCust Where Aktif='True'", koneksi)
         cmsl.TableMappings.Add("Table", "M_JnsCust")
@@ -819,5 +837,9 @@ Public Class FCust
         If e.KeyChar = "'" Then
             e.Handled = True
         End If
+    End Sub
+
+    Private Sub TBPropFP_EditValueChanged(sender As Object, e As EventArgs) Handles TBPropFP.EditValueChanged
+
     End Sub
 End Class

@@ -104,6 +104,20 @@ Public Class FSupp
     End Sub
 
     Public Sub LUE()
+        Dim cmsl1 As SqlDataAdapter
+        cmsl1 = New SqlDataAdapter("Select PropID,Nama From M_Prop", koneksi)
+        cmsl1.TableMappings.Add("Table", "M_PropLUE")
+        'DsMaster = New System.Data.DataSet
+        cmsl1.Fill(DsMaster, "M_PropLUE")
+        DsMaster.Tables("M_PropLUE").Clear()
+        cmsl1.Fill(DsMaster, "M_PropLUE")
+
+        Me.TBPropFP.Properties.DataSource = DsMaster.Tables("M_PropLUE")
+        Me.TBPropFP.Properties.DisplayMember = "Nama"
+        Me.TBPropFP.Properties.ValueMember = "PropID"
+
+
+
         Dim cmsl As SqlDataAdapter
         cmsl = New SqlDataAdapter("Select KotaID,Nama From M_Kota", koneksi)
         cmsl.TableMappings.Add("Table", "M_KotaLUE")
@@ -115,6 +129,11 @@ Public Class FSupp
         Me.SLUKota.Properties.DataSource = DsMaster.Tables("M_KotaLUE")
         Me.SLUKota.Properties.DisplayMember = "Nama"
         Me.SLUKota.Properties.ValueMember = "KotaID"
+
+        Me.TBKotaFP.Properties.DataSource = DsMaster.Tables("M_KotaLUE")
+        Me.TBKotaFP.Properties.DisplayMember = "Nama"
+        Me.TBKotaFP.Properties.ValueMember = "KotaID"
+
 
         cmsl = New SqlDataAdapter("Select BankID,Nama From M_Bank Where Aktif='True'", koneksi)
         cmsl.TableMappings.Add("Table", "M_BankLUE")
@@ -130,7 +149,7 @@ Public Class FSupp
 
     Public Sub FillDt()
         Dim cmsl As SqlDataAdapter
-        cmsl = New SqlDataAdapter("Select SuppID,S.Nama,Alamat,S.KotaID,K.Nama As Kota,Negara,NPWP,NamaFP,AlamatFP,KotaFP,KdPosFP,PropFP, NegaraFP,NoTelp,NoHp,Fax,Email,JT,S.BankID,B.Nama as Bank,Cabang,NoRek,AnRek,NamaCP1,NoTelpCP1,NoHPCP1,EmailCP1,NamaCP2, NoTelpCP2,NoHPCP2,EmailCP2,Ket,S.stsOdJasa,S.Aktif,S.InsDate,S.InsBy,S.UpdDate,S.UpdBy From M_Supp S Inner Join M_Kota K On S.KotaID=K.KotaID Left Outer Join M_Bank B On S.BankID=B.BankId", koneksi)
+        cmsl = New SqlDataAdapter("Select SuppID,S.Nama,Alamat,S.KotaID,K.Nama As Kota,Negara,NPWP,NamaFP,AlamatFP,KotaFP,KdPosFP, p.nama as PropFP, NegaraFP,NoTelp,NoHp,Fax,Email,JT,S.BankID,B.Nama as Bank,Cabang,NoRek,AnRek,NamaCP1,NoTelpCP1,NoHPCP1,EmailCP1,NamaCP2, NoTelpCP2,NoHPCP2,EmailCP2,Ket,S.stsOdJasa,S.Aktif,S.InsDate,S.InsBy,S.UpdDate,S.UpdBy From M_Supp S Inner Join M_Kota K On S.KotaID=K.KotaID Left Outer Join M_Bank B On S.BankID=B.BankId inner join M_Prop p on s.PropFP=p.PropID", koneksi)
 
         cmsl.TableMappings.Add("Table", "M_Supp")
         'DsMaster = New System.Data.DataSet
@@ -469,5 +488,13 @@ Public Class FSupp
         If e.KeyChar = "'" Then
             e.Handled = True
         End If
+    End Sub
+
+    Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
+
+    Private Sub TBPropFP_EditValueChanged(sender As Object, e As EventArgs) Handles TBPropFP.EditValueChanged
+
     End Sub
 End Class

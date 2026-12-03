@@ -818,7 +818,7 @@ Partial Class FFtBebas
         Me.XtraTabPage2.Controls.Add(Me.LayoutControl4)
         Me.XtraTabPage2.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XtraTabPage2.Name = "XtraTabPage2"
-        Me.XtraTabPage2.Size = New System.Drawing.Size(1260, 149)
+        Me.XtraTabPage2.Size = New System.Drawing.Size(1297, 149)
         Me.XtraTabPage2.Text = "KITE"
         '
         'LayoutControl4
@@ -834,7 +834,7 @@ Partial Class FFtBebas
         Me.LayoutControl4.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl4.Name = "LayoutControl4"
         Me.LayoutControl4.Root = Me.LayoutControlGroup4
-        Me.LayoutControl4.Size = New System.Drawing.Size(1260, 149)
+        Me.LayoutControl4.Size = New System.Drawing.Size(1297, 149)
         Me.LayoutControl4.TabIndex = 0
         Me.LayoutControl4.Text = "LayoutControl4"
         '
@@ -914,7 +914,7 @@ Partial Class FFtBebas
         Me.LayoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.EmptySpaceItem11, Me.LayoutControlItem26, Me.LayoutControlItem27, Me.LayoutControlItem28, Me.EmptySpaceItem20, Me.EmptySpaceItem10, Me.LayoutControlItem29, Me.LayoutControlItem30, Me.LayoutControlItem31})
         Me.LayoutControlGroup4.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup4.Name = "LayoutControlGroup4"
-        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1260, 149)
+        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1297, 149)
         Me.LayoutControlGroup4.Text = "LayoutControlGroup4"
         Me.LayoutControlGroup4.TextVisible = False
         '
@@ -924,7 +924,7 @@ Partial Class FFtBebas
         Me.EmptySpaceItem11.CustomizationFormText = "EmptySpaceItem11"
         Me.EmptySpaceItem11.Location = New System.Drawing.Point(435, 0)
         Me.EmptySpaceItem11.Name = "EmptySpaceItem11"
-        Me.EmptySpaceItem11.Size = New System.Drawing.Size(805, 72)
+        Me.EmptySpaceItem11.Size = New System.Drawing.Size(842, 72)
         Me.EmptySpaceItem11.Text = "EmptySpaceItem11"
         Me.EmptySpaceItem11.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -973,7 +973,7 @@ Partial Class FFtBebas
         Me.EmptySpaceItem20.CustomizationFormText = "EmptySpaceItem20"
         Me.EmptySpaceItem20.Location = New System.Drawing.Point(0, 72)
         Me.EmptySpaceItem20.Name = "EmptySpaceItem20"
-        Me.EmptySpaceItem20.Size = New System.Drawing.Size(1240, 57)
+        Me.EmptySpaceItem20.Size = New System.Drawing.Size(1277, 57)
         Me.EmptySpaceItem20.Text = "EmptySpaceItem20"
         Me.EmptySpaceItem20.TextSize = New System.Drawing.Size(0, 0)
         '

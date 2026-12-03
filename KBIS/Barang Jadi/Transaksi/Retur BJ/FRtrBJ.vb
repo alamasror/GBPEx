@@ -1454,8 +1454,8 @@ Public Class FRtrBJ
             Me.TBPersenPPn.EditValue = 0
             Me.RBPPn.EditValue = "Non PPn"
 
-            XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            Exit Sub
+            'XtraMessageBox.Show("PPn Tidak Boleh Include", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+            'Exit Sub
         ElseIf Me.RBPPn.EditValue = "Exclude" Then
             Me.TBPersenPPn.Properties.ReadOnly = False
             Me.TBPersenPPn.EditValue = MainModule.PersenPPn
@@ -1585,5 +1585,9 @@ Public Class FRtrBJ
     Private Sub GridControl1_EditorKeyPress(ByVal sender As System.Object, ByVal e As KeyPressEventArgs) Handles GridControl1.EditorKeyPress
         Dim grid As GridControl = CType(sender, GridControl)
         GridView1_KeyPress(grid.FocusedView, e)
+    End Sub
+
+    Private Sub BVTRetur_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTRetur_s.SelectedChanged
+
     End Sub
 End Class

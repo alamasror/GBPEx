@@ -229,6 +229,7 @@ Partial Class FTagihanBB
         Me.GridColumn77 = New DevExpress.XtraGrid.Columns.GridColumn()
         Me.GridColumn78 = New DevExpress.XtraGrid.Columns.GridColumn()
         Me.GridColumn102 = New DevExpress.XtraGrid.Columns.GridColumn()
+        Me.GridColumn103 = New DevExpress.XtraGrid.Columns.GridColumn()
         Me.LayoutControlGroup2 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.LayoutControlItem18 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlItem32 = New DevExpress.XtraLayout.LayoutControlItem()
@@ -292,7 +293,6 @@ Partial Class FTagihanBB
         Me.BVBDelete = New DevExpress.XtraBars.Ribbon.BackstageViewButtonItem()
         Me.BVBPrint = New DevExpress.XtraBars.Ribbon.BackstageViewButtonItem()
         Me.BVBExit = New DevExpress.XtraBars.Ribbon.BackstageViewButtonItem()
-        Me.GridColumn103 = New DevExpress.XtraGrid.Columns.GridColumn()
         Me.BackstageViewControl1.SuspendLayout()
         Me.BackstageViewClientControl1.SuspendLayout()
         CType(Me.LayoutControl1, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -482,19 +482,21 @@ Partial Class FTagihanBB
         Me.BackstageViewControl1.Items.Add(Me.BVBPrint)
         Me.BackstageViewControl1.Items.Add(Me.BVBExit)
         Me.BackstageViewControl1.Location = New System.Drawing.Point(0, 0)
+        Me.BackstageViewControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewControl1.Name = "BackstageViewControl1"
-        Me.BackstageViewControl1.SelectedTab = Me.BVTTagihan_s
-        Me.BackstageViewControl1.SelectedTabIndex = 2
-        Me.BackstageViewControl1.Size = New System.Drawing.Size(1370, 633)
+        Me.BackstageViewControl1.SelectedTab = Me.BVTTagihan_e
+        Me.BackstageViewControl1.SelectedTabIndex = 0
+        Me.BackstageViewControl1.Size = New System.Drawing.Size(1598, 779)
         Me.BackstageViewControl1.TabIndex = 0
         Me.BackstageViewControl1.Text = "BackstageViewControl1"
         '
         'BackstageViewClientControl1
         '
         Me.BackstageViewClientControl1.Controls.Add(Me.LayoutControl1)
-        Me.BackstageViewClientControl1.Location = New System.Drawing.Point(213, 0)
+        Me.BackstageViewClientControl1.Location = New System.Drawing.Point(266, 0)
+        Me.BackstageViewClientControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewClientControl1.Name = "BackstageViewClientControl1"
-        Me.BackstageViewClientControl1.Size = New System.Drawing.Size(1157, 633)
+        Me.BackstageViewClientControl1.Size = New System.Drawing.Size(1332, 779)
         Me.BackstageViewClientControl1.TabIndex = 0
         '
         'LayoutControl1
@@ -530,101 +532,111 @@ Partial Class FTagihanBB
         Me.LayoutControl1.Controls.Add(Me.DTPTanggal)
         Me.LayoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl1.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl1.Name = "LayoutControl1"
         Me.LayoutControl1.Root = Me.LayoutControlGroup1
-        Me.LayoutControl1.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControl1.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControl1.TabIndex = 0
         Me.LayoutControl1.Text = "LayoutControl1"
         '
         'TBPersenPPn
         '
         Me.TBPersenPPn.EditValue = 0
-        Me.TBPersenPPn.Location = New System.Drawing.Point(317, 87)
+        Me.TBPersenPPn.Location = New System.Drawing.Point(332, 87)
+        Me.TBPersenPPn.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBPersenPPn.Name = "TBPersenPPn"
         Me.TBPersenPPn.Properties.Appearance.Options.UseTextOptions = True
         Me.TBPersenPPn.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
-        Me.TBPersenPPn.Size = New System.Drawing.Size(71, 20)
+        Me.TBPersenPPn.Size = New System.Drawing.Size(56, 22)
         Me.TBPersenPPn.StyleController = Me.LayoutControl1
         Me.TBPersenPPn.TabIndex = 37
         '
         'CENonPT
         '
         Me.CENonPT.Location = New System.Drawing.Point(1002, 12)
+        Me.CENonPT.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CENonPT.Name = "CENonPT"
         Me.CENonPT.Properties.Caption = "Non"
-        Me.CENonPT.Size = New System.Drawing.Size(143, 19)
+        Me.CENonPT.Size = New System.Drawing.Size(318, 20)
         Me.CENonPT.StyleController = Me.LayoutControl1
         Me.CENonPT.TabIndex = 29
         '
         'CBOKat
         '
         Me.CBOKat.EditValue = ""
-        Me.CBOKat.Location = New System.Drawing.Point(87, 84)
+        Me.CBOKat.Location = New System.Drawing.Point(102, 84)
+        Me.CBOKat.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOKat.Name = "CBOKat"
         Me.CBOKat.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOKat.Properties.Items.AddRange(New Object() {"Import", "Lokal", "Barang Jadi"})
         Me.CBOKat.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOKat.Size = New System.Drawing.Size(131, 20)
+        Me.CBOKat.Size = New System.Drawing.Size(116, 22)
         Me.CBOKat.StyleController = Me.LayoutControl1
         Me.CBOKat.TabIndex = 7
         '
         'DTPTglBL
         '
         Me.DTPTglBL.EditValue = New Date(2016, 9, 15, 10, 24, 5, 568)
-        Me.DTPTglBL.Location = New System.Drawing.Point(637, 84)
+        Me.DTPTglBL.Location = New System.Drawing.Point(652, 84)
+        Me.DTPTglBL.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPTglBL.Name = "DTPTglBL"
         Me.DTPTglBL.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglBL.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglBL.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPTglBL.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPTglBL.Size = New System.Drawing.Size(131, 20)
+        Me.DTPTglBL.Size = New System.Drawing.Size(116, 22)
         Me.DTPTglBL.StyleController = Me.LayoutControl1
         Me.DTPTglBL.TabIndex = 40
         '
         'DTPTglPEN
         '
         Me.DTPTglPEN.EditValue = New Date(2016, 9, 15, 10, 24, 5, 568)
-        Me.DTPTglPEN.Location = New System.Drawing.Point(637, 36)
+        Me.DTPTglPEN.Location = New System.Drawing.Point(652, 36)
+        Me.DTPTglPEN.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPTglPEN.Name = "DTPTglPEN"
         Me.DTPTglPEN.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglPEN.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglPEN.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPTglPEN.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPTglPEN.Size = New System.Drawing.Size(131, 20)
+        Me.DTPTglPEN.Size = New System.Drawing.Size(116, 22)
         Me.DTPTglPEN.StyleController = Me.LayoutControl1
         Me.DTPTglPEN.TabIndex = 39
         '
         'TBBL
         '
         Me.TBBL.EditValue = ""
-        Me.TBBL.Location = New System.Drawing.Point(637, 60)
+        Me.TBBL.Location = New System.Drawing.Point(652, 60)
+        Me.TBBL.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBBL.Name = "TBBL"
-        Me.TBBL.Size = New System.Drawing.Size(131, 20)
+        Me.TBBL.Size = New System.Drawing.Size(116, 22)
         Me.TBBL.StyleController = Me.LayoutControl1
         Me.TBBL.TabIndex = 38
         '
         'TBPEN
         '
         Me.TBPEN.EditValue = ""
-        Me.TBPEN.Location = New System.Drawing.Point(637, 12)
+        Me.TBPEN.Location = New System.Drawing.Point(652, 12)
+        Me.TBPEN.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBPEN.Name = "TBPEN"
-        Me.TBPEN.Size = New System.Drawing.Size(131, 20)
+        Me.TBPEN.Size = New System.Drawing.Size(116, 22)
         Me.TBPEN.StyleController = Me.LayoutControl1
         Me.TBPEN.TabIndex = 37
         '
         'TBLC
         '
         Me.TBLC.EditValue = ""
-        Me.TBLC.Location = New System.Drawing.Point(867, 12)
+        Me.TBLC.Location = New System.Drawing.Point(882, 12)
+        Me.TBLC.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBLC.Name = "TBLC"
-        Me.TBLC.Size = New System.Drawing.Size(131, 20)
+        Me.TBLC.Size = New System.Drawing.Size(116, 22)
         Me.TBLC.StyleController = Me.LayoutControl1
         Me.TBLC.TabIndex = 36
         '
         'TBTotAkhirRp
         '
         Me.TBTotAkhirRp.EditValue = "0"
-        Me.TBTotAkhirRp.Location = New System.Drawing.Point(809, 508)
+        Me.TBTotAkhirRp.Location = New System.Drawing.Point(999, 652)
+        Me.TBTotAkhirRp.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotAkhirRp.Name = "TBTotAkhirRp"
         Me.TBTotAkhirRp.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotAkhirRp.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -632,24 +644,26 @@ Partial Class FTagihanBB
         Me.TBTotAkhirRp.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotAkhirRp.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotAkhirRp.Properties.ReadOnly = True
-        Me.TBTotAkhirRp.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotAkhirRp.Size = New System.Drawing.Size(106, 22)
         Me.TBTotAkhirRp.StyleController = Me.LayoutControl1
         Me.TBTotAkhirRp.TabIndex = 35
         '
         'TBInfo
         '
         Me.TBInfo.EditValue = ""
-        Me.TBInfo.Location = New System.Drawing.Point(12, 601)
+        Me.TBInfo.Location = New System.Drawing.Point(12, 747)
+        Me.TBInfo.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBInfo.Name = "TBInfo"
         Me.TBInfo.Properties.ReadOnly = True
-        Me.TBInfo.Size = New System.Drawing.Size(346, 20)
+        Me.TBInfo.Size = New System.Drawing.Size(346, 22)
         Me.TBInfo.StyleController = Me.LayoutControl1
         Me.TBInfo.TabIndex = 15
         '
         'BCancel
         '
         Me.BCancel.Image = Global.KBIS.My.Resources.Resources.Batal
-        Me.BCancel.Location = New System.Drawing.Point(87, 542)
+        Me.BCancel.Location = New System.Drawing.Point(87, 688)
+        Me.BCancel.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BCancel.Name = "BCancel"
         Me.BCancel.Size = New System.Drawing.Size(71, 30)
         Me.BCancel.StyleController = Me.LayoutControl1
@@ -659,7 +673,8 @@ Partial Class FTagihanBB
         'BSave
         '
         Me.BSave.Image = Global.KBIS.My.Resources.Resources.Simpan
-        Me.BSave.Location = New System.Drawing.Point(12, 542)
+        Me.BSave.Location = New System.Drawing.Point(12, 688)
+        Me.BSave.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BSave.Name = "BSave"
         Me.BSave.Size = New System.Drawing.Size(71, 30)
         Me.BSave.StyleController = Me.LayoutControl1
@@ -669,17 +684,19 @@ Partial Class FTagihanBB
         'XtraTabControl1
         '
         Me.XtraTabControl1.Location = New System.Drawing.Point(12, 111)
+        Me.XtraTabControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XtraTabControl1.Name = "XtraTabControl1"
         Me.XtraTabControl1.SelectedTabPage = Me.XTPNonLPB
-        Me.XtraTabControl1.Size = New System.Drawing.Size(1133, 369)
+        Me.XtraTabControl1.Size = New System.Drawing.Size(1308, 513)
         Me.XtraTabControl1.TabIndex = 34
         Me.XtraTabControl1.TabPages.AddRange(New DevExpress.XtraTab.XtraTabPage() {Me.XTPNonLPB, Me.XTPLPB, Me.XTPLPBBJ})
         '
         'XTPNonLPB
         '
         Me.XTPNonLPB.Controls.Add(Me.LayoutControl3)
+        Me.XTPNonLPB.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XTPNonLPB.Name = "XTPNonLPB"
-        Me.XTPNonLPB.Size = New System.Drawing.Size(1128, 343)
+        Me.XTPNonLPB.Size = New System.Drawing.Size(1303, 484)
         Me.XTPNonLPB.Text = "Non LPB"
         '
         'LayoutControl3
@@ -687,9 +704,10 @@ Partial Class FTagihanBB
         Me.LayoutControl3.Controls.Add(Me.GridControl1)
         Me.LayoutControl3.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl3.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl3.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl3.Name = "LayoutControl3"
         Me.LayoutControl3.Root = Me.LayoutControlGroup3
-        Me.LayoutControl3.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControl3.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControl3.TabIndex = 0
         Me.LayoutControl3.Text = "LayoutControl3"
         '
@@ -702,11 +720,13 @@ Partial Class FTagihanBB
         Me.GridControl1.EmbeddedNavigator.Buttons.NextPage.Visible = False
         Me.GridControl1.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl1.EmbeddedNavigator.Buttons.PrevPage.Visible = False
+        Me.GridControl1.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Location = New System.Drawing.Point(12, 12)
         Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Name = "GridControl1"
         Me.GridControl1.RepositoryItems.AddRange(New DevExpress.XtraEditors.Repository.RepositoryItem() {Me.TBHarSat, Me.TBQty, Me.TBDiscRp})
-        Me.GridControl1.Size = New System.Drawing.Size(1104, 319)
+        Me.GridControl1.Size = New System.Drawing.Size(1279, 460)
         Me.GridControl1.TabIndex = 17
         Me.GridControl1.UseEmbeddedNavigator = True
         Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
@@ -927,7 +947,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup3.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem9})
         Me.LayoutControlGroup3.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup3.Name = "LayoutControlGroup3"
-        Me.LayoutControlGroup3.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControlGroup3.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControlGroup3.Text = "LayoutControlGroup3"
         Me.LayoutControlGroup3.TextVisible = False
         '
@@ -937,7 +957,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem9.CustomizationFormText = "LayoutControlItem9"
         Me.LayoutControlItem9.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlItem9.Name = "LayoutControlItem9"
-        Me.LayoutControlItem9.Size = New System.Drawing.Size(1108, 323)
+        Me.LayoutControlItem9.Size = New System.Drawing.Size(1283, 464)
         Me.LayoutControlItem9.Text = "LayoutControlItem9"
         Me.LayoutControlItem9.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem9.TextToControlDistance = 0
@@ -946,8 +966,9 @@ Partial Class FTagihanBB
         'XTPLPB
         '
         Me.XTPLPB.Controls.Add(Me.LayoutControl4)
+        Me.XTPLPB.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XTPLPB.Name = "XTPLPB"
-        Me.XTPLPB.Size = New System.Drawing.Size(1128, 343)
+        Me.XTPLPB.Size = New System.Drawing.Size(1303, 484)
         Me.XTPLPB.Text = "LPB Bahan"
         '
         'LayoutControl4
@@ -956,9 +977,10 @@ Partial Class FTagihanBB
         Me.LayoutControl4.Controls.Add(Me.GridControl4)
         Me.LayoutControl4.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl4.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl4.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl4.Name = "LayoutControl4"
         Me.LayoutControl4.Root = Me.LayoutControlGroup4
-        Me.LayoutControl4.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControl4.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControl4.TabIndex = 0
         Me.LayoutControl4.Text = "LayoutControl4"
         '
@@ -971,11 +993,13 @@ Partial Class FTagihanBB
         Me.GridControl3.EmbeddedNavigator.Buttons.NextPage.Visible = False
         Me.GridControl3.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl3.EmbeddedNavigator.Buttons.PrevPage.Visible = False
+        Me.GridControl3.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl3.Location = New System.Drawing.Point(12, 12)
         Me.GridControl3.MainView = Me.GridView3
+        Me.GridControl3.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl3.Name = "GridControl3"
         Me.GridControl3.RepositoryItems.AddRange(New DevExpress.XtraEditors.Repository.RepositoryItem() {Me.BEdTrmID})
-        Me.GridControl3.Size = New System.Drawing.Size(243, 319)
+        Me.GridControl3.Size = New System.Drawing.Size(282, 460)
         Me.GridControl3.TabIndex = 6
         Me.GridControl3.UseEmbeddedNavigator = True
         Me.GridControl3.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView3})
@@ -1095,11 +1119,13 @@ Partial Class FTagihanBB
         Me.GridControl4.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl4.EmbeddedNavigator.Buttons.PrevPage.Visible = False
         Me.GridControl4.EmbeddedNavigator.Buttons.Remove.Visible = False
-        Me.GridControl4.Location = New System.Drawing.Point(259, 12)
+        Me.GridControl4.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
+        Me.GridControl4.Location = New System.Drawing.Point(298, 12)
         Me.GridControl4.MainView = Me.GridView4
+        Me.GridControl4.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl4.Name = "GridControl4"
         Me.GridControl4.RepositoryItems.AddRange(New DevExpress.XtraEditors.Repository.RepositoryItem() {Me.TBQtyL})
-        Me.GridControl4.Size = New System.Drawing.Size(857, 319)
+        Me.GridControl4.Size = New System.Drawing.Size(993, 460)
         Me.GridControl4.TabIndex = 5
         Me.GridControl4.UseEmbeddedNavigator = True
         Me.GridControl4.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView4})
@@ -1431,7 +1457,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem21, Me.LayoutControlItem20})
         Me.LayoutControlGroup4.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup4.Name = "LayoutControlGroup4"
-        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControlGroup4.Text = "LayoutControlGroup4"
         Me.LayoutControlGroup4.TextVisible = False
         '
@@ -1439,9 +1465,9 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem21.Control = Me.GridControl4
         Me.LayoutControlItem21.CustomizationFormText = "LayoutControlItem21"
-        Me.LayoutControlItem21.Location = New System.Drawing.Point(247, 0)
+        Me.LayoutControlItem21.Location = New System.Drawing.Point(286, 0)
         Me.LayoutControlItem21.Name = "LayoutControlItem21"
-        Me.LayoutControlItem21.Size = New System.Drawing.Size(861, 323)
+        Me.LayoutControlItem21.Size = New System.Drawing.Size(997, 464)
         Me.LayoutControlItem21.Text = "LayoutControlItem21"
         Me.LayoutControlItem21.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem21.TextToControlDistance = 0
@@ -1453,7 +1479,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem20.CustomizationFormText = "LayoutControlItem20"
         Me.LayoutControlItem20.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlItem20.Name = "LayoutControlItem20"
-        Me.LayoutControlItem20.Size = New System.Drawing.Size(247, 323)
+        Me.LayoutControlItem20.Size = New System.Drawing.Size(286, 464)
         Me.LayoutControlItem20.Text = "LayoutControlItem20"
         Me.LayoutControlItem20.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem20.TextToControlDistance = 0
@@ -1462,8 +1488,9 @@ Partial Class FTagihanBB
         'XTPLPBBJ
         '
         Me.XTPLPBBJ.Controls.Add(Me.LayoutControl5)
+        Me.XTPLPBBJ.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XTPLPBBJ.Name = "XTPLPBBJ"
-        Me.XTPLPBBJ.Size = New System.Drawing.Size(1128, 343)
+        Me.XTPLPBBJ.Size = New System.Drawing.Size(1303, 484)
         Me.XTPLPBBJ.Text = "LPB BJ"
         '
         'LayoutControl5
@@ -1472,9 +1499,10 @@ Partial Class FTagihanBB
         Me.LayoutControl5.Controls.Add(Me.GridControl5)
         Me.LayoutControl5.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl5.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl5.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl5.Name = "LayoutControl5"
         Me.LayoutControl5.Root = Me.LayoutControlGroup5
-        Me.LayoutControl5.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControl5.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControl5.TabIndex = 0
         Me.LayoutControl5.Text = "LayoutControl5"
         '
@@ -1489,10 +1517,12 @@ Partial Class FTagihanBB
         Me.GridControl6.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl6.EmbeddedNavigator.Buttons.PrevPage.Visible = False
         Me.GridControl6.EmbeddedNavigator.Buttons.Remove.Visible = False
-        Me.GridControl6.Location = New System.Drawing.Point(331, 12)
+        Me.GridControl6.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
+        Me.GridControl6.Location = New System.Drawing.Point(382, 12)
         Me.GridControl6.MainView = Me.GridView6
+        Me.GridControl6.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl6.Name = "GridControl6"
-        Me.GridControl6.Size = New System.Drawing.Size(785, 319)
+        Me.GridControl6.Size = New System.Drawing.Size(909, 460)
         Me.GridControl6.TabIndex = 5
         Me.GridControl6.UseEmbeddedNavigator = True
         Me.GridControl6.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView6})
@@ -1623,11 +1653,13 @@ Partial Class FTagihanBB
         Me.GridControl5.EmbeddedNavigator.Buttons.NextPage.Visible = False
         Me.GridControl5.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl5.EmbeddedNavigator.Buttons.PrevPage.Visible = False
+        Me.GridControl5.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl5.Location = New System.Drawing.Point(12, 12)
         Me.GridControl5.MainView = Me.GridView5
+        Me.GridControl5.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl5.Name = "GridControl5"
         Me.GridControl5.RepositoryItems.AddRange(New DevExpress.XtraEditors.Repository.RepositoryItem() {Me.BEdTrmBJID})
-        Me.GridControl5.Size = New System.Drawing.Size(315, 319)
+        Me.GridControl5.Size = New System.Drawing.Size(366, 460)
         Me.GridControl5.TabIndex = 4
         Me.GridControl5.UseEmbeddedNavigator = True
         Me.GridControl5.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView5})
@@ -1698,7 +1730,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup5.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem33, Me.LayoutControlItem34})
         Me.LayoutControlGroup5.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup5.Name = "LayoutControlGroup5"
-        Me.LayoutControlGroup5.Size = New System.Drawing.Size(1128, 343)
+        Me.LayoutControlGroup5.Size = New System.Drawing.Size(1303, 484)
         Me.LayoutControlGroup5.Text = "LayoutControlGroup5"
         Me.LayoutControlGroup5.TextVisible = False
         '
@@ -1708,7 +1740,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem33.CustomizationFormText = "LayoutControlItem33"
         Me.LayoutControlItem33.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlItem33.Name = "LayoutControlItem33"
-        Me.LayoutControlItem33.Size = New System.Drawing.Size(319, 323)
+        Me.LayoutControlItem33.Size = New System.Drawing.Size(370, 464)
         Me.LayoutControlItem33.Text = "LayoutControlItem33"
         Me.LayoutControlItem33.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem33.TextToControlDistance = 0
@@ -1718,9 +1750,9 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem34.Control = Me.GridControl6
         Me.LayoutControlItem34.CustomizationFormText = "LayoutControlItem34"
-        Me.LayoutControlItem34.Location = New System.Drawing.Point(319, 0)
+        Me.LayoutControlItem34.Location = New System.Drawing.Point(370, 0)
         Me.LayoutControlItem34.Name = "LayoutControlItem34"
-        Me.LayoutControlItem34.Size = New System.Drawing.Size(789, 323)
+        Me.LayoutControlItem34.Size = New System.Drawing.Size(913, 464)
         Me.LayoutControlItem34.Text = "LayoutControlItem34"
         Me.LayoutControlItem34.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem34.TextToControlDistance = 0
@@ -1729,7 +1761,8 @@ Partial Class FTagihanBB
         'TBTotPPn
         '
         Me.TBTotPPn.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTotPPn.Location = New System.Drawing.Point(1024, 508)
+        Me.TBTotPPn.Location = New System.Drawing.Point(1214, 652)
+        Me.TBTotPPn.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotPPn.Name = "TBTotPPn"
         Me.TBTotPPn.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotPPn.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1737,14 +1770,15 @@ Partial Class FTagihanBB
         Me.TBTotPPn.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotPPn.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotPPn.Properties.ReadOnly = True
-        Me.TBTotPPn.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotPPn.Size = New System.Drawing.Size(106, 22)
         Me.TBTotPPn.StyleController = Me.LayoutControl1
         Me.TBTotPPn.TabIndex = 31
         '
         'TBTotDPP
         '
         Me.TBTotDPP.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTotDPP.Location = New System.Drawing.Point(1024, 484)
+        Me.TBTotDPP.Location = New System.Drawing.Point(1214, 628)
+        Me.TBTotDPP.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotDPP.Name = "TBTotDPP"
         Me.TBTotDPP.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotDPP.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1752,14 +1786,15 @@ Partial Class FTagihanBB
         Me.TBTotDPP.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotDPP.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotDPP.Properties.ReadOnly = True
-        Me.TBTotDPP.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotDPP.Size = New System.Drawing.Size(106, 22)
         Me.TBTotDPP.StyleController = Me.LayoutControl1
         Me.TBTotDPP.TabIndex = 30
         '
         'TBTotAkhir
         '
         Me.TBTotAkhir.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTotAkhir.Location = New System.Drawing.Point(809, 484)
+        Me.TBTotAkhir.Location = New System.Drawing.Point(999, 628)
+        Me.TBTotAkhir.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotAkhir.Name = "TBTotAkhir"
         Me.TBTotAkhir.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotAkhir.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1767,14 +1802,15 @@ Partial Class FTagihanBB
         Me.TBTotAkhir.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotAkhir.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotAkhir.Properties.ReadOnly = True
-        Me.TBTotAkhir.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotAkhir.Size = New System.Drawing.Size(106, 22)
         Me.TBTotAkhir.StyleController = Me.LayoutControl1
         Me.TBTotAkhir.TabIndex = 28
         '
         'TBTamDiscPRp
         '
         Me.TBTamDiscPRp.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTamDiscPRp.Location = New System.Drawing.Point(620, 508)
+        Me.TBTamDiscPRp.Location = New System.Drawing.Point(795, 652)
+        Me.TBTamDiscPRp.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTamDiscPRp.Name = "TBTamDiscPRp"
         Me.TBTamDiscPRp.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTamDiscPRp.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1782,14 +1818,15 @@ Partial Class FTagihanBB
         Me.TBTamDiscPRp.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTamDiscPRp.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTamDiscPRp.Properties.ReadOnly = True
-        Me.TBTamDiscPRp.Size = New System.Drawing.Size(95, 20)
+        Me.TBTamDiscPRp.Size = New System.Drawing.Size(95, 22)
         Me.TBTamDiscPRp.StyleController = Me.LayoutControl1
         Me.TBTamDiscPRp.TabIndex = 29
         '
         'TBTotDisc
         '
         Me.TBTotDisc.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTotDisc.Location = New System.Drawing.Point(349, 508)
+        Me.TBTotDisc.Location = New System.Drawing.Point(539, 652)
+        Me.TBTotDisc.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotDisc.Name = "TBTotDisc"
         Me.TBTotDisc.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotDisc.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1797,14 +1834,15 @@ Partial Class FTagihanBB
         Me.TBTotDisc.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotDisc.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotDisc.Properties.ReadOnly = True
-        Me.TBTotDisc.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotDisc.Size = New System.Drawing.Size(106, 22)
         Me.TBTotDisc.StyleController = Me.LayoutControl1
         Me.TBTotDisc.TabIndex = 33
         '
         'TBTamDiscP
         '
         Me.TBTamDiscP.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTamDiscP.Location = New System.Drawing.Point(564, 508)
+        Me.TBTamDiscP.Location = New System.Drawing.Point(754, 652)
+        Me.TBTamDiscP.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTamDiscP.Name = "TBTamDiscP"
         Me.TBTamDiscP.Properties.AllowMouseWheel = False
         Me.TBTamDiscP.Properties.Appearance.Options.UseTextOptions = True
@@ -1812,14 +1850,15 @@ Partial Class FTagihanBB
         Me.TBTamDiscP.Properties.Mask.EditMask = "n3"
         Me.TBTamDiscP.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTamDiscP.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.TBTamDiscP.Size = New System.Drawing.Size(52, 20)
+        Me.TBTamDiscP.Size = New System.Drawing.Size(37, 22)
         Me.TBTamDiscP.StyleController = Me.LayoutControl1
         Me.TBTamDiscP.TabIndex = 28
         '
         'TBTamDiscRp
         '
         Me.TBTamDiscRp.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTamDiscRp.Location = New System.Drawing.Point(564, 484)
+        Me.TBTamDiscRp.Location = New System.Drawing.Point(754, 628)
+        Me.TBTamDiscRp.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTamDiscRp.Name = "TBTamDiscRp"
         Me.TBTamDiscRp.Properties.AllowMouseWheel = False
         Me.TBTamDiscRp.Properties.Appearance.Options.UseTextOptions = True
@@ -1827,14 +1866,15 @@ Partial Class FTagihanBB
         Me.TBTamDiscRp.Properties.Mask.EditMask = "n2"
         Me.TBTamDiscRp.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTamDiscRp.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.TBTamDiscRp.Size = New System.Drawing.Size(151, 20)
+        Me.TBTamDiscRp.Size = New System.Drawing.Size(136, 22)
         Me.TBTamDiscRp.StyleController = Me.LayoutControl1
         Me.TBTamDiscRp.TabIndex = 27
         '
         'TBTotSbDisc
         '
         Me.TBTotSbDisc.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBTotSbDisc.Location = New System.Drawing.Point(349, 484)
+        Me.TBTotSbDisc.Location = New System.Drawing.Point(539, 628)
+        Me.TBTotSbDisc.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBTotSbDisc.Name = "TBTotSbDisc"
         Me.TBTotSbDisc.Properties.Appearance.Options.UseTextOptions = True
         Me.TBTotSbDisc.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1842,14 +1882,15 @@ Partial Class FTagihanBB
         Me.TBTotSbDisc.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBTotSbDisc.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBTotSbDisc.Properties.ReadOnly = True
-        Me.TBTotSbDisc.Size = New System.Drawing.Size(121, 20)
+        Me.TBTotSbDisc.Size = New System.Drawing.Size(106, 22)
         Me.TBTotSbDisc.StyleController = Me.LayoutControl1
         Me.TBTotSbDisc.TabIndex = 32
         '
         'TBNilTukarRp
         '
         Me.TBNilTukarRp.EditValue = New Decimal(New Integer() {0, 0, 0, 0})
-        Me.TBNilTukarRp.Location = New System.Drawing.Point(444, 36)
+        Me.TBNilTukarRp.Location = New System.Drawing.Point(457, 36)
+        Me.TBNilTukarRp.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBNilTukarRp.Name = "TBNilTukarRp"
         Me.TBNilTukarRp.Properties.Appearance.Options.UseTextOptions = True
         Me.TBNilTukarRp.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
@@ -1857,16 +1898,17 @@ Partial Class FTagihanBB
         Me.TBNilTukarRp.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBNilTukarRp.Properties.Mask.UseMaskAsDisplayFormat = True
         Me.TBNilTukarRp.Properties.ReadOnly = True
-        Me.TBNilTukarRp.Size = New System.Drawing.Size(94, 20)
+        Me.TBNilTukarRp.Size = New System.Drawing.Size(81, 22)
         Me.TBNilTukarRp.StyleController = Me.LayoutControl1
         Me.TBNilTukarRp.TabIndex = 15
         '
         'MKet
         '
         Me.MKet.EditValue = ""
-        Me.MKet.Location = New System.Drawing.Point(867, 36)
+        Me.MKet.Location = New System.Drawing.Point(882, 36)
+        Me.MKet.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.MKet.Name = "MKet"
-        Me.MKet.Size = New System.Drawing.Size(278, 71)
+        Me.MKet.Size = New System.Drawing.Size(438, 71)
         Me.MKet.StyleController = Me.LayoutControl1
         Me.MKet.TabIndex = 22
         Me.MKet.UseOptimizedRendering = True
@@ -1874,11 +1916,12 @@ Partial Class FTagihanBB
         'SLUMtUang
         '
         Me.SLUMtUang.EditValue = ""
-        Me.SLUMtUang.Location = New System.Drawing.Point(317, 36)
+        Me.SLUMtUang.Location = New System.Drawing.Point(332, 36)
+        Me.SLUMtUang.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUMtUang.Name = "SLUMtUang"
         Me.SLUMtUang.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUMtUang.Properties.View = Me.SearchLookUpEdit3View
-        Me.SLUMtUang.Size = New System.Drawing.Size(61, 20)
+        Me.SLUMtUang.Size = New System.Drawing.Size(46, 22)
         Me.SLUMtUang.StyleController = Me.LayoutControl1
         Me.SLUMtUang.TabIndex = 14
         '
@@ -1892,34 +1935,37 @@ Partial Class FTagihanBB
         'RBPPn
         '
         Me.RBPPn.EditValue = "Non PPn"
-        Me.RBPPn.Location = New System.Drawing.Point(317, 60)
+        Me.RBPPn.Location = New System.Drawing.Point(332, 60)
+        Me.RBPPn.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.RBPPn.Name = "RBPPn"
         Me.RBPPn.Properties.Items.AddRange(New DevExpress.XtraEditors.Controls.RadioGroupItem() {New DevExpress.XtraEditors.Controls.RadioGroupItem("Non PPn", "Non PPn"), New DevExpress.XtraEditors.Controls.RadioGroupItem("Include", "Include"), New DevExpress.XtraEditors.Controls.RadioGroupItem("Exclude", "Exclude")})
-        Me.RBPPn.Size = New System.Drawing.Size(221, 23)
+        Me.RBPPn.Size = New System.Drawing.Size(206, 23)
         Me.RBPPn.StyleController = Me.LayoutControl1
         Me.RBPPn.TabIndex = 23
         '
         'DTPTglFt
         '
         Me.DTPTglFt.EditValue = New Date(2016, 3, 30, 10, 25, 37, 939)
-        Me.DTPTglFt.Location = New System.Drawing.Point(87, 60)
+        Me.DTPTglFt.Location = New System.Drawing.Point(102, 60)
+        Me.DTPTglFt.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPTglFt.Name = "DTPTglFt"
         Me.DTPTglFt.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglFt.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTglFt.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPTglFt.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPTglFt.Size = New System.Drawing.Size(131, 20)
+        Me.DTPTglFt.Size = New System.Drawing.Size(116, 22)
         Me.DTPTglFt.StyleController = Me.LayoutControl1
         Me.DTPTglFt.TabIndex = 10
         '
         'SLUSupp
         '
         Me.SLUSupp.EditValue = ""
-        Me.SLUSupp.Location = New System.Drawing.Point(317, 12)
+        Me.SLUSupp.Location = New System.Drawing.Point(332, 12)
+        Me.SLUSupp.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUSupp.Name = "SLUSupp"
         Me.SLUSupp.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUSupp.Properties.View = Me.SearchLookUpEdit1View
-        Me.SLUSupp.Size = New System.Drawing.Size(221, 20)
+        Me.SLUSupp.Size = New System.Drawing.Size(206, 22)
         Me.SLUSupp.StyleController = Me.LayoutControl1
         Me.SLUSupp.TabIndex = 7
         '
@@ -1933,23 +1979,25 @@ Partial Class FTagihanBB
         'TBKode
         '
         Me.TBKode.EditValue = ""
-        Me.TBKode.Location = New System.Drawing.Point(87, 12)
+        Me.TBKode.Location = New System.Drawing.Point(102, 12)
+        Me.TBKode.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBKode.Name = "TBKode"
         Me.TBKode.Properties.ReadOnly = True
-        Me.TBKode.Size = New System.Drawing.Size(131, 20)
+        Me.TBKode.Size = New System.Drawing.Size(116, 22)
         Me.TBKode.StyleController = Me.LayoutControl1
         Me.TBKode.TabIndex = 8
         '
         'DTPTanggal
         '
         Me.DTPTanggal.EditValue = New Date(2016, 1, 28, 14, 14, 56, 104)
-        Me.DTPTanggal.Location = New System.Drawing.Point(87, 36)
+        Me.DTPTanggal.Location = New System.Drawing.Point(102, 36)
+        Me.DTPTanggal.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPTanggal.Name = "DTPTanggal"
         Me.DTPTanggal.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTanggal.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTanggal.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPTanggal.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPTanggal.Size = New System.Drawing.Size(131, 20)
+        Me.DTPTanggal.Size = New System.Drawing.Size(116, 22)
         Me.DTPTanggal.StyleController = Me.LayoutControl1
         Me.DTPTanggal.TabIndex = 9
         '
@@ -1961,7 +2009,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem1, Me.EmptySpaceItem1, Me.LayoutControlItem2, Me.LayoutControlItem4, Me.LayoutControlItem6, Me.LayoutControlItem7, Me.LayoutControlItem10, Me.LayoutControlItem11, Me.LayoutControlItem12, Me.LayoutControlItem13, Me.LayoutControlItem14, Me.LayoutControlItem15, Me.LayoutControlItem16, Me.LayoutControlItem17, Me.EmptySpaceItem4, Me.EmptySpaceItem2, Me.EmptySpaceItem3, Me.LayoutControlItem19, Me.EmptySpaceItem5, Me.LayoutControlItem22, Me.LayoutControlItem24, Me.EmptySpaceItem7, Me.EmptySpaceItem8, Me.EmptySpaceItem12, Me.LayoutControlItem23, Me.EmptySpaceItem13, Me.LayoutControlItem25, Me.LayoutControlItem3, Me.LayoutControlItem8, Me.EmptySpaceItem11, Me.LayoutControlItem31, Me.LayoutControlItem28, Me.LayoutControlItem30, Me.EmptySpaceItem9, Me.LayoutControlItem5, Me.LayoutControlItem27, Me.EmptySpaceItem17, Me.LayoutControlItem29, Me.LayoutControlItem26, Me.LayoutControlItem47, Me.LayoutControlItem48})
         Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup1.Name = "LayoutControlGroup1"
-        Me.LayoutControlGroup1.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControlGroup1.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControlGroup1.Text = "LayoutControlGroup1"
         Me.LayoutControlGroup1.TextVisible = False
         '
@@ -1976,7 +2024,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem1.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem1.Text = "ID Tagihan"
-        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(87, 16)
         '
         'EmptySpaceItem1
         '
@@ -2002,7 +2050,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem2.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem2.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem2.Text = "Tanggal"
-        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem4
         '
@@ -2015,7 +2063,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem4.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem4.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem4.Text = "Tanggal Faktur"
-        Me.LayoutControlItem4.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem4.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem6
         '
@@ -2024,10 +2072,10 @@ Partial Class FTagihanBB
         Me.LayoutControlItem6.Location = New System.Drawing.Point(780, 24)
         Me.LayoutControlItem6.MinSize = New System.Drawing.Size(89, 20)
         Me.LayoutControlItem6.Name = "LayoutControlItem6"
-        Me.LayoutControlItem6.Size = New System.Drawing.Size(357, 75)
+        Me.LayoutControlItem6.Size = New System.Drawing.Size(532, 75)
         Me.LayoutControlItem6.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem6.Text = "Keterangan"
-        Me.LayoutControlItem6.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem6.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem7
         '
@@ -2040,67 +2088,67 @@ Partial Class FTagihanBB
         Me.LayoutControlItem7.Size = New System.Drawing.Size(140, 24)
         Me.LayoutControlItem7.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem7.Text = "Currency"
-        Me.LayoutControlItem7.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem7.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem10
         '
         Me.LayoutControlItem10.Control = Me.TBTotSbDisc
         Me.LayoutControlItem10.CustomizationFormText = "Sub Total"
-        Me.LayoutControlItem10.Location = New System.Drawing.Point(262, 472)
+        Me.LayoutControlItem10.Location = New System.Drawing.Point(437, 616)
         Me.LayoutControlItem10.MaxSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem10.MinSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem10.Name = "LayoutControlItem10"
         Me.LayoutControlItem10.Size = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem10.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem10.Text = "Sub Total"
-        Me.LayoutControlItem10.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem10.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem11
         '
         Me.LayoutControlItem11.Control = Me.TBTotDisc
         Me.LayoutControlItem11.CustomizationFormText = "Tot Disc Detail"
-        Me.LayoutControlItem11.Location = New System.Drawing.Point(262, 496)
+        Me.LayoutControlItem11.Location = New System.Drawing.Point(437, 640)
         Me.LayoutControlItem11.MaxSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem11.MinSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem11.Name = "LayoutControlItem11"
-        Me.LayoutControlItem11.Size = New System.Drawing.Size(200, 24)
+        Me.LayoutControlItem11.Size = New System.Drawing.Size(200, 26)
         Me.LayoutControlItem11.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem11.Text = "Tot Disc Detail"
-        Me.LayoutControlItem11.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem11.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem12
         '
         Me.LayoutControlItem12.Control = Me.TBTamDiscRp
         Me.LayoutControlItem12.CustomizationFormText = "Disc+(Nominal)"
-        Me.LayoutControlItem12.Location = New System.Drawing.Point(477, 472)
+        Me.LayoutControlItem12.Location = New System.Drawing.Point(652, 616)
         Me.LayoutControlItem12.MaxSize = New System.Drawing.Size(230, 24)
         Me.LayoutControlItem12.MinSize = New System.Drawing.Size(230, 24)
         Me.LayoutControlItem12.Name = "LayoutControlItem12"
         Me.LayoutControlItem12.Size = New System.Drawing.Size(230, 24)
         Me.LayoutControlItem12.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem12.Text = "Disc+(Nominal)"
-        Me.LayoutControlItem12.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem12.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem13
         '
         Me.LayoutControlItem13.Control = Me.TBTamDiscP
         Me.LayoutControlItem13.CustomizationFormText = "Disc+(%)"
-        Me.LayoutControlItem13.Location = New System.Drawing.Point(477, 496)
+        Me.LayoutControlItem13.Location = New System.Drawing.Point(652, 640)
         Me.LayoutControlItem13.MaxSize = New System.Drawing.Size(131, 24)
         Me.LayoutControlItem13.MinSize = New System.Drawing.Size(131, 24)
         Me.LayoutControlItem13.Name = "LayoutControlItem13"
-        Me.LayoutControlItem13.Size = New System.Drawing.Size(131, 24)
+        Me.LayoutControlItem13.Size = New System.Drawing.Size(131, 26)
         Me.LayoutControlItem13.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem13.Text = "Disc+(%)"
-        Me.LayoutControlItem13.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem13.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem14
         '
         Me.LayoutControlItem14.Control = Me.TBTamDiscPRp
         Me.LayoutControlItem14.CustomizationFormText = "LayoutControlItem14"
-        Me.LayoutControlItem14.Location = New System.Drawing.Point(608, 496)
+        Me.LayoutControlItem14.Location = New System.Drawing.Point(783, 640)
         Me.LayoutControlItem14.Name = "LayoutControlItem14"
-        Me.LayoutControlItem14.Size = New System.Drawing.Size(99, 24)
+        Me.LayoutControlItem14.Size = New System.Drawing.Size(99, 26)
         Me.LayoutControlItem14.Text = "LayoutControlItem14"
         Me.LayoutControlItem14.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem14.TextToControlDistance = 0
@@ -2110,50 +2158,50 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem15.Control = Me.TBTotAkhir
         Me.LayoutControlItem15.CustomizationFormText = "Grand Total"
-        Me.LayoutControlItem15.Location = New System.Drawing.Point(722, 472)
+        Me.LayoutControlItem15.Location = New System.Drawing.Point(897, 616)
         Me.LayoutControlItem15.MaxSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem15.MinSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem15.Name = "LayoutControlItem15"
         Me.LayoutControlItem15.Size = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem15.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem15.Text = "Grand Total"
-        Me.LayoutControlItem15.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem15.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem16
         '
         Me.LayoutControlItem16.Control = Me.TBTotDPP
         Me.LayoutControlItem16.CustomizationFormText = "Tot DPP"
-        Me.LayoutControlItem16.Location = New System.Drawing.Point(937, 472)
+        Me.LayoutControlItem16.Location = New System.Drawing.Point(1112, 616)
         Me.LayoutControlItem16.MaxSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem16.MinSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem16.Name = "LayoutControlItem16"
         Me.LayoutControlItem16.Size = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem16.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem16.Text = "Tot DPP"
-        Me.LayoutControlItem16.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem16.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem17
         '
         Me.LayoutControlItem17.Control = Me.TBTotPPn
         Me.LayoutControlItem17.CustomizationFormText = "Tot PPn"
-        Me.LayoutControlItem17.Location = New System.Drawing.Point(937, 496)
+        Me.LayoutControlItem17.Location = New System.Drawing.Point(1112, 640)
         Me.LayoutControlItem17.MaxSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem17.MinSize = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem17.Name = "LayoutControlItem17"
-        Me.LayoutControlItem17.Size = New System.Drawing.Size(200, 24)
+        Me.LayoutControlItem17.Size = New System.Drawing.Size(200, 26)
         Me.LayoutControlItem17.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem17.Text = "Tot PPn"
-        Me.LayoutControlItem17.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem17.TextSize = New System.Drawing.Size(87, 16)
         '
         'EmptySpaceItem4
         '
         Me.EmptySpaceItem4.AllowHotTrack = False
         Me.EmptySpaceItem4.CustomizationFormText = "EmptySpaceItem4"
-        Me.EmptySpaceItem4.Location = New System.Drawing.Point(462, 472)
+        Me.EmptySpaceItem4.Location = New System.Drawing.Point(637, 616)
         Me.EmptySpaceItem4.MaxSize = New System.Drawing.Size(15, 0)
         Me.EmptySpaceItem4.MinSize = New System.Drawing.Size(15, 10)
         Me.EmptySpaceItem4.Name = "EmptySpaceItem4"
-        Me.EmptySpaceItem4.Size = New System.Drawing.Size(15, 48)
+        Me.EmptySpaceItem4.Size = New System.Drawing.Size(15, 50)
         Me.EmptySpaceItem4.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem4.Text = "EmptySpaceItem4"
         Me.EmptySpaceItem4.TextSize = New System.Drawing.Size(0, 0)
@@ -2162,11 +2210,11 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem2.AllowHotTrack = False
         Me.EmptySpaceItem2.CustomizationFormText = "EmptySpaceItem2"
-        Me.EmptySpaceItem2.Location = New System.Drawing.Point(707, 472)
+        Me.EmptySpaceItem2.Location = New System.Drawing.Point(882, 616)
         Me.EmptySpaceItem2.MaxSize = New System.Drawing.Size(15, 0)
         Me.EmptySpaceItem2.MinSize = New System.Drawing.Size(15, 10)
         Me.EmptySpaceItem2.Name = "EmptySpaceItem2"
-        Me.EmptySpaceItem2.Size = New System.Drawing.Size(15, 48)
+        Me.EmptySpaceItem2.Size = New System.Drawing.Size(15, 50)
         Me.EmptySpaceItem2.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem2.Text = "EmptySpaceItem2"
         Me.EmptySpaceItem2.TextSize = New System.Drawing.Size(0, 0)
@@ -2175,11 +2223,11 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem3.AllowHotTrack = False
         Me.EmptySpaceItem3.CustomizationFormText = "EmptySpaceItem3"
-        Me.EmptySpaceItem3.Location = New System.Drawing.Point(922, 472)
+        Me.EmptySpaceItem3.Location = New System.Drawing.Point(1097, 616)
         Me.EmptySpaceItem3.MaxSize = New System.Drawing.Size(15, 0)
         Me.EmptySpaceItem3.MinSize = New System.Drawing.Size(15, 10)
         Me.EmptySpaceItem3.Name = "EmptySpaceItem3"
-        Me.EmptySpaceItem3.Size = New System.Drawing.Size(15, 48)
+        Me.EmptySpaceItem3.Size = New System.Drawing.Size(15, 50)
         Me.EmptySpaceItem3.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem3.Text = "EmptySpaceItem3"
         Me.EmptySpaceItem3.TextSize = New System.Drawing.Size(0, 0)
@@ -2191,7 +2239,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem19.Location = New System.Drawing.Point(0, 99)
         Me.LayoutControlItem19.MinSize = New System.Drawing.Size(104, 24)
         Me.LayoutControlItem19.Name = "LayoutControlItem19"
-        Me.LayoutControlItem19.Size = New System.Drawing.Size(1137, 373)
+        Me.LayoutControlItem19.Size = New System.Drawing.Size(1312, 517)
         Me.LayoutControlItem19.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem19.Text = "LayoutControlItem19"
         Me.LayoutControlItem19.TextSize = New System.Drawing.Size(0, 0)
@@ -2215,7 +2263,7 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem22.Control = Me.BSave
         Me.LayoutControlItem22.CustomizationFormText = "LayoutControlItem22"
-        Me.LayoutControlItem22.Location = New System.Drawing.Point(0, 530)
+        Me.LayoutControlItem22.Location = New System.Drawing.Point(0, 676)
         Me.LayoutControlItem22.MaxSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem22.MinSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem22.Name = "LayoutControlItem22"
@@ -2230,7 +2278,7 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem24.Control = Me.TBInfo
         Me.LayoutControlItem24.CustomizationFormText = "LayoutControlItem24"
-        Me.LayoutControlItem24.Location = New System.Drawing.Point(0, 589)
+        Me.LayoutControlItem24.Location = New System.Drawing.Point(0, 735)
         Me.LayoutControlItem24.MaxSize = New System.Drawing.Size(350, 24)
         Me.LayoutControlItem24.MinSize = New System.Drawing.Size(350, 24)
         Me.LayoutControlItem24.Name = "LayoutControlItem24"
@@ -2245,11 +2293,11 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem7.AllowHotTrack = False
         Me.EmptySpaceItem7.CustomizationFormText = "EmptySpaceItem7"
-        Me.EmptySpaceItem7.Location = New System.Drawing.Point(0, 564)
+        Me.EmptySpaceItem7.Location = New System.Drawing.Point(0, 710)
         Me.EmptySpaceItem7.MaxSize = New System.Drawing.Size(0, 25)
         Me.EmptySpaceItem7.MinSize = New System.Drawing.Size(10, 25)
         Me.EmptySpaceItem7.Name = "EmptySpaceItem7"
-        Me.EmptySpaceItem7.Size = New System.Drawing.Size(1137, 25)
+        Me.EmptySpaceItem7.Size = New System.Drawing.Size(1312, 25)
         Me.EmptySpaceItem7.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem7.Text = "EmptySpaceItem7"
         Me.EmptySpaceItem7.TextSize = New System.Drawing.Size(0, 0)
@@ -2258,9 +2306,9 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem8.AllowHotTrack = False
         Me.EmptySpaceItem8.CustomizationFormText = "EmptySpaceItem8"
-        Me.EmptySpaceItem8.Location = New System.Drawing.Point(350, 589)
+        Me.EmptySpaceItem8.Location = New System.Drawing.Point(350, 735)
         Me.EmptySpaceItem8.Name = "EmptySpaceItem8"
-        Me.EmptySpaceItem8.Size = New System.Drawing.Size(787, 24)
+        Me.EmptySpaceItem8.Size = New System.Drawing.Size(962, 24)
         Me.EmptySpaceItem8.Text = "EmptySpaceItem8"
         Me.EmptySpaceItem8.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -2268,11 +2316,11 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem12.AllowHotTrack = False
         Me.EmptySpaceItem12.CustomizationFormText = "EmptySpaceItem12"
-        Me.EmptySpaceItem12.Location = New System.Drawing.Point(0, 520)
+        Me.EmptySpaceItem12.Location = New System.Drawing.Point(0, 666)
         Me.EmptySpaceItem12.MaxSize = New System.Drawing.Size(0, 10)
         Me.EmptySpaceItem12.MinSize = New System.Drawing.Size(10, 10)
         Me.EmptySpaceItem12.Name = "EmptySpaceItem12"
-        Me.EmptySpaceItem12.Size = New System.Drawing.Size(1137, 10)
+        Me.EmptySpaceItem12.Size = New System.Drawing.Size(1312, 10)
         Me.EmptySpaceItem12.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem12.Text = "EmptySpaceItem12"
         Me.EmptySpaceItem12.TextSize = New System.Drawing.Size(0, 0)
@@ -2281,7 +2329,7 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem23.Control = Me.BCancel
         Me.LayoutControlItem23.CustomizationFormText = "LayoutControlItem23"
-        Me.LayoutControlItem23.Location = New System.Drawing.Point(75, 530)
+        Me.LayoutControlItem23.Location = New System.Drawing.Point(75, 676)
         Me.LayoutControlItem23.MaxSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem23.MinSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem23.Name = "LayoutControlItem23"
@@ -2296,9 +2344,9 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem13.AllowHotTrack = False
         Me.EmptySpaceItem13.CustomizationFormText = "EmptySpaceItem13"
-        Me.EmptySpaceItem13.Location = New System.Drawing.Point(150, 530)
+        Me.EmptySpaceItem13.Location = New System.Drawing.Point(150, 676)
         Me.EmptySpaceItem13.Name = "EmptySpaceItem13"
-        Me.EmptySpaceItem13.Size = New System.Drawing.Size(987, 34)
+        Me.EmptySpaceItem13.Size = New System.Drawing.Size(1162, 34)
         Me.EmptySpaceItem13.Text = "EmptySpaceItem13"
         Me.EmptySpaceItem13.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -2306,11 +2354,11 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem25.Control = Me.TBTotAkhirRp
         Me.LayoutControlItem25.CustomizationFormText = "Grand Tot (Rp)"
-        Me.LayoutControlItem25.Location = New System.Drawing.Point(722, 496)
+        Me.LayoutControlItem25.Location = New System.Drawing.Point(897, 640)
         Me.LayoutControlItem25.Name = "LayoutControlItem25"
-        Me.LayoutControlItem25.Size = New System.Drawing.Size(200, 24)
+        Me.LayoutControlItem25.Size = New System.Drawing.Size(200, 26)
         Me.LayoutControlItem25.Text = "Grand Tot (Rp)"
-        Me.LayoutControlItem25.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem25.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem3
         '
@@ -2323,7 +2371,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem3.Size = New System.Drawing.Size(300, 24)
         Me.LayoutControlItem3.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem3.Text = "Supplier"
-        Me.LayoutControlItem3.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem3.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem8
         '
@@ -2336,16 +2384,16 @@ Partial Class FTagihanBB
         Me.LayoutControlItem8.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem8.Text = "Nil Tukar Rp"
         Me.LayoutControlItem8.TextAlignMode = DevExpress.XtraLayout.TextAlignModeItem.AutoSize
-        Me.LayoutControlItem8.TextSize = New System.Drawing.Size(57, 13)
+        Me.LayoutControlItem8.TextSize = New System.Drawing.Size(70, 16)
         Me.LayoutControlItem8.TextToControlDistance = 5
         '
         'EmptySpaceItem11
         '
         Me.EmptySpaceItem11.AllowHotTrack = False
         Me.EmptySpaceItem11.CustomizationFormText = "EmptySpaceItem11"
-        Me.EmptySpaceItem11.Location = New System.Drawing.Point(0, 472)
+        Me.EmptySpaceItem11.Location = New System.Drawing.Point(0, 616)
         Me.EmptySpaceItem11.Name = "EmptySpaceItem11"
-        Me.EmptySpaceItem11.Size = New System.Drawing.Size(262, 48)
+        Me.EmptySpaceItem11.Size = New System.Drawing.Size(437, 50)
         Me.EmptySpaceItem11.Text = "EmptySpaceItem11"
         Me.EmptySpaceItem11.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -2360,7 +2408,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem31.Size = New System.Drawing.Size(210, 27)
         Me.LayoutControlItem31.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem31.Text = "Kategori"
-        Me.LayoutControlItem31.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem31.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem28
         '
@@ -2373,7 +2421,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem28.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem28.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem28.Text = "BL"
-        Me.LayoutControlItem28.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem28.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem30
         '
@@ -2386,7 +2434,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem30.Size = New System.Drawing.Size(210, 27)
         Me.LayoutControlItem30.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem30.Text = "Tanggal BL"
-        Me.LayoutControlItem30.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem30.TextSize = New System.Drawing.Size(87, 16)
         '
         'EmptySpaceItem9
         '
@@ -2411,7 +2459,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem5.Size = New System.Drawing.Size(300, 27)
         Me.LayoutControlItem5.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem5.Text = "Tipe PPn"
-        Me.LayoutControlItem5.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem5.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem27
         '
@@ -2424,7 +2472,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem27.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem27.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem27.Text = "PEN"
-        Me.LayoutControlItem27.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem27.TextSize = New System.Drawing.Size(87, 16)
         '
         'EmptySpaceItem17
         '
@@ -2447,7 +2495,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem29.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem29.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem29.Text = "Tanggal PEN"
-        Me.LayoutControlItem29.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem29.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem26
         '
@@ -2460,7 +2508,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem26.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem26.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem26.Text = "LC"
-        Me.LayoutControlItem26.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem26.TextSize = New System.Drawing.Size(87, 16)
         '
         'LayoutControlItem47
         '
@@ -2468,7 +2516,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem47.CustomizationFormText = "LayoutControlItem47"
         Me.LayoutControlItem47.Location = New System.Drawing.Point(990, 0)
         Me.LayoutControlItem47.Name = "LayoutControlItem47"
-        Me.LayoutControlItem47.Size = New System.Drawing.Size(147, 24)
+        Me.LayoutControlItem47.Size = New System.Drawing.Size(322, 24)
         Me.LayoutControlItem47.Text = "LayoutControlItem47"
         Me.LayoutControlItem47.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem47.TextToControlDistance = 0
@@ -2485,14 +2533,15 @@ Partial Class FTagihanBB
         Me.LayoutControlItem48.Size = New System.Drawing.Size(150, 24)
         Me.LayoutControlItem48.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem48.Text = "% PPn"
-        Me.LayoutControlItem48.TextSize = New System.Drawing.Size(72, 13)
+        Me.LayoutControlItem48.TextSize = New System.Drawing.Size(87, 16)
         '
         'BackstageViewClientControl2
         '
         Me.BackstageViewClientControl2.Controls.Add(Me.LayoutControl2)
-        Me.BackstageViewClientControl2.Location = New System.Drawing.Point(213, 0)
+        Me.BackstageViewClientControl2.Location = New System.Drawing.Point(266, 0)
+        Me.BackstageViewClientControl2.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewClientControl2.Name = "BackstageViewClientControl2"
-        Me.BackstageViewClientControl2.Size = New System.Drawing.Size(1157, 633)
+        Me.BackstageViewClientControl2.Size = New System.Drawing.Size(1332, 779)
         Me.BackstageViewClientControl2.TabIndex = 1
         '
         'LayoutControl2
@@ -2501,16 +2550,18 @@ Partial Class FTagihanBB
         Me.LayoutControl2.Controls.Add(Me.GridControl2)
         Me.LayoutControl2.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl2.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl2.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl2.Name = "LayoutControl2"
         Me.LayoutControl2.Root = Me.LayoutControlGroup2
-        Me.LayoutControl2.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControl2.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControl2.TabIndex = 0
         Me.LayoutControl2.Text = "LayoutControl2"
         '
         'BExExcel
         '
         Me.BExExcel.Image = Global.KBIS.My.Resources.Resources.ExExcel
-        Me.BExExcel.Location = New System.Drawing.Point(1047, 591)
+        Me.BExExcel.Location = New System.Drawing.Point(1222, 737)
+        Me.BExExcel.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BExExcel.Name = "BExExcel"
         Me.BExExcel.Size = New System.Drawing.Size(98, 30)
         Me.BExExcel.StyleController = Me.LayoutControl2
@@ -2531,10 +2582,12 @@ Partial Class FTagihanBB
         Me.GridControl2.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl2.EmbeddedNavigator.Buttons.PrevPage.Visible = False
         Me.GridControl2.EmbeddedNavigator.Buttons.Remove.Visible = False
+        Me.GridControl2.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl2.Location = New System.Drawing.Point(12, 12)
         Me.GridControl2.MainView = Me.GridView2
+        Me.GridControl2.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl2.Name = "GridControl2"
-        Me.GridControl2.Size = New System.Drawing.Size(1133, 575)
+        Me.GridControl2.Size = New System.Drawing.Size(1308, 721)
         Me.GridControl2.TabIndex = 4
         Me.GridControl2.UseEmbeddedNavigator = True
         Me.GridControl2.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView2})
@@ -2871,6 +2924,15 @@ Partial Class FTagihanBB
         Me.GridColumn102.VisibleIndex = 1
         Me.GridColumn102.Width = 27
         '
+        'GridColumn103
+        '
+        Me.GridColumn103.Caption = "% PPn"
+        Me.GridColumn103.FieldName = "PersenPPn"
+        Me.GridColumn103.Name = "GridColumn103"
+        Me.GridColumn103.Visible = True
+        Me.GridColumn103.VisibleIndex = 9
+        Me.GridColumn103.Width = 60
+        '
         'LayoutControlGroup2
         '
         Me.LayoutControlGroup2.CustomizationFormText = "LayoutControlGroup2"
@@ -2879,7 +2941,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup2.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem18, Me.LayoutControlItem32, Me.EmptySpaceItem6})
         Me.LayoutControlGroup2.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup2.Name = "LayoutControlGroup2"
-        Me.LayoutControlGroup2.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControlGroup2.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControlGroup2.Text = "LayoutControlGroup2"
         Me.LayoutControlGroup2.TextVisible = False
         '
@@ -2889,7 +2951,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem18.CustomizationFormText = "LayoutControlItem18"
         Me.LayoutControlItem18.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlItem18.Name = "LayoutControlItem18"
-        Me.LayoutControlItem18.Size = New System.Drawing.Size(1137, 579)
+        Me.LayoutControlItem18.Size = New System.Drawing.Size(1312, 725)
         Me.LayoutControlItem18.Text = "LayoutControlItem18"
         Me.LayoutControlItem18.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem18.TextToControlDistance = 0
@@ -2899,7 +2961,7 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem32.Control = Me.BExExcel
         Me.LayoutControlItem32.CustomizationFormText = "LayoutControlItem32"
-        Me.LayoutControlItem32.Location = New System.Drawing.Point(1035, 579)
+        Me.LayoutControlItem32.Location = New System.Drawing.Point(1210, 725)
         Me.LayoutControlItem32.MaxSize = New System.Drawing.Size(102, 34)
         Me.LayoutControlItem32.MinSize = New System.Drawing.Size(102, 34)
         Me.LayoutControlItem32.Name = "LayoutControlItem32"
@@ -2914,18 +2976,19 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem6.AllowHotTrack = False
         Me.EmptySpaceItem6.CustomizationFormText = "EmptySpaceItem6"
-        Me.EmptySpaceItem6.Location = New System.Drawing.Point(0, 579)
+        Me.EmptySpaceItem6.Location = New System.Drawing.Point(0, 725)
         Me.EmptySpaceItem6.Name = "EmptySpaceItem6"
-        Me.EmptySpaceItem6.Size = New System.Drawing.Size(1035, 34)
+        Me.EmptySpaceItem6.Size = New System.Drawing.Size(1210, 34)
         Me.EmptySpaceItem6.Text = "EmptySpaceItem6"
         Me.EmptySpaceItem6.TextSize = New System.Drawing.Size(0, 0)
         '
         'BackstageViewClientControl3
         '
         Me.BackstageViewClientControl3.Controls.Add(Me.LayoutControl6)
-        Me.BackstageViewClientControl3.Location = New System.Drawing.Point(213, 0)
+        Me.BackstageViewClientControl3.Location = New System.Drawing.Point(266, 0)
+        Me.BackstageViewClientControl3.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewClientControl3.Name = "BackstageViewClientControl3"
-        Me.BackstageViewClientControl3.Size = New System.Drawing.Size(1157, 633)
+        Me.BackstageViewClientControl3.Size = New System.Drawing.Size(1332, 779)
         Me.BackstageViewClientControl3.TabIndex = 2
         '
         'LayoutControl6
@@ -2945,61 +3008,67 @@ Partial Class FTagihanBB
         Me.LayoutControl6.Controls.Add(Me.CBOKatA)
         Me.LayoutControl6.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl6.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl6.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl6.Name = "LayoutControl6"
         Me.LayoutControl6.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(442, 176, 250, 350)
         Me.LayoutControl6.Root = Me.LayoutControlGroup6
-        Me.LayoutControl6.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControl6.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControl6.TabIndex = 0
         Me.LayoutControl6.Text = "LayoutControl6"
         '
         'TBPersenPPnA
         '
         Me.TBPersenPPnA.EditValue = 0
-        Me.TBPersenPPnA.Location = New System.Drawing.Point(97, 119)
+        Me.TBPersenPPnA.Location = New System.Drawing.Point(106, 119)
+        Me.TBPersenPPnA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBPersenPPnA.Name = "TBPersenPPnA"
         Me.TBPersenPPnA.Properties.Appearance.Options.UseTextOptions = True
         Me.TBPersenPPnA.Properties.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Far
-        Me.TBPersenPPnA.Size = New System.Drawing.Size(61, 20)
+        Me.TBPersenPPnA.Size = New System.Drawing.Size(52, 22)
         Me.TBPersenPPnA.StyleController = Me.LayoutControl6
         Me.TBPersenPPnA.TabIndex = 38
         '
         'CENonPTA
         '
         Me.CENonPTA.Location = New System.Drawing.Point(162, 119)
+        Me.CENonPTA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CENonPTA.Name = "CENonPTA"
         Me.CENonPTA.Properties.Caption = "Non"
-        Me.CENonPTA.Size = New System.Drawing.Size(206, 19)
+        Me.CENonPTA.Size = New System.Drawing.Size(206, 20)
         Me.CENonPTA.StyleController = Me.LayoutControl6
         Me.CENonPTA.TabIndex = 28
         '
         'CBOJnsA
         '
         Me.CBOJnsA.EditValue = ""
-        Me.CBOJnsA.Location = New System.Drawing.Point(467, 90)
+        Me.CBOJnsA.Location = New System.Drawing.Point(476, 90)
+        Me.CBOJnsA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOJnsA.Name = "CBOJnsA"
         Me.CBOJnsA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOJnsA.Properties.Items.AddRange(New Object() {"Stock", "Non Stock"})
         Me.CBOJnsA.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOJnsA.Size = New System.Drawing.Size(121, 20)
+        Me.CBOJnsA.Size = New System.Drawing.Size(112, 22)
         Me.CBOJnsA.StyleController = Me.LayoutControl6
         Me.CBOJnsA.TabIndex = 27
         '
         'CBOGolA
         '
         Me.CBOGolA.EditValue = ""
-        Me.CBOGolA.Location = New System.Drawing.Point(467, 66)
+        Me.CBOGolA.Location = New System.Drawing.Point(476, 66)
+        Me.CBOGolA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOGolA.Name = "CBOGolA"
         Me.CBOGolA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOGolA.Properties.Items.AddRange(New Object() {"Bahan", "Sparepart-Mesin"})
         Me.CBOGolA.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOGolA.Size = New System.Drawing.Size(121, 20)
+        Me.CBOGolA.Size = New System.Drawing.Size(112, 22)
         Me.CBOGolA.StyleController = Me.LayoutControl6
         Me.CBOGolA.TabIndex = 26
         '
         'BSaveA
         '
         Me.BSaveA.Image = Global.KBIS.My.Resources.Resources.Simpan
-        Me.BSaveA.Location = New System.Drawing.Point(42, 591)
+        Me.BSaveA.Location = New System.Drawing.Point(42, 737)
+        Me.BSaveA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BSaveA.Name = "BSaveA"
         Me.BSaveA.Size = New System.Drawing.Size(71, 30)
         Me.BSaveA.StyleController = Me.LayoutControl6
@@ -3009,13 +3078,14 @@ Partial Class FTagihanBB
         'DTPTanggalA
         '
         Me.DTPTanggalA.EditValue = New Date(2017, 8, 30, 8, 26, 53, 668)
-        Me.DTPTanggalA.Location = New System.Drawing.Point(97, 66)
+        Me.DTPTanggalA.Location = New System.Drawing.Point(106, 66)
+        Me.DTPTanggalA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPTanggalA.Name = "DTPTanggalA"
         Me.DTPTanggalA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTanggalA.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPTanggalA.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPTanggalA.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPTanggalA.Size = New System.Drawing.Size(131, 20)
+        Me.DTPTanggalA.Size = New System.Drawing.Size(122, 22)
         Me.DTPTanggalA.StyleController = Me.LayoutControl6
         Me.DTPTanggalA.TabIndex = 9
         '
@@ -3033,10 +3103,12 @@ Partial Class FTagihanBB
         Me.GridControl7.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl7.EmbeddedNavigator.Buttons.PrevPage.Visible = False
         Me.GridControl7.EmbeddedNavigator.Buttons.Remove.Visible = False
+        Me.GridControl7.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl7.Location = New System.Drawing.Point(42, 177)
         Me.GridControl7.MainView = Me.GridView8
+        Me.GridControl7.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl7.Name = "GridControl7"
-        Me.GridControl7.Size = New System.Drawing.Size(546, 410)
+        Me.GridControl7.Size = New System.Drawing.Size(546, 556)
         Me.GridControl7.TabIndex = 25
         Me.GridControl7.UseEmbeddedNavigator = True
         Me.GridControl7.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView8})
@@ -3096,13 +3168,14 @@ Partial Class FTagihanBB
         'DTPAkhirA
         '
         Me.DTPAkhirA.EditValue = New Date(2017, 8, 30, 8, 26, 53, 668)
-        Me.DTPAkhirA.Location = New System.Drawing.Point(252, 42)
+        Me.DTPAkhirA.Location = New System.Drawing.Point(255, 42)
+        Me.DTPAkhirA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAkhirA.Name = "DTPAkhirA"
         Me.DTPAkhirA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhirA.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhirA.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAkhirA.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAkhirA.Size = New System.Drawing.Size(126, 20)
+        Me.DTPAkhirA.Size = New System.Drawing.Size(123, 22)
         Me.DTPAkhirA.StyleController = Me.LayoutControl6
         Me.DTPAkhirA.TabIndex = 8
         '
@@ -3110,6 +3183,7 @@ Partial Class FTagihanBB
         '
         Me.BProsesA.Image = Global.KBIS.My.Resources.Resources.Proses
         Me.BProsesA.Location = New System.Drawing.Point(267, 143)
+        Me.BProsesA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BProsesA.Name = "BProsesA"
         Me.BProsesA.Size = New System.Drawing.Size(71, 30)
         Me.BProsesA.StyleController = Me.LayoutControl6
@@ -3119,35 +3193,38 @@ Partial Class FTagihanBB
         'DTPAwalA
         '
         Me.DTPAwalA.EditValue = New Date(2017, 8, 30, 8, 26, 53, 668)
-        Me.DTPAwalA.Location = New System.Drawing.Point(97, 42)
+        Me.DTPAwalA.Location = New System.Drawing.Point(106, 42)
+        Me.DTPAwalA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAwalA.Name = "DTPAwalA"
         Me.DTPAwalA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwalA.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwalA.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAwalA.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAwalA.Size = New System.Drawing.Size(131, 20)
+        Me.DTPAwalA.Size = New System.Drawing.Size(122, 22)
         Me.DTPAwalA.StyleController = Me.LayoutControl6
         Me.DTPAwalA.TabIndex = 7
         '
         'RBPPnA
         '
         Me.RBPPnA.EditValue = "Non PPn"
-        Me.RBPPnA.Location = New System.Drawing.Point(97, 90)
+        Me.RBPPnA.Location = New System.Drawing.Point(106, 90)
+        Me.RBPPnA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.RBPPnA.Name = "RBPPnA"
         Me.RBPPnA.Properties.Columns = 3
         Me.RBPPnA.Properties.Items.AddRange(New DevExpress.XtraEditors.Controls.RadioGroupItem() {New DevExpress.XtraEditors.Controls.RadioGroupItem("Non PPn", "Non PPn"), New DevExpress.XtraEditors.Controls.RadioGroupItem("Include", "Include"), New DevExpress.XtraEditors.Controls.RadioGroupItem("Exclude", "Exclude")})
-        Me.RBPPnA.Size = New System.Drawing.Size(265, 25)
+        Me.RBPPnA.Size = New System.Drawing.Size(256, 25)
         Me.RBPPnA.StyleController = Me.LayoutControl6
         Me.RBPPnA.TabIndex = 24
         '
         'SLUMtUangA
         '
         Me.SLUMtUangA.EditValue = ""
-        Me.SLUMtUangA.Location = New System.Drawing.Point(467, 42)
+        Me.SLUMtUangA.Location = New System.Drawing.Point(476, 42)
+        Me.SLUMtUangA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUMtUangA.Name = "SLUMtUangA"
         Me.SLUMtUangA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUMtUangA.Properties.View = Me.GridView7
-        Me.SLUMtUangA.Size = New System.Drawing.Size(76, 20)
+        Me.SLUMtUangA.Size = New System.Drawing.Size(67, 22)
         Me.SLUMtUangA.StyleController = Me.LayoutControl6
         Me.SLUMtUangA.TabIndex = 9
         '
@@ -3161,12 +3238,13 @@ Partial Class FTagihanBB
         'CBOKatA
         '
         Me.CBOKatA.EditValue = ""
-        Me.CBOKatA.Location = New System.Drawing.Point(467, 114)
+        Me.CBOKatA.Location = New System.Drawing.Point(476, 114)
+        Me.CBOKatA.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOKatA.Name = "CBOKatA"
         Me.CBOKatA.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOKatA.Properties.Items.AddRange(New Object() {"Import", "Lokal", "Barang Jadi"})
         Me.CBOKatA.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOKatA.Size = New System.Drawing.Size(121, 20)
+        Me.CBOKatA.Size = New System.Drawing.Size(112, 22)
         Me.CBOKatA.StyleController = Me.LayoutControl6
         Me.CBOKatA.TabIndex = 8
         '
@@ -3178,7 +3256,7 @@ Partial Class FTagihanBB
         Me.LayoutControlGroup6.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.EmptySpaceItem10, Me.EmptySpaceItem14, Me.EmptySpaceItem15, Me.EmptySpaceItem16, Me.LayoutControlItem38, Me.LayoutControlItem39, Me.LayoutControlItem40, Me.LayoutControlItem41, Me.LayoutControlItem42, Me.EmptySpaceItem19, Me.EmptySpaceItem23, Me.EmptySpaceItem24, Me.LayoutControlItem43, Me.EmptySpaceItem25, Me.EmptySpaceItem20, Me.EmptySpaceItem26, Me.EmptySpaceItem18, Me.LayoutControlItem45, Me.LayoutControlItem35, Me.LayoutControlItem37, Me.LayoutControlItem36, Me.LayoutControlItem44, Me.EmptySpaceItem21, Me.LayoutControlItem46, Me.LayoutControlItem49})
         Me.LayoutControlGroup6.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup6.Name = "LayoutControlGroup6"
-        Me.LayoutControlGroup6.Size = New System.Drawing.Size(1157, 633)
+        Me.LayoutControlGroup6.Size = New System.Drawing.Size(1332, 779)
         Me.LayoutControlGroup6.Text = "LayoutControlGroup6"
         Me.LayoutControlGroup6.TextVisible = False
         '
@@ -3190,7 +3268,7 @@ Partial Class FTagihanBB
         Me.EmptySpaceItem10.MaxSize = New System.Drawing.Size(0, 30)
         Me.EmptySpaceItem10.MinSize = New System.Drawing.Size(10, 30)
         Me.EmptySpaceItem10.Name = "EmptySpaceItem10"
-        Me.EmptySpaceItem10.Size = New System.Drawing.Size(1137, 30)
+        Me.EmptySpaceItem10.Size = New System.Drawing.Size(1312, 30)
         Me.EmptySpaceItem10.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem10.Text = "EmptySpaceItem10"
         Me.EmptySpaceItem10.TextSize = New System.Drawing.Size(0, 0)
@@ -3203,7 +3281,7 @@ Partial Class FTagihanBB
         Me.EmptySpaceItem14.MaxSize = New System.Drawing.Size(30, 0)
         Me.EmptySpaceItem14.MinSize = New System.Drawing.Size(30, 10)
         Me.EmptySpaceItem14.Name = "EmptySpaceItem14"
-        Me.EmptySpaceItem14.Size = New System.Drawing.Size(30, 583)
+        Me.EmptySpaceItem14.Size = New System.Drawing.Size(30, 729)
         Me.EmptySpaceItem14.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem14.Text = "EmptySpaceItem14"
         Me.EmptySpaceItem14.TextSize = New System.Drawing.Size(0, 0)
@@ -3212,11 +3290,11 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem15.AllowHotTrack = False
         Me.EmptySpaceItem15.CustomizationFormText = "EmptySpaceItem15"
-        Me.EmptySpaceItem15.Location = New System.Drawing.Point(1107, 30)
+        Me.EmptySpaceItem15.Location = New System.Drawing.Point(1282, 30)
         Me.EmptySpaceItem15.MaxSize = New System.Drawing.Size(30, 0)
         Me.EmptySpaceItem15.MinSize = New System.Drawing.Size(30, 10)
         Me.EmptySpaceItem15.Name = "EmptySpaceItem15"
-        Me.EmptySpaceItem15.Size = New System.Drawing.Size(30, 583)
+        Me.EmptySpaceItem15.Size = New System.Drawing.Size(30, 729)
         Me.EmptySpaceItem15.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem15.Text = "EmptySpaceItem15"
         Me.EmptySpaceItem15.TextSize = New System.Drawing.Size(0, 0)
@@ -3227,7 +3305,7 @@ Partial Class FTagihanBB
         Me.EmptySpaceItem16.CustomizationFormText = "EmptySpaceItem16"
         Me.EmptySpaceItem16.Location = New System.Drawing.Point(580, 30)
         Me.EmptySpaceItem16.Name = "EmptySpaceItem16"
-        Me.EmptySpaceItem16.Size = New System.Drawing.Size(527, 583)
+        Me.EmptySpaceItem16.Size = New System.Drawing.Size(702, 729)
         Me.EmptySpaceItem16.Text = "EmptySpaceItem16"
         Me.EmptySpaceItem16.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -3252,7 +3330,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem39.CustomizationFormText = "LayoutControlItem39"
         Me.LayoutControlItem39.Location = New System.Drawing.Point(30, 165)
         Me.LayoutControlItem39.Name = "LayoutControlItem39"
-        Me.LayoutControlItem39.Size = New System.Drawing.Size(550, 414)
+        Me.LayoutControlItem39.Size = New System.Drawing.Size(550, 560)
         Me.LayoutControlItem39.Text = "LayoutControlItem39"
         Me.LayoutControlItem39.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem39.TextToControlDistance = 0
@@ -3269,7 +3347,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem40.Size = New System.Drawing.Size(190, 24)
         Me.LayoutControlItem40.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem40.Text = "Periode"
-        Me.LayoutControlItem40.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem40.TextSize = New System.Drawing.Size(61, 16)
         '
         'LayoutControlItem41
         '
@@ -3283,7 +3361,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem41.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem41.Text = "s/d"
         Me.LayoutControlItem41.TextAlignMode = DevExpress.XtraLayout.TextAlignModeItem.AutoSize
-        Me.LayoutControlItem41.TextSize = New System.Drawing.Size(15, 13)
+        Me.LayoutControlItem41.TextSize = New System.Drawing.Size(18, 16)
         Me.LayoutControlItem41.TextToControlDistance = 5
         '
         'LayoutControlItem42
@@ -3297,7 +3375,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem42.Size = New System.Drawing.Size(190, 24)
         Me.LayoutControlItem42.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem42.Text = "Tanggal"
-        Me.LayoutControlItem42.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem42.TextSize = New System.Drawing.Size(61, 16)
         '
         'EmptySpaceItem19
         '
@@ -3336,7 +3414,7 @@ Partial Class FTagihanBB
         '
         Me.LayoutControlItem43.Control = Me.BSaveA
         Me.LayoutControlItem43.CustomizationFormText = "LayoutControlItem43"
-        Me.LayoutControlItem43.Location = New System.Drawing.Point(30, 579)
+        Me.LayoutControlItem43.Location = New System.Drawing.Point(30, 725)
         Me.LayoutControlItem43.MaxSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem43.MinSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem43.Name = "LayoutControlItem43"
@@ -3374,7 +3452,7 @@ Partial Class FTagihanBB
         '
         Me.EmptySpaceItem26.AllowHotTrack = False
         Me.EmptySpaceItem26.CustomizationFormText = "EmptySpaceItem26"
-        Me.EmptySpaceItem26.Location = New System.Drawing.Point(105, 579)
+        Me.EmptySpaceItem26.Location = New System.Drawing.Point(105, 725)
         Me.EmptySpaceItem26.Name = "EmptySpaceItem26"
         Me.EmptySpaceItem26.Size = New System.Drawing.Size(475, 34)
         Me.EmptySpaceItem26.Text = "EmptySpaceItem26"
@@ -3401,7 +3479,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem45.Size = New System.Drawing.Size(180, 24)
         Me.LayoutControlItem45.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem45.Text = "Jenis"
-        Me.LayoutControlItem45.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem45.TextSize = New System.Drawing.Size(61, 16)
         '
         'LayoutControlItem35
         '
@@ -3414,7 +3492,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem35.Size = New System.Drawing.Size(180, 29)
         Me.LayoutControlItem35.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem35.Text = "Kategori"
-        Me.LayoutControlItem35.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem35.TextSize = New System.Drawing.Size(61, 16)
         '
         'LayoutControlItem37
         '
@@ -3426,7 +3504,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem37.Size = New System.Drawing.Size(324, 29)
         Me.LayoutControlItem37.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem37.Text = "Tipe PPn"
-        Me.LayoutControlItem37.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem37.TextSize = New System.Drawing.Size(61, 16)
         '
         'LayoutControlItem36
         '
@@ -3439,7 +3517,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem36.Size = New System.Drawing.Size(135, 24)
         Me.LayoutControlItem36.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem36.Text = "Mata Uang"
-        Me.LayoutControlItem36.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem36.TextSize = New System.Drawing.Size(61, 16)
         '
         'LayoutControlItem44
         '
@@ -3452,7 +3530,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem44.Size = New System.Drawing.Size(180, 24)
         Me.LayoutControlItem44.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem44.Text = "Golongan"
-        Me.LayoutControlItem44.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem44.TextSize = New System.Drawing.Size(61, 16)
         '
         'EmptySpaceItem21
         '
@@ -3487,7 +3565,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem49.Size = New System.Drawing.Size(120, 24)
         Me.LayoutControlItem49.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem49.Text = "% PPn"
-        Me.LayoutControlItem49.TextSize = New System.Drawing.Size(52, 13)
+        Me.LayoutControlItem49.TextSize = New System.Drawing.Size(61, 16)
         '
         'BVTTagihan_e
         '
@@ -3501,7 +3579,7 @@ Partial Class FTagihanBB
         Me.BVTTagihan_e.ContentControl = Me.BackstageViewClientControl1
         Me.BVTTagihan_e.Glyph = Global.KBIS.My.Resources.Resources.TagihanBB
         Me.BVTTagihan_e.Name = "BVTTagihan_e"
-        Me.BVTTagihan_e.Selected = False
+        Me.BVTTagihan_e.Selected = True
         '
         'BackstageViewItemSeparator1
         '
@@ -3518,7 +3596,7 @@ Partial Class FTagihanBB
         Me.BVTTagihan_s.Glyph = Global.KBIS.My.Resources.Resources.Cari
         Me.BVTTagihan_s.GlyphDisabled = Global.KBIS.My.Resources.Resources.CariD
         Me.BVTTagihan_s.Name = "BVTTagihan_s"
-        Me.BVTTagihan_s.Selected = True
+        Me.BVTTagihan_s.Selected = False
         '
         'BackstageViewItemSeparator2
         '
@@ -3603,24 +3681,16 @@ Partial Class FTagihanBB
         Me.BVBExit.GlyphDisabled = Global.KBIS.My.Resources.Resources.KeluarD
         Me.BVBExit.Name = "BVBExit"
         '
-        'GridColumn103
-        '
-        Me.GridColumn103.Caption = "% PPn"
-        Me.GridColumn103.FieldName = "PersenPPn"
-        Me.GridColumn103.Name = "GridColumn103"
-        Me.GridColumn103.Visible = True
-        Me.GridColumn103.VisibleIndex = 9
-        Me.GridColumn103.Width = 60
-        '
         'FTagihanBB
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1370, 633)
+        Me.ClientSize = New System.Drawing.Size(1598, 779)
         Me.Controls.Add(Me.BackstageViewControl1)
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.LookAndFeel.SkinName = "Blue"
         Me.LookAndFeel.UseDefaultLookAndFeel = False
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.Name = "FTagihanBB"
         Me.Text = ".: Tagihan Bahan Baku :."
         Me.BackstageViewControl1.ResumeLayout(False)
