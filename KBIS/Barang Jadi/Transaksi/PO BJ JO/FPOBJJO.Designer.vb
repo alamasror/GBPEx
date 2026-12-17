@@ -465,7 +465,7 @@ Partial Class FPOBJJO
         '
         'CBOJenis
         '
-        Me.CBOJenis.EditValue = ""
+        Me.CBOJenis.EditValue = "PO Marketing"
         Me.CBOJenis.Location = New System.Drawing.Point(99, 134)
         Me.CBOJenis.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOJenis.Name = "CBOJenis"
@@ -650,7 +650,7 @@ Partial Class FPOBJJO
         Me.GridColumn3.OptionsColumn.AllowEdit = False
         Me.GridColumn3.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn3.Visible = True
-        Me.GridColumn3.VisibleIndex = 1
+        Me.GridColumn3.VisibleIndex = 0
         Me.GridColumn3.Width = 104
         '
         'GridColumn4
@@ -661,7 +661,7 @@ Partial Class FPOBJJO
         Me.GridColumn4.OptionsColumn.AllowEdit = False
         Me.GridColumn4.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn4.Visible = True
-        Me.GridColumn4.VisibleIndex = 2
+        Me.GridColumn4.VisibleIndex = 1
         Me.GridColumn4.Width = 194
         '
         'GridColumn5
@@ -672,7 +672,7 @@ Partial Class FPOBJJO
         Me.GridColumn5.OptionsColumn.AllowEdit = False
         Me.GridColumn5.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn5.Visible = True
-        Me.GridColumn5.VisibleIndex = 4
+        Me.GridColumn5.VisibleIndex = 3
         Me.GridColumn5.Width = 33
         '
         'GridColumn6
@@ -685,7 +685,7 @@ Partial Class FPOBJJO
         Me.GridColumn6.OptionsColumn.AllowEdit = False
         Me.GridColumn6.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn6.Visible = True
-        Me.GridColumn6.VisibleIndex = 6
+        Me.GridColumn6.VisibleIndex = 5
         Me.GridColumn6.Width = 40
         '
         'GridColumn7
@@ -698,7 +698,7 @@ Partial Class FPOBJJO
         Me.GridColumn7.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn7.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "Qty", "{0:n1}")})
         Me.GridColumn7.Visible = True
-        Me.GridColumn7.VisibleIndex = 7
+        Me.GridColumn7.VisibleIndex = 6
         Me.GridColumn7.Width = 46
         '
         'GridColumn8
@@ -711,7 +711,7 @@ Partial Class FPOBJJO
         Me.GridColumn8.OptionsColumn.AllowEdit = False
         Me.GridColumn8.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn8.Visible = True
-        Me.GridColumn8.VisibleIndex = 11
+        Me.GridColumn8.VisibleIndex = 10
         Me.GridColumn8.Width = 92
         '
         'GridColumn9
@@ -725,7 +725,7 @@ Partial Class FPOBJJO
         Me.GridColumn9.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn9.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "HarAkhir", "{0:n2}")})
         Me.GridColumn9.Visible = True
-        Me.GridColumn9.VisibleIndex = 12
+        Me.GridColumn9.VisibleIndex = 11
         Me.GridColumn9.Width = 91
         '
         'GridColumn10
@@ -736,7 +736,7 @@ Partial Class FPOBJJO
         Me.GridColumn10.OptionsColumn.AllowEdit = False
         Me.GridColumn10.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn10.Visible = True
-        Me.GridColumn10.VisibleIndex = 3
+        Me.GridColumn10.VisibleIndex = 2
         '
         'GridColumn11
         '
@@ -746,7 +746,7 @@ Partial Class FPOBJJO
         Me.GridColumn11.OptionsColumn.AllowEdit = False
         Me.GridColumn11.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn11.Visible = True
-        Me.GridColumn11.VisibleIndex = 5
+        Me.GridColumn11.VisibleIndex = 4
         Me.GridColumn11.Width = 43
         '
         'GridColumn32
@@ -759,7 +759,7 @@ Partial Class FPOBJJO
         Me.GridColumn32.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn32.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "QtyPol", "{0:n1}")})
         Me.GridColumn32.Visible = True
-        Me.GridColumn32.VisibleIndex = 8
+        Me.GridColumn32.VisibleIndex = 7
         Me.GridColumn32.Width = 56
         '
         'GridColumn34
@@ -785,8 +785,6 @@ Partial Class FPOBJJO
         Me.GridColumn39.Name = "GridColumn39"
         Me.GridColumn39.OptionsColumn.AllowEdit = False
         Me.GridColumn39.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
-        Me.GridColumn39.Visible = True
-        Me.GridColumn39.VisibleIndex = 0
         Me.GridColumn39.Width = 73
         '
         'GridColumn47
@@ -798,7 +796,7 @@ Partial Class FPOBJJO
         Me.GridColumn47.Name = "GridColumn47"
         Me.GridColumn47.OptionsColumn.AllowEdit = False
         Me.GridColumn47.Visible = True
-        Me.GridColumn47.VisibleIndex = 13
+        Me.GridColumn47.VisibleIndex = 12
         Me.GridColumn47.Width = 86
         '
         'GridColumn49
@@ -811,7 +809,7 @@ Partial Class FPOBJJO
         Me.GridColumn49.OptionsColumn.AllowEdit = False
         Me.GridColumn49.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "Psg", "{0:n1}")})
         Me.GridColumn49.Visible = True
-        Me.GridColumn49.VisibleIndex = 9
+        Me.GridColumn49.VisibleIndex = 8
         Me.GridColumn49.Width = 51
         '
         'GridColumn50
@@ -824,7 +822,7 @@ Partial Class FPOBJJO
         Me.GridColumn50.OptionsColumn.AllowEdit = False
         Me.GridColumn50.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "PsgPol", "{0:n1}")})
         Me.GridColumn50.Visible = True
-        Me.GridColumn50.VisibleIndex = 10
+        Me.GridColumn50.VisibleIndex = 9
         Me.GridColumn50.Width = 58
         '
         'GridColumn58
@@ -859,7 +857,7 @@ Partial Class FPOBJJO
         '
         'TBPOCust
         '
-        Me.TBPOCust.EditValue = ""
+        Me.TBPOCust.EditValue = "-"
         Me.TBPOCust.Location = New System.Drawing.Point(99, 86)
         Me.TBPOCust.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBPOCust.Name = "TBPOCust"

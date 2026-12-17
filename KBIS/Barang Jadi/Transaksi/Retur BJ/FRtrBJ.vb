@@ -363,7 +363,7 @@ Public Class FRtrBJ
         End If
 
         Me.TBKode.EditValue = "--"
-        Me.SLUGrup.EditValue = ""
+        Me.SLUGrup.EditValue = "Job Order"
         Me.CBOPrefSJ.EditValue = ""
         Me.SPSJ.EditValue = ""
         Me.TBPajak.EditValue = ""
@@ -1588,6 +1588,10 @@ Public Class FRtrBJ
     End Sub
 
     Private Sub BVTRetur_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTRetur_s.SelectedChanged
+
+    End Sub
+
+    Private Sub SLUGrup_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGrup.EditValueChanged
 
     End Sub
 End Class

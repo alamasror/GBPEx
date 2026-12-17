@@ -357,7 +357,7 @@ Public Class FByrPiut
             Me.TBKode.EditValue = "--"
         End If
 
-        Me.CBOJenis.EditValue = ""
+        Me.CBOJenis.EditValue = "Non Retur"
         Me.SLUCust.EditValue = ""
         Me.SLUMtUang.EditValue = "IDR"
         Me.MKet.EditValue = ""
@@ -1345,5 +1345,9 @@ Public Class FByrPiut
         If e.KeyChar = "'" Then
             e.Handled = True
         End If
+    End Sub
+
+    Private Sub CBOJenis_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBOJenis.SelectedIndexChanged
+
     End Sub
 End Class

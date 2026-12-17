@@ -143,9 +143,11 @@ Public Class FFtBJ
         End Try
         cmsl.Fill(DsMaster, "M_UsGrupLUE")
 
-        Me.SLUGrup.Properties.DataSource = DsMaster.Tables("M_UsGrupLUE")
-        Me.SLUGrup.Properties.DisplayMember = "Grup"
-        Me.SLUGrup.Properties.ValueMember = "Grup"
+        SLUGrup.EditValue = "Job Order"
+
+        '  Me.SLUGrup.Properties.DataSource = DsMaster.Tables("M_UsGrupLUE")
+        ' Me.SLUGrup.Properties.DisplayMember = "Grup"
+        'Me.SLUGrup.Properties.ValueMember = "Grup"
 
         If Gol = "Job Order" Then
             cmsl = New SqlDataAdapter("Select SalID,Area,Nama From M_Sales Where Aktif='True' and Gol='" & Gol & "'", koneksi)
@@ -535,7 +537,7 @@ Public Class FFtBJ
         'End If
 
         Me.TBKode.EditValue = "--"
-        Me.SLUGrup.EditValue = ""
+        Me.SLUGrup.EditValue = "Job Order"
         Me.SLUSJID.EditValue = ""
         Me.TBPajak.EditValue = ""
         Me.SLUSales.EditValue = ""
@@ -656,7 +658,9 @@ Public Class FFtBJ
             Me.SLUGd.EditValue = Me.GridView2.GetFocusedDataRow.Item("GdID")
             Me.SLUCust.EditValue = Me.GridView2.GetFocusedDataRow.Item("CustID")
 
+
             If Not IsDBNull(Me.SLUCust.EditValue) Then
+
                 cmsl = New SqlDataAdapter("Select JnsCustID,Jenis,Harga From M_JnsCust Where Aktif='True'", koneksi)
                 cmsl.TableMappings.Add("Table", "M_JnsCustFt" & Gol)
                 cmsl.Fill(DsMaster, "M_JnsCustFt" & Gol)
@@ -1002,8 +1006,9 @@ Public Class FFtBJ
                 Exit Sub
             End If
         End If
+        'MsgBox(DsMaster.Tables("M_CustFt" & Gol).Select("CustID = '" & Me.SLUCust.EditValue & "'")(0).Item("JT"))
 
-        JT = DsMaster.Tables("M_CustFt" & Gol).Select("CustID = '" & Me.SLUCust.EditValue & "'")(0).Item("JT")
+        'JT = DsMaster.Tables("M_CustFt" & Gol).Select("CustID = '" & Me.SLUCust.EditValue & "'")(0).Item("JT")
 
         Select Case Indicator
             Case 100
@@ -2420,6 +2425,10 @@ Public Class FFtBJ
     End Sub
 
     Private Sub SLUGd_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGd.EditValueChanged
+
+    End Sub
+
+    Private Sub SLUGrup_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGrup.EditValueChanged
 
     End Sub
 End Class

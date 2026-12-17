@@ -324,10 +324,12 @@ Public Class FTrmBJ
             Me.TBKode.EditValue = "--"
         End If
 
-        Me.SLUGrup.EditValue = ""
+
+        Me.SLUGrup.EditValue = "Job Order"
+        Me.CBOJns.EditValue = "PO"
         Me.SLUSupp.EditValue = ""
         Me.SLUPOID.EditValue = ""
-        Me.TBSJ.EditValue = ""
+        Me.TBSJ.EditValue = "-"
         Me.SLUGd.EditValue = ""
         Me.MKet.EditValue = ""
         Me.RBPPn.EditValue = "Non PPn"
@@ -335,7 +337,7 @@ Public Class FTrmBJ
         MtUang = "IDR"
 
         If Manual = True Then
-            Me.CBOJns.EditValue = "Lain-Lain"
+            Me.CBOJns.EditValue = "PO"
             Me.LCIPO.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Always
 
         Else
@@ -1064,6 +1066,10 @@ Public Class FTrmBJ
     End Sub
 
     Private Sub BVTTrmBJ_s_SelectedChanged(sender As Object, e As DevExpress.XtraBars.Ribbon.BackstageViewItemEventArgs) Handles BVTTrmBJ_s.SelectedChanged
+
+    End Sub
+
+    Private Sub SLUGrup_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGrup.EditValueChanged
 
     End Sub
 End Class

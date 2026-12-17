@@ -7,6 +7,9 @@ Public Class FArusHutSupp
     Dim koneksi As New SqlConnection(GlobalKoneksi)
     Dim DsLapF As New System.Data.DataSet
 
+
+
+
 #Region "Export Excel"
 
     Private Sub OpenFile(ByVal fileName As String)
@@ -60,6 +63,8 @@ Public Class FArusHutSupp
 #End Region
 
     Private Sub FArusHutSupp_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+
         Me.DTPAwal.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, 1)
         Me.DTPAkhir.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, Date.DaysInMonth(MainModule.periodeTahun, MainModule.periodeBulan))
 
@@ -70,9 +75,11 @@ Public Class FArusHutSupp
         DsMaster.Tables("M_CurrLUE").Clear()
         cmsl.Fill(DsMaster, "M_CurrLUE")
 
+
         Me.SLUMtUang.Properties.DataSource = DsMaster.Tables("M_CurrLUE")
         Me.SLUMtUang.Properties.DisplayMember = "MtUang"
         Me.SLUMtUang.Properties.ValueMember = "MtUang"
+        Me.SLUMtUang.EditValue = "IDR"
     End Sub
 
     Private Sub BProses_Click(sender As Object, e As EventArgs) Handles BProses.Click
@@ -102,5 +109,9 @@ Public Class FArusHutSupp
             ExportTo(New ExportXlsProvider(fileName))
             OpenFile(fileName)
         End If
+    End Sub
+
+    Private Sub SLUMtUang_EditValueChanged(sender As Object, e As EventArgs) Handles SLUMtUang.EditValueChanged
+
     End Sub
 End Class

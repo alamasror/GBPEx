@@ -103,9 +103,10 @@ Partial Class FKrtStokBJ
         Me.LayoutControl1.Controls.Add(Me.DTPAwal)
         Me.LayoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl1.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl1.Name = "LayoutControl1"
         Me.LayoutControl1.Root = Me.LayoutControlGroup1
-        Me.LayoutControl1.Size = New System.Drawing.Size(687, 482)
+        Me.LayoutControl1.Size = New System.Drawing.Size(801, 593)
         Me.LayoutControl1.TabIndex = 0
         Me.LayoutControl1.Text = "LayoutControl1"
         '
@@ -113,6 +114,7 @@ Partial Class FKrtStokBJ
         '
         Me.BProses.Image = Global.KBIS.My.Resources.Resources.Proses
         Me.BProses.Location = New System.Drawing.Point(212, 104)
+        Me.BProses.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BProses.Name = "BProses"
         Me.BProses.Size = New System.Drawing.Size(70, 30)
         Me.BProses.StyleController = Me.LayoutControl1
@@ -121,12 +123,13 @@ Partial Class FKrtStokBJ
         '
         'SLUGrup
         '
-        Me.SLUGrup.EditValue = ""
-        Me.SLUGrup.Location = New System.Drawing.Point(80, 32)
+        Me.SLUGrup.EditValue = "Job Order"
+        Me.SLUGrup.Location = New System.Drawing.Point(92, 32)
+        Me.SLUGrup.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUGrup.Name = "SLUGrup"
         Me.SLUGrup.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUGrup.Properties.View = Me.GridView2
-        Me.SLUGrup.Size = New System.Drawing.Size(228, 20)
+        Me.SLUGrup.Size = New System.Drawing.Size(216, 22)
         Me.SLUGrup.StyleController = Me.LayoutControl1
         Me.SLUGrup.TabIndex = 15
         '
@@ -140,19 +143,21 @@ Partial Class FKrtStokBJ
         'CBOPilihUk
         '
         Me.CBOPilihUk.EditValue = ""
-        Me.CBOPilihUk.Location = New System.Drawing.Point(80, 109)
+        Me.CBOPilihUk.Location = New System.Drawing.Point(92, 109)
+        Me.CBOPilihUk.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOPilihUk.Name = "CBOPilihUk"
         Me.CBOPilihUk.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOPilihUk.Properties.Items.AddRange(New Object() {"1/2 Halaman", "1 Halaman"})
         Me.CBOPilihUk.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOPilihUk.Size = New System.Drawing.Size(128, 20)
+        Me.CBOPilihUk.Size = New System.Drawing.Size(116, 22)
         Me.CBOPilihUk.StyleController = Me.LayoutControl1
         Me.CBOPilihUk.TabIndex = 9
         '
         'BPreview
         '
         Me.BPreview.Image = Global.KBIS.My.Resources.Resources.Preview
-        Me.BPreview.Location = New System.Drawing.Point(227, 442)
+        Me.BPreview.Location = New System.Drawing.Point(227, 553)
+        Me.BPreview.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BPreview.Name = "BPreview"
         Me.BPreview.Size = New System.Drawing.Size(74, 28)
         Me.BPreview.StyleController = Me.LayoutControl1
@@ -173,10 +178,12 @@ Partial Class FKrtStokBJ
         Me.GridControl1.EmbeddedNavigator.Buttons.Prev.Visible = False
         Me.GridControl1.EmbeddedNavigator.Buttons.PrevPage.Visible = False
         Me.GridControl1.EmbeddedNavigator.Buttons.Remove.Visible = False
+        Me.GridControl1.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Location = New System.Drawing.Point(12, 138)
         Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Name = "GridControl1"
-        Me.GridControl1.Size = New System.Drawing.Size(504, 300)
+        Me.GridControl1.Size = New System.Drawing.Size(504, 411)
         Me.GridControl1.TabIndex = 7
         Me.GridControl1.UseEmbeddedNavigator = True
         Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
@@ -236,11 +243,12 @@ Partial Class FKrtStokBJ
         'SLUGudang
         '
         Me.SLUGudang.EditValue = ""
-        Me.SLUGudang.Location = New System.Drawing.Point(80, 80)
+        Me.SLUGudang.Location = New System.Drawing.Point(92, 80)
+        Me.SLUGudang.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUGudang.Name = "SLUGudang"
         Me.SLUGudang.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUGudang.Properties.View = Me.SearchLookUpEdit1View
-        Me.SLUGudang.Size = New System.Drawing.Size(228, 20)
+        Me.SLUGudang.Size = New System.Drawing.Size(216, 22)
         Me.SLUGudang.StyleController = Me.LayoutControl1
         Me.SLUGudang.TabIndex = 6
         '
@@ -254,26 +262,28 @@ Partial Class FKrtStokBJ
         'DTPAkhir
         '
         Me.DTPAkhir.EditValue = New Date(2016, 3, 16, 11, 11, 39, 26)
-        Me.DTPAkhir.Location = New System.Drawing.Point(232, 56)
+        Me.DTPAkhir.Location = New System.Drawing.Point(235, 56)
+        Me.DTPAkhir.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAkhir.Name = "DTPAkhir"
         Me.DTPAkhir.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhir.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhir.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAkhir.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAkhir.Size = New System.Drawing.Size(131, 20)
+        Me.DTPAkhir.Size = New System.Drawing.Size(128, 22)
         Me.DTPAkhir.StyleController = Me.LayoutControl1
         Me.DTPAkhir.TabIndex = 5
         '
         'DTPAwal
         '
         Me.DTPAwal.EditValue = New Date(2016, 3, 16, 11, 11, 39, 26)
-        Me.DTPAwal.Location = New System.Drawing.Point(80, 56)
+        Me.DTPAwal.Location = New System.Drawing.Point(92, 56)
+        Me.DTPAwal.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAwal.Name = "DTPAwal"
         Me.DTPAwal.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwal.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwal.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAwal.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAwal.Size = New System.Drawing.Size(128, 20)
+        Me.DTPAwal.Size = New System.Drawing.Size(116, 22)
         Me.DTPAwal.StyleController = Me.LayoutControl1
         Me.DTPAwal.TabIndex = 4
         '
@@ -286,7 +296,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup1.Name = "LayoutControlGroup1"
         Me.LayoutControlGroup1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 10)
-        Me.LayoutControlGroup1.Size = New System.Drawing.Size(687, 482)
+        Me.LayoutControlGroup1.Size = New System.Drawing.Size(801, 593)
         Me.LayoutControlGroup1.Text = "LayoutControlGroup1"
         Me.LayoutControlGroup1.TextVisible = False
         '
@@ -297,7 +307,7 @@ Partial Class FKrtStokBJ
         Me.EmptySpaceItem4.Location = New System.Drawing.Point(518, 30)
         Me.EmptySpaceItem4.MinSize = New System.Drawing.Size(104, 24)
         Me.EmptySpaceItem4.Name = "EmptySpaceItem4"
-        Me.EmptySpaceItem4.Size = New System.Drawing.Size(169, 442)
+        Me.EmptySpaceItem4.Size = New System.Drawing.Size(283, 553)
         Me.EmptySpaceItem4.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem4.Text = "EmptySpaceItem4"
         Me.EmptySpaceItem4.TextSize = New System.Drawing.Size(0, 0)
@@ -313,7 +323,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem3.Size = New System.Drawing.Size(300, 24)
         Me.LayoutControlItem3.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem3.Text = "Gudang"
-        Me.LayoutControlItem3.TextSize = New System.Drawing.Size(65, 13)
+        Me.LayoutControlItem3.TextSize = New System.Drawing.Size(77, 16)
         '
         'LayoutControlItem4
         '
@@ -323,7 +333,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem4.MaxSize = New System.Drawing.Size(508, 0)
         Me.LayoutControlItem4.MinSize = New System.Drawing.Size(508, 24)
         Me.LayoutControlItem4.Name = "LayoutControlItem4"
-        Me.LayoutControlItem4.Size = New System.Drawing.Size(508, 304)
+        Me.LayoutControlItem4.Size = New System.Drawing.Size(508, 415)
         Me.LayoutControlItem4.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem4.Text = "LayoutControlItem4"
         Me.LayoutControlItem4.TextSize = New System.Drawing.Size(0, 0)
@@ -334,7 +344,7 @@ Partial Class FKrtStokBJ
         '
         Me.LayoutControlItem5.Control = Me.BPreview
         Me.LayoutControlItem5.CustomizationFormText = "LayoutControlItem5"
-        Me.LayoutControlItem5.Location = New System.Drawing.Point(225, 440)
+        Me.LayoutControlItem5.Location = New System.Drawing.Point(225, 551)
         Me.LayoutControlItem5.MaxSize = New System.Drawing.Size(78, 32)
         Me.LayoutControlItem5.MinSize = New System.Drawing.Size(78, 32)
         Me.LayoutControlItem5.Name = "LayoutControlItem5"
@@ -349,7 +359,7 @@ Partial Class FKrtStokBJ
         '
         Me.EmptySpaceItem6.AllowHotTrack = False
         Me.EmptySpaceItem6.CustomizationFormText = "EmptySpaceItem6"
-        Me.EmptySpaceItem6.Location = New System.Drawing.Point(303, 440)
+        Me.EmptySpaceItem6.Location = New System.Drawing.Point(303, 551)
         Me.EmptySpaceItem6.Name = "EmptySpaceItem6"
         Me.EmptySpaceItem6.Size = New System.Drawing.Size(215, 32)
         Me.EmptySpaceItem6.Text = "EmptySpaceItem6"
@@ -359,7 +369,7 @@ Partial Class FKrtStokBJ
         '
         Me.EmptySpaceItem8.AllowHotTrack = False
         Me.EmptySpaceItem8.CustomizationFormText = "EmptySpaceItem8"
-        Me.EmptySpaceItem8.Location = New System.Drawing.Point(10, 440)
+        Me.EmptySpaceItem8.Location = New System.Drawing.Point(10, 551)
         Me.EmptySpaceItem8.MaxSize = New System.Drawing.Size(215, 0)
         Me.EmptySpaceItem8.MinSize = New System.Drawing.Size(215, 10)
         Me.EmptySpaceItem8.Name = "EmptySpaceItem8"
@@ -379,7 +389,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem1.Size = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem1.Text = "Periode"
-        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(65, 13)
+        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(77, 16)
         '
         'EmptySpaceItem7
         '
@@ -399,7 +409,7 @@ Partial Class FKrtStokBJ
         Me.EmptySpaceItem1.MaxSize = New System.Drawing.Size(10, 0)
         Me.EmptySpaceItem1.MinSize = New System.Drawing.Size(10, 10)
         Me.EmptySpaceItem1.Name = "EmptySpaceItem1"
-        Me.EmptySpaceItem1.Size = New System.Drawing.Size(10, 442)
+        Me.EmptySpaceItem1.Size = New System.Drawing.Size(10, 553)
         Me.EmptySpaceItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem1.Text = "EmptySpaceItem1"
         Me.EmptySpaceItem1.TextSize = New System.Drawing.Size(0, 0)
@@ -418,10 +428,10 @@ Partial Class FKrtStokBJ
         Me.ESIGol.MaxSize = New System.Drawing.Size(0, 30)
         Me.ESIGol.MinSize = New System.Drawing.Size(10, 30)
         Me.ESIGol.Name = "ESIGol"
-        Me.ESIGol.Size = New System.Drawing.Size(687, 30)
+        Me.ESIGol.Size = New System.Drawing.Size(801, 30)
         Me.ESIGol.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.ESIGol.Text = "Golongan"
-        Me.ESIGol.TextSize = New System.Drawing.Size(65, 0)
+        Me.ESIGol.TextSize = New System.Drawing.Size(77, 0)
         Me.ESIGol.TextVisible = True
         '
         'LayoutControlItem6
@@ -436,7 +446,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem6.Size = New System.Drawing.Size(200, 34)
         Me.LayoutControlItem6.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem6.Text = "Ukuran Cetak"
-        Me.LayoutControlItem6.TextSize = New System.Drawing.Size(65, 13)
+        Me.LayoutControlItem6.TextSize = New System.Drawing.Size(77, 16)
         '
         'EmptySpaceItem2
         '
@@ -459,7 +469,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem7.Size = New System.Drawing.Size(300, 24)
         Me.LayoutControlItem7.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem7.Text = "Grup"
-        Me.LayoutControlItem7.TextSize = New System.Drawing.Size(65, 13)
+        Me.LayoutControlItem7.TextSize = New System.Drawing.Size(77, 16)
         '
         'LayoutControlItem8
         '
@@ -488,7 +498,7 @@ Partial Class FKrtStokBJ
         Me.LayoutControlItem2.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem2.Text = "s/d"
         Me.LayoutControlItem2.TextAlignMode = DevExpress.XtraLayout.TextAlignModeItem.AutoSize
-        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(15, 13)
+        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(18, 16)
         Me.LayoutControlItem2.TextToControlDistance = 5
         '
         'EmptySpaceItem3
@@ -552,13 +562,14 @@ Partial Class FKrtStokBJ
         '
         'FKrtStokBJ
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(687, 482)
+        Me.ClientSize = New System.Drawing.Size(801, 593)
         Me.Controls.Add(Me.LayoutControl1)
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.LookAndFeel.SkinName = "Blue"
         Me.LookAndFeel.UseDefaultLookAndFeel = False
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.Name = "FKrtStokBJ"
         Me.Text = ".: Filter Kartu Stok Barang Jadi :."
         CType(Me.LayoutControl1, System.ComponentModel.ISupportInitialize).EndInit()

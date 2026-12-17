@@ -80,44 +80,48 @@ Partial Class FPilihPeriode
         Me.LayoutControl1.Controls.Add(Me.DTPAwal)
         Me.LayoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl1.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl1.Name = "LayoutControl1"
         Me.LayoutControl1.Root = Me.LayoutControlGroup1
-        Me.LayoutControl1.Size = New System.Drawing.Size(396, 194)
+        Me.LayoutControl1.Size = New System.Drawing.Size(462, 239)
         Me.LayoutControl1.TabIndex = 0
         Me.LayoutControl1.Text = "LayoutControl1"
         '
         'CBOKat
         '
         Me.CBOKat.EditValue = ""
-        Me.CBOKat.Location = New System.Drawing.Point(76, 104)
+        Me.CBOKat.Location = New System.Drawing.Point(85, 106)
+        Me.CBOKat.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOKat.Name = "CBOKat"
         Me.CBOKat.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOKat.Properties.Items.AddRange(New Object() {"Semua", "Export", "Import", "Lokal"})
         Me.CBOKat.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOKat.Size = New System.Drawing.Size(112, 20)
+        Me.CBOKat.Size = New System.Drawing.Size(103, 22)
         Me.CBOKat.StyleController = Me.LayoutControl1
         Me.CBOKat.TabIndex = 9
         '
         'CBOTipePPn
         '
         Me.CBOTipePPn.EditValue = ""
-        Me.CBOTipePPn.Location = New System.Drawing.Point(76, 80)
+        Me.CBOTipePPn.Location = New System.Drawing.Point(85, 82)
+        Me.CBOTipePPn.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOTipePPn.Name = "CBOTipePPn"
         Me.CBOTipePPn.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.CBOTipePPn.Properties.Items.AddRange(New Object() {"Semua", "PPn", "Non PPn"})
         Me.CBOTipePPn.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOTipePPn.Size = New System.Drawing.Size(117, 20)
+        Me.CBOTipePPn.Size = New System.Drawing.Size(108, 22)
         Me.CBOTipePPn.StyleController = Me.LayoutControl1
         Me.CBOTipePPn.TabIndex = 8
         '
         'SLUGudang
         '
         Me.SLUGudang.EditValue = ""
-        Me.SLUGudang.Location = New System.Drawing.Point(76, 56)
+        Me.SLUGudang.Location = New System.Drawing.Point(85, 56)
+        Me.SLUGudang.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.SLUGudang.Name = "SLUGudang"
         Me.SLUGudang.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.SLUGudang.Properties.View = Me.SearchLookUpEdit1View
-        Me.SLUGudang.Size = New System.Drawing.Size(287, 20)
+        Me.SLUGudang.Size = New System.Drawing.Size(278, 22)
         Me.SLUGudang.StyleController = Me.LayoutControl1
         Me.SLUGudang.TabIndex = 7
         '
@@ -131,7 +135,8 @@ Partial Class FPilihPeriode
         'BOk
         '
         Me.BOk.Image = Global.KBIS.My.Resources.Resources.Preview
-        Me.BOk.Location = New System.Drawing.Point(160, 128)
+        Me.BOk.Location = New System.Drawing.Point(160, 130)
+        Me.BOk.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BOk.Name = "BOk"
         Me.BOk.Size = New System.Drawing.Size(76, 30)
         Me.BOk.StyleController = Me.LayoutControl1
@@ -141,26 +146,28 @@ Partial Class FPilihPeriode
         'DTPAkhir
         '
         Me.DTPAkhir.EditValue = New Date(2016, 3, 15, 9, 12, 19, 559)
-        Me.DTPAkhir.Location = New System.Drawing.Point(232, 32)
+        Me.DTPAkhir.Location = New System.Drawing.Point(235, 32)
+        Me.DTPAkhir.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAkhir.Name = "DTPAkhir"
         Me.DTPAkhir.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhir.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAkhir.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAkhir.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAkhir.Size = New System.Drawing.Size(131, 20)
+        Me.DTPAkhir.Size = New System.Drawing.Size(128, 22)
         Me.DTPAkhir.StyleController = Me.LayoutControl1
         Me.DTPAkhir.TabIndex = 5
         '
         'DTPAwal
         '
         Me.DTPAwal.EditValue = New Date(2016, 3, 15, 9, 12, 19, 559)
-        Me.DTPAwal.Location = New System.Drawing.Point(76, 32)
+        Me.DTPAwal.Location = New System.Drawing.Point(85, 32)
+        Me.DTPAwal.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.DTPAwal.Name = "DTPAwal"
         Me.DTPAwal.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwal.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
         Me.DTPAwal.Properties.Mask.EditMask = "dd MMMM yyyy"
         Me.DTPAwal.Properties.Mask.UseMaskAsDisplayFormat = True
-        Me.DTPAwal.Size = New System.Drawing.Size(132, 20)
+        Me.DTPAwal.Size = New System.Drawing.Size(123, 22)
         Me.DTPAwal.StyleController = Me.LayoutControl1
         Me.DTPAwal.TabIndex = 4
         '
@@ -172,7 +179,7 @@ Partial Class FPilihPeriode
         Me.LayoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem1, Me.LayoutControlItem2, Me.LayoutControlItem3, Me.EmptySpaceItem2, Me.EmptySpaceItem3, Me.EmptySpaceItem4, Me.EmptySpaceItem5, Me.LCIGudang, Me.LCIPPn, Me.ESIPPn, Me.EmptySpaceItem1, Me.EmptySpaceItem6, Me.LCIKat, Me.EmptySpaceItem7})
         Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup1.Name = "LayoutControlGroup1"
-        Me.LayoutControlGroup1.Size = New System.Drawing.Size(396, 194)
+        Me.LayoutControlGroup1.Size = New System.Drawing.Size(462, 239)
         Me.LayoutControlGroup1.Text = "LayoutControlGroup1"
         Me.LayoutControlGroup1.TextVisible = False
         '
@@ -187,7 +194,7 @@ Partial Class FPilihPeriode
         Me.LayoutControlItem1.Size = New System.Drawing.Size(180, 24)
         Me.LayoutControlItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem1.Text = "Periode"
-        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(41, 13)
+        Me.LayoutControlItem1.TextSize = New System.Drawing.Size(50, 16)
         '
         'LayoutControlItem2
         '
@@ -201,14 +208,14 @@ Partial Class FPilihPeriode
         Me.LayoutControlItem2.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem2.Text = "s/d"
         Me.LayoutControlItem2.TextAlignMode = DevExpress.XtraLayout.TextAlignModeItem.AutoSize
-        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(15, 13)
+        Me.LayoutControlItem2.TextSize = New System.Drawing.Size(18, 16)
         Me.LayoutControlItem2.TextToControlDistance = 5
         '
         'LayoutControlItem3
         '
         Me.LayoutControlItem3.Control = Me.BOk
         Me.LayoutControlItem3.CustomizationFormText = "LayoutControlItem3"
-        Me.LayoutControlItem3.Location = New System.Drawing.Point(148, 116)
+        Me.LayoutControlItem3.Location = New System.Drawing.Point(148, 118)
         Me.LayoutControlItem3.MaxSize = New System.Drawing.Size(80, 34)
         Me.LayoutControlItem3.MinSize = New System.Drawing.Size(80, 34)
         Me.LayoutControlItem3.Name = "LayoutControlItem3"
@@ -227,7 +234,7 @@ Partial Class FPilihPeriode
         Me.EmptySpaceItem2.MaxSize = New System.Drawing.Size(20, 0)
         Me.EmptySpaceItem2.MinSize = New System.Drawing.Size(20, 10)
         Me.EmptySpaceItem2.Name = "EmptySpaceItem2"
-        Me.EmptySpaceItem2.Size = New System.Drawing.Size(20, 130)
+        Me.EmptySpaceItem2.Size = New System.Drawing.Size(20, 132)
         Me.EmptySpaceItem2.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem2.Text = "EmptySpaceItem2"
         Me.EmptySpaceItem2.TextSize = New System.Drawing.Size(0, 0)
@@ -240,7 +247,7 @@ Partial Class FPilihPeriode
         Me.EmptySpaceItem3.MaxSize = New System.Drawing.Size(20, 0)
         Me.EmptySpaceItem3.MinSize = New System.Drawing.Size(20, 10)
         Me.EmptySpaceItem3.Name = "EmptySpaceItem3"
-        Me.EmptySpaceItem3.Size = New System.Drawing.Size(21, 130)
+        Me.EmptySpaceItem3.Size = New System.Drawing.Size(87, 132)
         Me.EmptySpaceItem3.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem3.Text = "EmptySpaceItem3"
         Me.EmptySpaceItem3.TextSize = New System.Drawing.Size(0, 0)
@@ -249,7 +256,7 @@ Partial Class FPilihPeriode
         '
         Me.EmptySpaceItem4.AllowHotTrack = False
         Me.EmptySpaceItem4.CustomizationFormText = "EmptySpaceItem4"
-        Me.EmptySpaceItem4.Location = New System.Drawing.Point(20, 116)
+        Me.EmptySpaceItem4.Location = New System.Drawing.Point(20, 118)
         Me.EmptySpaceItem4.MaxSize = New System.Drawing.Size(128, 34)
         Me.EmptySpaceItem4.MinSize = New System.Drawing.Size(128, 34)
         Me.EmptySpaceItem4.Name = "EmptySpaceItem4"
@@ -262,7 +269,7 @@ Partial Class FPilihPeriode
         '
         Me.EmptySpaceItem5.AllowHotTrack = False
         Me.EmptySpaceItem5.CustomizationFormText = "EmptySpaceItem5"
-        Me.EmptySpaceItem5.Location = New System.Drawing.Point(228, 116)
+        Me.EmptySpaceItem5.Location = New System.Drawing.Point(228, 118)
         Me.EmptySpaceItem5.MaxSize = New System.Drawing.Size(127, 34)
         Me.EmptySpaceItem5.MinSize = New System.Drawing.Size(127, 34)
         Me.EmptySpaceItem5.Name = "EmptySpaceItem5"
@@ -277,30 +284,30 @@ Partial Class FPilihPeriode
         Me.LCIGudang.CustomizationFormText = "Gudang"
         Me.LCIGudang.Location = New System.Drawing.Point(20, 44)
         Me.LCIGudang.Name = "LCIGudang"
-        Me.LCIGudang.Size = New System.Drawing.Size(335, 24)
+        Me.LCIGudang.Size = New System.Drawing.Size(335, 26)
         Me.LCIGudang.Text = "Gudang"
-        Me.LCIGudang.TextSize = New System.Drawing.Size(41, 13)
+        Me.LCIGudang.TextSize = New System.Drawing.Size(50, 16)
         Me.LCIGudang.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never
         '
         'LCIPPn
         '
         Me.LCIPPn.Control = Me.CBOTipePPn
         Me.LCIPPn.CustomizationFormText = "Tipe PPn"
-        Me.LCIPPn.Location = New System.Drawing.Point(20, 68)
+        Me.LCIPPn.Location = New System.Drawing.Point(20, 70)
         Me.LCIPPn.MaxSize = New System.Drawing.Size(165, 24)
         Me.LCIPPn.MinSize = New System.Drawing.Size(165, 24)
         Me.LCIPPn.Name = "LCIPPn"
         Me.LCIPPn.Size = New System.Drawing.Size(165, 24)
         Me.LCIPPn.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LCIPPn.Text = "Tipe PPn"
-        Me.LCIPPn.TextSize = New System.Drawing.Size(41, 13)
+        Me.LCIPPn.TextSize = New System.Drawing.Size(50, 16)
         Me.LCIPPn.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never
         '
         'ESIPPn
         '
         Me.ESIPPn.AllowHotTrack = False
         Me.ESIPPn.CustomizationFormText = "ESIPPn"
-        Me.ESIPPn.Location = New System.Drawing.Point(185, 68)
+        Me.ESIPPn.Location = New System.Drawing.Point(185, 70)
         Me.ESIPPn.MinSize = New System.Drawing.Size(10, 24)
         Me.ESIPPn.Name = "ESIPPn"
         Me.ESIPPn.Size = New System.Drawing.Size(170, 24)
@@ -313,11 +320,11 @@ Partial Class FPilihPeriode
         '
         Me.EmptySpaceItem1.AllowHotTrack = False
         Me.EmptySpaceItem1.CustomizationFormText = "EmptySpaceItem1"
-        Me.EmptySpaceItem1.Location = New System.Drawing.Point(0, 150)
+        Me.EmptySpaceItem1.Location = New System.Drawing.Point(0, 152)
         Me.EmptySpaceItem1.MaxSize = New System.Drawing.Size(0, 24)
         Me.EmptySpaceItem1.MinSize = New System.Drawing.Size(104, 24)
         Me.EmptySpaceItem1.Name = "EmptySpaceItem1"
-        Me.EmptySpaceItem1.Size = New System.Drawing.Size(376, 24)
+        Me.EmptySpaceItem1.Size = New System.Drawing.Size(442, 67)
         Me.EmptySpaceItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem1.Text = "EmptySpaceItem1"
         Me.EmptySpaceItem1.TextSize = New System.Drawing.Size(0, 0)
@@ -330,7 +337,7 @@ Partial Class FPilihPeriode
         Me.EmptySpaceItem6.MaxSize = New System.Drawing.Size(0, 20)
         Me.EmptySpaceItem6.MinSize = New System.Drawing.Size(10, 20)
         Me.EmptySpaceItem6.Name = "EmptySpaceItem6"
-        Me.EmptySpaceItem6.Size = New System.Drawing.Size(376, 20)
+        Me.EmptySpaceItem6.Size = New System.Drawing.Size(442, 20)
         Me.EmptySpaceItem6.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem6.Text = "EmptySpaceItem6"
         Me.EmptySpaceItem6.TextSize = New System.Drawing.Size(0, 0)
@@ -339,21 +346,21 @@ Partial Class FPilihPeriode
         '
         Me.LCIKat.Control = Me.CBOKat
         Me.LCIKat.CustomizationFormText = "Kategori"
-        Me.LCIKat.Location = New System.Drawing.Point(20, 92)
+        Me.LCIKat.Location = New System.Drawing.Point(20, 94)
         Me.LCIKat.MaxSize = New System.Drawing.Size(160, 24)
         Me.LCIKat.MinSize = New System.Drawing.Size(160, 24)
         Me.LCIKat.Name = "LCIKat"
         Me.LCIKat.Size = New System.Drawing.Size(160, 24)
         Me.LCIKat.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LCIKat.Text = "Kategori"
-        Me.LCIKat.TextSize = New System.Drawing.Size(41, 13)
+        Me.LCIKat.TextSize = New System.Drawing.Size(50, 16)
         Me.LCIKat.Visibility = DevExpress.XtraLayout.Utils.LayoutVisibility.Never
         '
         'EmptySpaceItem7
         '
         Me.EmptySpaceItem7.AllowHotTrack = False
         Me.EmptySpaceItem7.CustomizationFormText = "EmptySpaceItem7"
-        Me.EmptySpaceItem7.Location = New System.Drawing.Point(180, 92)
+        Me.EmptySpaceItem7.Location = New System.Drawing.Point(180, 94)
         Me.EmptySpaceItem7.Name = "EmptySpaceItem7"
         Me.EmptySpaceItem7.Size = New System.Drawing.Size(175, 24)
         Me.EmptySpaceItem7.Text = "EmptySpaceItem7"
@@ -361,14 +368,15 @@ Partial Class FPilihPeriode
         '
         'FPilihPeriode
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(396, 194)
+        Me.ClientSize = New System.Drawing.Size(462, 239)
         Me.Controls.Add(Me.LayoutControl1)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.LookAndFeel.SkinName = "Blue"
         Me.LookAndFeel.UseDefaultLookAndFeel = False
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.Name = "FPilihPeriode"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = ".: Pilih Periode :."

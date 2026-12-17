@@ -222,8 +222,8 @@ Partial Class FTrmBJ
         Me.BackstageViewControl1.Location = New System.Drawing.Point(0, 0)
         Me.BackstageViewControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewControl1.Name = "BackstageViewControl1"
-        Me.BackstageViewControl1.SelectedTab = Me.BVTTrmBJ_s
-        Me.BackstageViewControl1.SelectedTabIndex = 2
+        Me.BackstageViewControl1.SelectedTab = Me.BVTTrmBJ_e
+        Me.BackstageViewControl1.SelectedTabIndex = 0
         Me.BackstageViewControl1.Size = New System.Drawing.Size(1475, 572)
         Me.BackstageViewControl1.TabIndex = 0
         Me.BackstageViewControl1.Text = "BackstageViewControl1"
@@ -281,7 +281,7 @@ Partial Class FTrmBJ
         '
         'CBOJns
         '
-        Me.CBOJns.EditValue = ""
+        Me.CBOJns.EditValue = "PO"
         Me.CBOJns.Location = New System.Drawing.Point(100, 134)
         Me.CBOJns.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOJns.Name = "CBOJns"
@@ -410,7 +410,7 @@ Partial Class FTrmBJ
         '
         'TBSJ
         '
-        Me.TBSJ.EditValue = ""
+        Me.TBSJ.EditValue = "-"
         Me.TBSJ.Location = New System.Drawing.Point(380, 136)
         Me.TBSJ.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBSJ.Name = "TBSJ"
@@ -767,7 +767,7 @@ Partial Class FTrmBJ
         Me.LayoutControlItem1.Name = "LayoutControlItem1"
         Me.LayoutControlItem1.Size = New System.Drawing.Size(200, 24)
         Me.LayoutControlItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
-        Me.LayoutControlItem1.Text = "ID Terima"
+        Me.LayoutControlItem1.Text = "NO LPB"
         Me.LayoutControlItem1.TextSize = New System.Drawing.Size(65, 16)
         '
         'LayoutControlItem6
@@ -1160,10 +1160,11 @@ Partial Class FTrmBJ
         Me.GridView2.OptionsView.ColumnAutoWidth = False
         Me.GridView2.OptionsView.ShowAutoFilterRow = True
         Me.GridView2.OptionsView.ShowGroupPanel = False
+        Me.GridView2.SortInfo.AddRange(New DevExpress.XtraGrid.Columns.GridColumnSortInfo() {New DevExpress.XtraGrid.Columns.GridColumnSortInfo(Me.GridColumn13, DevExpress.Data.ColumnSortOrder.Ascending)})
         '
         'GridColumn13
         '
-        Me.GridColumn13.Caption = "ID Terima"
+        Me.GridColumn13.Caption = "NO LPB"
         Me.GridColumn13.FieldName = "TrmID"
         Me.GridColumn13.Name = "GridColumn13"
         Me.GridColumn13.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
@@ -1440,7 +1441,7 @@ Partial Class FTrmBJ
         Me.BVTTrmBJ_e.ContentControl = Me.BackstageViewClientControl1
         Me.BVTTrmBJ_e.Glyph = Global.KBIS.My.Resources.Resources.TerimaBJ
         Me.BVTTrmBJ_e.Name = "BVTTrmBJ_e"
-        Me.BVTTrmBJ_e.Selected = False
+        Me.BVTTrmBJ_e.Selected = True
         '
         'BackstageViewItemSeparator1
         '
@@ -1457,7 +1458,7 @@ Partial Class FTrmBJ
         Me.BVTTrmBJ_s.Glyph = Global.KBIS.My.Resources.Resources.Cari
         Me.BVTTrmBJ_s.GlyphDisabled = Global.KBIS.My.Resources.Resources.CariD
         Me.BVTTrmBJ_s.Name = "BVTTrmBJ_s"
-        Me.BVTTrmBJ_s.Selected = True
+        Me.BVTTrmBJ_s.Selected = False
         '
         'BackstageViewItemSeparator2
         '

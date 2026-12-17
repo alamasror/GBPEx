@@ -10,7 +10,7 @@ Public Class FKrtStokBJ
     Public Sub New(ByVal Golongan As String)
         ' This call is required by the Windows Form Designer.
         InitializeComponent()
-
+        Me.SLUGrup.EditValue = "Job Order"
         Me.DTPAwal.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, 1)
         Me.DTPAkhir.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, Date.DaysInMonth(MainModule.periodeTahun, MainModule.periodeBulan))
         Gol = Golongan
@@ -40,7 +40,7 @@ Public Class FKrtStokBJ
         Try
             If Not IsDBNull(Me.SLUGrup.EditValue) Then
                 Dim cmsl As SqlDataAdapter
-                cmsl = New SqlDataAdapter("Select G.GdID,Nama From M_Gudang G Inner Join M_SalGd SG On G.GdID=SG.GdID Where Grup Like'" & Me.SLUGrup.EditValue & "'", koneksi)
+                cmsl = New SqlDataAdapter("Select distinct G.GdID,Nama From M_Gudang G Inner Join M_SalGd SG On G.GdID=SG.GdID Where Grup Like'" & Me.SLUGrup.EditValue & "'", koneksi)
                 cmsl.TableMappings.Add("Table", "M_GudangL" & Gol)
                 Try
                     DsMaster.Tables("M_GudangL" & Gol).Clear()
@@ -128,4 +128,11 @@ Public Class FKrtStokBJ
 
     End Sub
 
+    Private Sub SLUGudang_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGudang.EditValueChanged
+
+    End Sub
+
+    Private Sub SLUGrup_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGrup.EditValueChanged
+
+    End Sub
 End Class

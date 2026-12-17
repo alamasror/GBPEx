@@ -63,16 +63,18 @@ Partial Class FPOBJJO_a
         Me.LayoutControl1.Controls.Add(Me.GridControl1)
         Me.LayoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl1.Location = New System.Drawing.Point(0, 0)
+        Me.LayoutControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl1.Name = "LayoutControl1"
         Me.LayoutControl1.Root = Me.LayoutControlGroup1
-        Me.LayoutControl1.Size = New System.Drawing.Size(950, 400)
+        Me.LayoutControl1.Size = New System.Drawing.Size(1108, 492)
         Me.LayoutControl1.TabIndex = 0
         Me.LayoutControl1.Text = "LayoutControl1"
         '
         'BFinish
         '
         Me.BFinish.Image = Global.KBIS.My.Resources.Resources.Finish
-        Me.BFinish.Location = New System.Drawing.Point(867, 358)
+        Me.BFinish.Location = New System.Drawing.Point(1025, 450)
+        Me.BFinish.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BFinish.Name = "BFinish"
         Me.BFinish.Size = New System.Drawing.Size(71, 30)
         Me.BFinish.StyleController = Me.LayoutControl1
@@ -82,11 +84,13 @@ Partial Class FPOBJJO_a
         'GridControl1
         '
         Me.GridControl1.Cursor = System.Windows.Forms.Cursors.Default
+        Me.GridControl1.EmbeddedNavigator.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Location = New System.Drawing.Point(12, 12)
         Me.GridControl1.MainView = Me.GridView1
+        Me.GridControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.GridControl1.Name = "GridControl1"
         Me.GridControl1.RepositoryItems.AddRange(New DevExpress.XtraEditors.Repository.RepositoryItem() {Me.TBHarSat})
-        Me.GridControl1.Size = New System.Drawing.Size(926, 342)
+        Me.GridControl1.Size = New System.Drawing.Size(1084, 434)
         Me.GridControl1.TabIndex = 4
         Me.GridControl1.ViewCollection.AddRange(New DevExpress.XtraGrid.Views.Base.BaseView() {Me.GridView1})
         '
@@ -109,7 +113,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn1.OptionsColumn.AllowEdit = False
         Me.GridColumn1.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn1.Visible = True
-        Me.GridColumn1.VisibleIndex = 1
+        Me.GridColumn1.VisibleIndex = 0
         Me.GridColumn1.Width = 87
         '
         'GridColumn2
@@ -120,7 +124,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn2.OptionsColumn.AllowEdit = False
         Me.GridColumn2.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn2.Visible = True
-        Me.GridColumn2.VisibleIndex = 2
+        Me.GridColumn2.VisibleIndex = 1
         Me.GridColumn2.Width = 131
         '
         'GridColumn3
@@ -131,7 +135,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn3.OptionsColumn.AllowEdit = False
         Me.GridColumn3.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn3.Visible = True
-        Me.GridColumn3.VisibleIndex = 5
+        Me.GridColumn3.VisibleIndex = 4
         Me.GridColumn3.Width = 48
         '
         'GridColumn4
@@ -142,7 +146,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn4.OptionsColumn.AllowEdit = False
         Me.GridColumn4.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn4.Visible = True
-        Me.GridColumn4.VisibleIndex = 6
+        Me.GridColumn4.VisibleIndex = 5
         Me.GridColumn4.Width = 29
         '
         'GridColumn5
@@ -154,7 +158,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn5.Name = "GridColumn5"
         Me.GridColumn5.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn5.Visible = True
-        Me.GridColumn5.VisibleIndex = 7
+        Me.GridColumn5.VisibleIndex = 6
         Me.GridColumn5.Width = 46
         '
         'GridColumn9
@@ -165,7 +169,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn9.FieldName = "QtyPol"
         Me.GridColumn9.Name = "GridColumn9"
         Me.GridColumn9.Visible = True
-        Me.GridColumn9.VisibleIndex = 8
+        Me.GridColumn9.VisibleIndex = 7
         Me.GridColumn9.Width = 47
         '
         'GridColumn6
@@ -179,7 +183,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn6.OptionsColumn.AllowEdit = False
         Me.GridColumn6.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
         Me.GridColumn6.Visible = True
-        Me.GridColumn6.VisibleIndex = 11
+        Me.GridColumn6.VisibleIndex = 10
         Me.GridColumn6.Width = 101
         '
         'TBHarSat
@@ -201,7 +205,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn7.Name = "GridColumn7"
         Me.GridColumn7.OptionsColumn.AllowEdit = False
         Me.GridColumn7.Visible = True
-        Me.GridColumn7.VisibleIndex = 3
+        Me.GridColumn7.VisibleIndex = 2
         Me.GridColumn7.Width = 109
         '
         'GridColumn8
@@ -211,7 +215,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn8.Name = "GridColumn8"
         Me.GridColumn8.OptionsColumn.AllowEdit = False
         Me.GridColumn8.Visible = True
-        Me.GridColumn8.VisibleIndex = 4
+        Me.GridColumn8.VisibleIndex = 3
         Me.GridColumn8.Width = 31
         '
         'GridColumn10
@@ -223,7 +227,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn10.Name = "GridColumn10"
         Me.GridColumn10.OptionsColumn.AllowEdit = False
         Me.GridColumn10.Visible = True
-        Me.GridColumn10.VisibleIndex = 12
+        Me.GridColumn10.VisibleIndex = 11
         Me.GridColumn10.Width = 88
         '
         'GridColumn11
@@ -235,7 +239,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn11.Name = "GridColumn11"
         Me.GridColumn11.OptionsColumn.AllowEdit = False
         Me.GridColumn11.Visible = True
-        Me.GridColumn11.VisibleIndex = 9
+        Me.GridColumn11.VisibleIndex = 8
         Me.GridColumn11.Width = 49
         '
         'GridColumn12
@@ -247,7 +251,7 @@ Partial Class FPOBJJO_a
         Me.GridColumn12.Name = "GridColumn12"
         Me.GridColumn12.OptionsColumn.AllowEdit = False
         Me.GridColumn12.Visible = True
-        Me.GridColumn12.VisibleIndex = 10
+        Me.GridColumn12.VisibleIndex = 9
         Me.GridColumn12.Width = 53
         '
         'GridColumn13
@@ -255,8 +259,6 @@ Partial Class FPOBJJO_a
         Me.GridColumn13.Caption = "ID Style"
         Me.GridColumn13.FieldName = "StyleID"
         Me.GridColumn13.Name = "GridColumn13"
-        Me.GridColumn13.Visible = True
-        Me.GridColumn13.VisibleIndex = 0
         Me.GridColumn13.Width = 88
         '
         'GridColumn14
@@ -276,7 +278,7 @@ Partial Class FPOBJJO_a
         Me.LayoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem1, Me.LayoutControlItem2, Me.EmptySpaceItem1})
         Me.LayoutControlGroup1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup1.Name = "LayoutControlGroup1"
-        Me.LayoutControlGroup1.Size = New System.Drawing.Size(950, 400)
+        Me.LayoutControlGroup1.Size = New System.Drawing.Size(1108, 492)
         Me.LayoutControlGroup1.Text = "LayoutControlGroup1"
         Me.LayoutControlGroup1.TextVisible = False
         '
@@ -286,7 +288,7 @@ Partial Class FPOBJJO_a
         Me.LayoutControlItem1.CustomizationFormText = "LayoutControlItem1"
         Me.LayoutControlItem1.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlItem1.Name = "LayoutControlItem1"
-        Me.LayoutControlItem1.Size = New System.Drawing.Size(930, 346)
+        Me.LayoutControlItem1.Size = New System.Drawing.Size(1088, 438)
         Me.LayoutControlItem1.Text = "LayoutControlItem1"
         Me.LayoutControlItem1.TextSize = New System.Drawing.Size(0, 0)
         Me.LayoutControlItem1.TextToControlDistance = 0
@@ -296,7 +298,7 @@ Partial Class FPOBJJO_a
         '
         Me.LayoutControlItem2.Control = Me.BFinish
         Me.LayoutControlItem2.CustomizationFormText = "LayoutControlItem2"
-        Me.LayoutControlItem2.Location = New System.Drawing.Point(855, 346)
+        Me.LayoutControlItem2.Location = New System.Drawing.Point(1013, 438)
         Me.LayoutControlItem2.MaxSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem2.MinSize = New System.Drawing.Size(75, 34)
         Me.LayoutControlItem2.Name = "LayoutControlItem2"
@@ -311,9 +313,9 @@ Partial Class FPOBJJO_a
         '
         Me.EmptySpaceItem1.AllowHotTrack = False
         Me.EmptySpaceItem1.CustomizationFormText = "EmptySpaceItem1"
-        Me.EmptySpaceItem1.Location = New System.Drawing.Point(0, 346)
+        Me.EmptySpaceItem1.Location = New System.Drawing.Point(0, 438)
         Me.EmptySpaceItem1.Name = "EmptySpaceItem1"
-        Me.EmptySpaceItem1.Size = New System.Drawing.Size(855, 34)
+        Me.EmptySpaceItem1.Size = New System.Drawing.Size(1013, 34)
         Me.EmptySpaceItem1.Text = "EmptySpaceItem1"
         Me.EmptySpaceItem1.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -322,14 +324,15 @@ Partial Class FPOBJJO_a
         '
         'FPOBJJO_a
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(950, 400)
+        Me.ClientSize = New System.Drawing.Size(1108, 492)
         Me.Controls.Add(Me.LayoutControl1)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.LookAndFeel.SkinName = "Blue"
         Me.LookAndFeel.UseDefaultLookAndFeel = False
+        Me.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.Name = "FPOBJJO_a"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "FPOBJJO_a"

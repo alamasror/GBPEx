@@ -415,8 +415,8 @@ Partial Class FRtrBJ
         Me.BackstageViewControl1.Location = New System.Drawing.Point(0, 0)
         Me.BackstageViewControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewControl1.Name = "BackstageViewControl1"
-        Me.BackstageViewControl1.SelectedTab = Me.BVTRetur_s
-        Me.BackstageViewControl1.SelectedTabIndex = 2
+        Me.BackstageViewControl1.SelectedTab = Me.BVTRetur_e
+        Me.BackstageViewControl1.SelectedTabIndex = 0
         Me.BackstageViewControl1.Size = New System.Drawing.Size(1589, 647)
         Me.BackstageViewControl1.TabIndex = 0
         Me.BackstageViewControl1.Text = "BackstageViewControl1"
@@ -1303,7 +1303,7 @@ Partial Class FRtrBJ
         Me.XtraTabPage2.Controls.Add(Me.LayoutControl4)
         Me.XtraTabPage2.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.XtraTabPage2.Name = "XtraTabPage2"
-        Me.XtraTabPage2.Size = New System.Drawing.Size(1340, 113)
+        Me.XtraTabPage2.Size = New System.Drawing.Size(1370, 113)
         Me.XtraTabPage2.Text = "KITE"
         '
         'LayoutControl4
@@ -1319,7 +1319,7 @@ Partial Class FRtrBJ
         Me.LayoutControl4.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.LayoutControl4.Name = "LayoutControl4"
         Me.LayoutControl4.Root = Me.LayoutControlGroup4
-        Me.LayoutControl4.Size = New System.Drawing.Size(1340, 113)
+        Me.LayoutControl4.Size = New System.Drawing.Size(1370, 113)
         Me.LayoutControl4.TabIndex = 0
         Me.LayoutControl4.Text = "LayoutControl4"
         '
@@ -1399,7 +1399,7 @@ Partial Class FRtrBJ
         Me.LayoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.LayoutControlItem7, Me.LayoutControlItem24, Me.LayoutControlItem34, Me.EmptySpaceItem28, Me.EmptySpaceItem27, Me.EmptySpaceItem4, Me.LayoutControlItem35, Me.LayoutControlItem36, Me.LayoutControlItem37, Me.EmptySpaceItem22})
         Me.LayoutControlGroup4.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControlGroup4.Name = "LayoutControlGroup4"
-        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1340, 113)
+        Me.LayoutControlGroup4.Size = New System.Drawing.Size(1370, 113)
         Me.LayoutControlGroup4.Text = "LayoutControlGroup4"
         Me.LayoutControlGroup4.TextVisible = False
         '
@@ -1458,7 +1458,7 @@ Partial Class FRtrBJ
         Me.EmptySpaceItem27.CustomizationFormText = "EmptySpaceItem27"
         Me.EmptySpaceItem27.Location = New System.Drawing.Point(430, 0)
         Me.EmptySpaceItem27.Name = "EmptySpaceItem27"
-        Me.EmptySpaceItem27.Size = New System.Drawing.Size(890, 93)
+        Me.EmptySpaceItem27.Size = New System.Drawing.Size(920, 93)
         Me.EmptySpaceItem27.Text = "EmptySpaceItem27"
         Me.EmptySpaceItem27.TextSize = New System.Drawing.Size(0, 0)
         '
@@ -3029,7 +3029,7 @@ Partial Class FRtrBJ
         Me.BVTRetur_e.ContentControl = Me.BackstageViewClientControl1
         Me.BVTRetur_e.Glyph = Global.KBIS.My.Resources.Resources.ReturBJ
         Me.BVTRetur_e.Name = "BVTRetur_e"
-        Me.BVTRetur_e.Selected = False
+        Me.BVTRetur_e.Selected = True
         '
         'BackstageViewItemSeparator1
         '
@@ -3046,7 +3046,7 @@ Partial Class FRtrBJ
         Me.BVTRetur_s.Glyph = Global.KBIS.My.Resources.Resources.Cari
         Me.BVTRetur_s.GlyphDisabled = Global.KBIS.My.Resources.Resources.CariD
         Me.BVTRetur_s.Name = "BVTRetur_s"
-        Me.BVTRetur_s.Selected = True
+        Me.BVTRetur_s.Selected = False
         '
         'BackstageViewItemSeparator2
         '

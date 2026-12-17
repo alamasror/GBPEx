@@ -11,7 +11,6 @@ Public Class FArusPiutCust
     Public Sub New(Golongan As String)
         ' This call is required by the Windows Form Designer.
         InitializeComponent()
-
         Me.DTPAwal.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, 1)
         Me.DTPAkhir.EditValue = New Date(MainModule.periodeTahun, MainModule.periodeBulan, Date.DaysInMonth(MainModule.periodeTahun, MainModule.periodeBulan))
         Gol = Golongan
@@ -86,6 +85,8 @@ Public Class FArusPiutCust
         Me.SLUMtUang.Properties.DataSource = DsMaster.Tables("M_CurrLUE")
         Me.SLUMtUang.Properties.DisplayMember = "MtUang"
         Me.SLUMtUang.Properties.ValueMember = "MtUang"
+        Me.SLUMtUang.EditValue = "IDR"
+
     End Sub
 
     Private Sub BProses_Click(sender As Object, e As EventArgs) Handles BProses.Click
@@ -128,5 +129,13 @@ Public Class FArusPiutCust
             ExportTo(New ExportXlsProvider(fileName))
             OpenFile(fileName)
         End If
+    End Sub
+
+    Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
+
+    Private Sub SLUMtUang_EditValueChanged(sender As Object, e As EventArgs) Handles SLUMtUang.EditValueChanged
+
     End Sub
 End Class

@@ -1270,7 +1270,7 @@ Partial Class FFtBebas
         'GridColumn8
         '
         Me.GridColumn8.Caption = "Harga Satuan"
-        Me.GridColumn8.DisplayFormat.FormatString = "{0:n4}"
+        Me.GridColumn8.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn8.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn8.FieldName = "HarSat"
         Me.GridColumn8.Name = "GridColumn8"
@@ -1282,7 +1282,7 @@ Partial Class FFtBebas
         'GridColumn9
         '
         Me.GridColumn9.Caption = "Harga Sebelum Disc"
-        Me.GridColumn9.DisplayFormat.FormatString = "{0:n4}"
+        Me.GridColumn9.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn9.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn9.FieldName = "HarSbDisc"
         Me.GridColumn9.Name = "GridColumn9"
@@ -1293,7 +1293,7 @@ Partial Class FFtBebas
         'GridColumn10
         '
         Me.GridColumn10.Caption = "Disc Nominal"
-        Me.GridColumn10.DisplayFormat.FormatString = "{0:n4}"
+        Me.GridColumn10.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn10.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn10.FieldName = "DiscRp"
         Me.GridColumn10.Name = "GridColumn10"
@@ -1318,7 +1318,7 @@ Partial Class FFtBebas
         'GridColumn12
         '
         Me.GridColumn12.Caption = "RpDiscP"
-        Me.GridColumn12.DisplayFormat.FormatString = "{0:n4}"
+        Me.GridColumn12.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn12.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn12.FieldName = "RpDiscP"
         Me.GridColumn12.Name = "GridColumn12"
@@ -1329,7 +1329,7 @@ Partial Class FFtBebas
         'GridColumn13
         '
         Me.GridColumn13.Caption = "Harga Akhir"
-        Me.GridColumn13.DisplayFormat.FormatString = "{0:n4}"
+        Me.GridColumn13.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn13.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn13.FieldName = "HarAkhir"
         Me.GridColumn13.Name = "GridColumn13"

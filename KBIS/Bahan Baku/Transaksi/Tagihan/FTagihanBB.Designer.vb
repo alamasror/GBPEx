@@ -484,8 +484,8 @@ Partial Class FTagihanBB
         Me.BackstageViewControl1.Location = New System.Drawing.Point(0, 0)
         Me.BackstageViewControl1.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.BackstageViewControl1.Name = "BackstageViewControl1"
-        Me.BackstageViewControl1.SelectedTab = Me.BVTTagihan_e
-        Me.BackstageViewControl1.SelectedTabIndex = 0
+        Me.BackstageViewControl1.SelectedTab = Me.BVTTagihan_s
+        Me.BackstageViewControl1.SelectedTabIndex = 2
         Me.BackstageViewControl1.Size = New System.Drawing.Size(1598, 779)
         Me.BackstageViewControl1.TabIndex = 0
         Me.BackstageViewControl1.Text = "BackstageViewControl1"
@@ -563,7 +563,7 @@ Partial Class FTagihanBB
         '
         'CBOKat
         '
-        Me.CBOKat.EditValue = ""
+        Me.CBOKat.EditValue = "Barang Jadi"
         Me.CBOKat.Location = New System.Drawing.Point(102, 84)
         Me.CBOKat.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.CBOKat.Name = "CBOKat"
@@ -818,7 +818,7 @@ Partial Class FTagihanBB
         '
         Me.GridColumn8.Caption = "Harga Satuan"
         Me.GridColumn8.ColumnEdit = Me.TBHarSat
-        Me.GridColumn8.DisplayFormat.FormatString = "{0:n6}"
+        Me.GridColumn8.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn8.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn8.FieldName = "HarSat"
         Me.GridColumn8.Name = "GridColumn8"
@@ -830,11 +830,11 @@ Partial Class FTagihanBB
         'TBHarSat
         '
         Me.TBHarSat.AutoHeight = False
-        Me.TBHarSat.DisplayFormat.FormatString = "{0:n6}"
+        Me.TBHarSat.DisplayFormat.FormatString = "{0:n2}"
         Me.TBHarSat.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
-        Me.TBHarSat.EditFormat.FormatString = "{0:n6}"
+        Me.TBHarSat.EditFormat.FormatString = "{0:n2}"
         Me.TBHarSat.EditFormat.FormatType = DevExpress.Utils.FormatType.Numeric
-        Me.TBHarSat.Mask.EditMask = "n6"
+        Me.TBHarSat.Mask.EditMask = "n2"
         Me.TBHarSat.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBHarSat.Mask.UseMaskAsDisplayFormat = True
         Me.TBHarSat.Name = "TBHarSat"
@@ -842,7 +842,7 @@ Partial Class FTagihanBB
         'GridColumn9
         '
         Me.GridColumn9.Caption = "Harga Sebelum Disc"
-        Me.GridColumn9.DisplayFormat.FormatString = "{0:n6}"
+        Me.GridColumn9.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn9.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn9.FieldName = "HarSbDisc"
         Me.GridColumn9.Name = "GridColumn9"
@@ -854,12 +854,12 @@ Partial Class FTagihanBB
         '
         Me.GridColumn10.Caption = "Disc Nominal"
         Me.GridColumn10.ColumnEdit = Me.TBDiscRp
-        Me.GridColumn10.DisplayFormat.FormatString = "{0:n6}"
+        Me.GridColumn10.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn10.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn10.FieldName = "DiscRp"
         Me.GridColumn10.Name = "GridColumn10"
         Me.GridColumn10.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
-        Me.GridColumn10.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "DiscRp", "{0:n6}")})
+        Me.GridColumn10.Summary.AddRange(New DevExpress.XtraGrid.GridSummaryItem() {New DevExpress.XtraGrid.GridColumnSummaryItem(DevExpress.Data.SummaryItemType.Sum, "DiscRp", "{0:n2}")})
         Me.GridColumn10.Visible = True
         Me.GridColumn10.VisibleIndex = 5
         Me.GridColumn10.Width = 92
@@ -867,11 +867,11 @@ Partial Class FTagihanBB
         'TBDiscRp
         '
         Me.TBDiscRp.AutoHeight = False
-        Me.TBDiscRp.DisplayFormat.FormatString = "{0:n6}"
+        Me.TBDiscRp.DisplayFormat.FormatString = "{0:n2}"
         Me.TBDiscRp.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
-        Me.TBDiscRp.EditFormat.FormatString = "{0:n6}"
+        Me.TBDiscRp.EditFormat.FormatString = "{0:n2}"
         Me.TBDiscRp.EditFormat.FormatType = DevExpress.Utils.FormatType.Numeric
-        Me.TBDiscRp.Mask.EditMask = "n6"
+        Me.TBDiscRp.Mask.EditMask = "n2"
         Me.TBDiscRp.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric
         Me.TBDiscRp.Mask.UseMaskAsDisplayFormat = True
         Me.TBDiscRp.Name = "TBDiscRp"
@@ -891,7 +891,7 @@ Partial Class FTagihanBB
         'GridColumn12
         '
         Me.GridColumn12.Caption = "RpDiscP"
-        Me.GridColumn12.DisplayFormat.FormatString = "{0:n6}"
+        Me.GridColumn12.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn12.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn12.FieldName = "RpDiscP"
         Me.GridColumn12.Name = "GridColumn12"
@@ -902,7 +902,7 @@ Partial Class FTagihanBB
         'GridColumn13
         '
         Me.GridColumn13.Caption = "Harga Akhir"
-        Me.GridColumn13.DisplayFormat.FormatString = "{0:n6}"
+        Me.GridColumn13.DisplayFormat.FormatString = "{0:n2}"
         Me.GridColumn13.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
         Me.GridColumn13.FieldName = "HarAkhir"
         Me.GridColumn13.Name = "GridColumn13"
@@ -2023,7 +2023,7 @@ Partial Class FTagihanBB
         Me.LayoutControlItem1.Name = "LayoutControlItem1"
         Me.LayoutControlItem1.Size = New System.Drawing.Size(210, 24)
         Me.LayoutControlItem1.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
-        Me.LayoutControlItem1.Text = "ID Tagihan"
+        Me.LayoutControlItem1.Text = "NO FP"
         Me.LayoutControlItem1.TextSize = New System.Drawing.Size(87, 16)
         '
         'EmptySpaceItem1
@@ -2616,7 +2616,7 @@ Partial Class FTagihanBB
         '
         'GridColumn46
         '
-        Me.GridColumn46.Caption = "ID Tagihan"
+        Me.GridColumn46.Caption = "NO FP"
         Me.GridColumn46.FieldName = "TagihID"
         Me.GridColumn46.Name = "GridColumn46"
         Me.GridColumn46.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
@@ -3579,7 +3579,7 @@ Partial Class FTagihanBB
         Me.BVTTagihan_e.ContentControl = Me.BackstageViewClientControl1
         Me.BVTTagihan_e.Glyph = Global.KBIS.My.Resources.Resources.TagihanBB
         Me.BVTTagihan_e.Name = "BVTTagihan_e"
-        Me.BVTTagihan_e.Selected = True
+        Me.BVTTagihan_e.Selected = False
         '
         'BackstageViewItemSeparator1
         '
@@ -3596,7 +3596,7 @@ Partial Class FTagihanBB
         Me.BVTTagihan_s.Glyph = Global.KBIS.My.Resources.Resources.Cari
         Me.BVTTagihan_s.GlyphDisabled = Global.KBIS.My.Resources.Resources.CariD
         Me.BVTTagihan_s.Name = "BVTTagihan_s"
-        Me.BVTTagihan_s.Selected = False
+        Me.BVTTagihan_s.Selected = True
         '
         'BackstageViewItemSeparator2
         '

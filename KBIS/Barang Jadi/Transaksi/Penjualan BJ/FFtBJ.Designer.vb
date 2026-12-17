@@ -99,9 +99,6 @@ Partial Class FFtBJ
         Me.TBPO = New DevExpress.XtraEditors.TextEdit()
         Me.TBPersenPPn = New DevExpress.XtraEditors.TextEdit()
         Me.TBPaket = New DevExpress.XtraEditors.TextEdit()
-        Me.SLUGrup = New DevExpress.XtraEditors.SearchLookUpEdit()
-        Me.GridView7 = New DevExpress.XtraGrid.Views.Grid.GridView()
-        Me.CBOKat = New DevExpress.XtraEditors.ComboBoxEdit()
         Me.TBID = New DevExpress.XtraEditors.TextEdit()
         Me.TBKode = New DevExpress.XtraEditors.TextEdit()
         Me.RBPPn = New DevExpress.XtraEditors.RadioGroup()
@@ -136,6 +133,8 @@ Partial Class FFtBJ
         Me.GridColumn88 = New DevExpress.XtraGrid.Columns.GridColumn()
         Me.TBHarga = New DevExpress.XtraEditors.TextEdit()
         Me.TBDiscCust = New DevExpress.XtraEditors.TextEdit()
+        Me.SLUGrup = New DevExpress.XtraEditors.TextEdit()
+        Me.CBOKat = New DevExpress.XtraEditors.ComboBoxEdit()
         Me.LayoutControlGroup3 = New DevExpress.XtraLayout.LayoutControlGroup()
         Me.LayoutControlItem1 = New DevExpress.XtraLayout.LayoutControlItem()
         Me.LayoutControlItem2 = New DevExpress.XtraLayout.LayoutControlItem()
@@ -294,9 +293,6 @@ Partial Class FFtBJ
         CType(Me.TBPO.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBPersenPPn.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBPaket.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.SLUGrup.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.GridView7, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.CBOKat.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBID.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBKode.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.RBPPn.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -319,6 +315,8 @@ Partial Class FFtBJ
         CType(Me.SearchLookUpEdit3View, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBHarga.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.TBDiscCust.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.SLUGrup.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CBOKat.Properties, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlGroup3, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.LayoutControlItem2, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -552,6 +550,7 @@ Partial Class FFtBJ
         Me.GridView2.OptionsView.ShowAutoFilterRow = True
         Me.GridView2.OptionsView.ShowFooter = True
         Me.GridView2.OptionsView.ShowGroupPanel = False
+        Me.GridView2.SortInfo.AddRange(New DevExpress.XtraGrid.Columns.GridColumnSortInfo() {New DevExpress.XtraGrid.Columns.GridColumnSortInfo(Me.GridColumn20, DevExpress.Data.ColumnSortOrder.Ascending)})
         '
         'GridColumn20
         '
@@ -1047,7 +1046,7 @@ Partial Class FFtBJ
         '
         'GridColumn92
         '
-        Me.GridColumn92.Caption = "ID PO"
+        Me.GridColumn92.Caption = "ID SO"
         Me.GridColumn92.FieldName = "SJID"
         Me.GridColumn92.Name = "GridColumn92"
         Me.GridColumn92.OptionsFilter.AutoFilterCondition = DevExpress.XtraGrid.Columns.AutoFilterCondition.Contains
@@ -1220,8 +1219,6 @@ Partial Class FFtBJ
         Me.LayoutControl3.Controls.Add(Me.TBPO)
         Me.LayoutControl3.Controls.Add(Me.TBPersenPPn)
         Me.LayoutControl3.Controls.Add(Me.TBPaket)
-        Me.LayoutControl3.Controls.Add(Me.SLUGrup)
-        Me.LayoutControl3.Controls.Add(Me.CBOKat)
         Me.LayoutControl3.Controls.Add(Me.TBID)
         Me.LayoutControl3.Controls.Add(Me.TBKode)
         Me.LayoutControl3.Controls.Add(Me.RBPPn)
@@ -1237,6 +1234,8 @@ Partial Class FFtBJ
         Me.LayoutControl3.Controls.Add(Me.SLUCust)
         Me.LayoutControl3.Controls.Add(Me.TBHarga)
         Me.LayoutControl3.Controls.Add(Me.TBDiscCust)
+        Me.LayoutControl3.Controls.Add(Me.SLUGrup)
+        Me.LayoutControl3.Controls.Add(Me.CBOKat)
         Me.LayoutControl3.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LayoutControl3.Location = New System.Drawing.Point(0, 0)
         Me.LayoutControl3.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
@@ -1249,7 +1248,7 @@ Partial Class FFtBJ
         '
         'TBPO
         '
-        Me.TBPO.EditValue = "--"
+        Me.TBPO.EditValue = ""
         Me.TBPO.Location = New System.Drawing.Point(262, 7)
         Me.TBPO.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
         Me.TBPO.Name = "TBPO"
@@ -1279,38 +1278,6 @@ Partial Class FFtBJ
         Me.TBPaket.Size = New System.Drawing.Size(260, 22)
         Me.TBPaket.StyleController = Me.LayoutControl3
         Me.TBPaket.TabIndex = 47
-        '
-        'SLUGrup
-        '
-        Me.SLUGrup.EditValue = ""
-        Me.SLUGrup.Location = New System.Drawing.Point(57, 79)
-        Me.SLUGrup.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
-        Me.SLUGrup.Name = "SLUGrup"
-        Me.SLUGrup.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
-        Me.SLUGrup.Properties.View = Me.GridView7
-        Me.SLUGrup.Size = New System.Drawing.Size(123, 22)
-        Me.SLUGrup.StyleController = Me.LayoutControl3
-        Me.SLUGrup.TabIndex = 45
-        '
-        'GridView7
-        '
-        Me.GridView7.FocusRectStyle = DevExpress.XtraGrid.Views.Grid.DrawFocusRectStyle.RowFocus
-        Me.GridView7.Name = "GridView7"
-        Me.GridView7.OptionsSelection.EnableAppearanceFocusedCell = False
-        Me.GridView7.OptionsView.ShowGroupPanel = False
-        '
-        'CBOKat
-        '
-        Me.CBOKat.EditValue = ""
-        Me.CBOKat.Location = New System.Drawing.Point(239, 81)
-        Me.CBOKat.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
-        Me.CBOKat.Name = "CBOKat"
-        Me.CBOKat.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
-        Me.CBOKat.Properties.Items.AddRange(New Object() {"Export", "Lokal"})
-        Me.CBOKat.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor
-        Me.CBOKat.Size = New System.Drawing.Size(111, 22)
-        Me.CBOKat.StyleController = Me.LayoutControl3
-        Me.CBOKat.TabIndex = 44
         '
         'TBID
         '
@@ -1637,6 +1604,28 @@ Partial Class FFtBJ
         Me.TBDiscCust.StyleController = Me.LayoutControl3
         Me.TBDiscCust.TabIndex = 14
         '
+        'SLUGrup
+        '
+        Me.SLUGrup.EditValue = "Job Order"
+        Me.SLUGrup.Location = New System.Drawing.Point(57, 79)
+        Me.SLUGrup.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
+        Me.SLUGrup.Name = "SLUGrup"
+        Me.SLUGrup.Properties.NullText = "[EditValue is null]"
+        Me.SLUGrup.Size = New System.Drawing.Size(123, 22)
+        Me.SLUGrup.StyleController = Me.LayoutControl3
+        Me.SLUGrup.TabIndex = 45
+        '
+        'CBOKat
+        '
+        Me.CBOKat.EditValue = ""
+        Me.CBOKat.Location = New System.Drawing.Point(239, 81)
+        Me.CBOKat.Margin = New System.Windows.Forms.Padding(3, 4, 3, 4)
+        Me.CBOKat.Name = "CBOKat"
+        Me.CBOKat.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+        Me.CBOKat.Size = New System.Drawing.Size(156, 22)
+        Me.CBOKat.StyleController = Me.LayoutControl3
+        Me.CBOKat.TabIndex = 44
+        '
         'LayoutControlGroup3
         '
         Me.LayoutControlGroup3.CustomizationFormText = "LayoutControlGroup3"
@@ -1769,8 +1758,7 @@ Partial Class FFtBJ
         Me.LayoutControlItem37.Control = Me.SLUGrup
         Me.LayoutControlItem37.CustomizationFormText = "Group"
         Me.LayoutControlItem37.Location = New System.Drawing.Point(0, 72)
-        Me.LayoutControlItem37.MaxSize = New System.Drawing.Size(177, 24)
-        Me.LayoutControlItem37.MinSize = New System.Drawing.Size(177, 24)
+        Me.LayoutControlItem37.MinSize = New System.Drawing.Size(50, 25)
         Me.LayoutControlItem37.Name = "LayoutControlItem37"
         Me.LayoutControlItem37.Size = New System.Drawing.Size(177, 41)
         Me.LayoutControlItem37.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
@@ -1900,10 +1888,9 @@ Partial Class FFtBJ
         Me.LayoutControlItem38.Control = Me.CBOKat
         Me.LayoutControlItem38.CustomizationFormText = "Kategori"
         Me.LayoutControlItem38.Location = New System.Drawing.Point(187, 74)
-        Me.LayoutControlItem38.MaxSize = New System.Drawing.Size(160, 24)
-        Me.LayoutControlItem38.MinSize = New System.Drawing.Size(160, 24)
+        Me.LayoutControlItem38.MinSize = New System.Drawing.Size(50, 25)
         Me.LayoutControlItem38.Name = "LayoutControlItem38"
-        Me.LayoutControlItem38.Size = New System.Drawing.Size(160, 39)
+        Me.LayoutControlItem38.Size = New System.Drawing.Size(205, 39)
         Me.LayoutControlItem38.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.LayoutControlItem38.Text = "Kategori"
         Me.LayoutControlItem38.TextAlignMode = DevExpress.XtraLayout.TextAlignModeItem.CustomSize
@@ -1914,10 +1901,10 @@ Partial Class FFtBJ
         '
         Me.EmptySpaceItem17.AllowHotTrack = False
         Me.EmptySpaceItem17.CustomizationFormText = "EmptySpaceItem17"
-        Me.EmptySpaceItem17.Location = New System.Drawing.Point(347, 74)
+        Me.EmptySpaceItem17.Location = New System.Drawing.Point(392, 74)
         Me.EmptySpaceItem17.MinSize = New System.Drawing.Size(10, 24)
         Me.EmptySpaceItem17.Name = "EmptySpaceItem17"
-        Me.EmptySpaceItem17.Size = New System.Drawing.Size(55, 39)
+        Me.EmptySpaceItem17.Size = New System.Drawing.Size(10, 39)
         Me.EmptySpaceItem17.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom
         Me.EmptySpaceItem17.Text = "EmptySpaceItem17"
         Me.EmptySpaceItem17.TextSize = New System.Drawing.Size(0, 0)
@@ -3386,9 +3373,6 @@ Partial Class FFtBJ
         CType(Me.TBPO.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBPersenPPn.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBPaket.Properties, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.SLUGrup.Properties, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.GridView7, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.CBOKat.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBID.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBKode.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.RBPPn.Properties, System.ComponentModel.ISupportInitialize).EndInit()
@@ -3411,6 +3395,8 @@ Partial Class FFtBJ
         CType(Me.SearchLookUpEdit3View, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBHarga.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.TBDiscCust.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.SLUGrup.Properties, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CBOKat.Properties, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlGroup3, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.LayoutControlItem2, System.ComponentModel.ISupportInitialize).EndInit()
@@ -3731,10 +3717,7 @@ Partial Class FFtBJ
     Friend WithEvents GridColumn89 As DevExpress.XtraGrid.Columns.GridColumn
     Friend WithEvents GridColumn90 As DevExpress.XtraGrid.Columns.GridColumn
     Friend WithEvents EmptySpaceItem12 As DevExpress.XtraLayout.EmptySpaceItem
-    Friend WithEvents CBOKat As DevExpress.XtraEditors.ComboBoxEdit
     Friend WithEvents LayoutControlItem38 As DevExpress.XtraLayout.LayoutControlItem
-    Friend WithEvents SLUGrup As DevExpress.XtraEditors.SearchLookUpEdit
-    Friend WithEvents GridView7 As DevExpress.XtraGrid.Views.Grid.GridView
     Friend WithEvents EmptySpaceItem2 As DevExpress.XtraLayout.EmptySpaceItem
     Friend WithEvents GridColumn91 As DevExpress.XtraGrid.Columns.GridColumn
     Friend WithEvents GridColumn92 As DevExpress.XtraGrid.Columns.GridColumn
@@ -3767,4 +3750,6 @@ Partial Class FFtBJ
     Friend WithEvents SLUSJID As DevExpress.XtraEditors.SearchLookUpEdit
     Friend WithEvents LayoutControlItem40 As DevExpress.XtraLayout.LayoutControlItem
     Friend WithEvents BackstageViewButtonItem1 As DevExpress.XtraBars.Ribbon.BackstageViewButtonItem
+    Friend WithEvents SLUGrup As DevExpress.XtraEditors.TextEdit
+    Friend WithEvents CBOKat As DevExpress.XtraEditors.ComboBoxEdit
 End Class

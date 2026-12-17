@@ -21,8 +21,6 @@ Partial Public Class XRBukuPenj
     Private Sub InitializeComponent()
         Dim XrSummary1 As DevExpress.XtraReports.UI.XRSummary = New DevExpress.XtraReports.UI.XRSummary()
         Me.Detail = New DevExpress.XtraReports.UI.DetailBand()
-        Me.LBCust2 = New DevExpress.XtraReports.UI.XRLabel()
-        Me.LbTgl2 = New DevExpress.XtraReports.UI.XRLabel()
         Me.LBTotRp = New DevExpress.XtraReports.UI.XRLabel()
         Me.LBTot = New DevExpress.XtraReports.UI.XRLabel()
         Me.LBHarga = New DevExpress.XtraReports.UI.XRLabel()
@@ -100,39 +98,13 @@ Partial Public Class XRBukuPenj
         '
         'Detail
         '
-        Me.Detail.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.LBCust2, Me.LbTgl2, Me.LBTotRp, Me.LBTot, Me.LBHarga, Me.LBSat, Me.LBQty, Me.LBBJ})
+        Me.Detail.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.LBTotRp, Me.LBTot, Me.LBHarga, Me.LBSat, Me.LBQty, Me.LBBJ})
         Me.Detail.Dpi = 254.0!
         Me.Detail.HeightF = 47.00004!
         Me.Detail.KeepTogether = True
         Me.Detail.Name = "Detail"
         Me.Detail.Padding = New DevExpress.XtraPrinting.PaddingInfo(0, 0, 0, 0, 254.0!)
         Me.Detail.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft
-        '
-        'LBCust2
-        '
-        Me.LBCust2.Dpi = 254.0!
-        Me.LBCust2.Font = New System.Drawing.Font("Abadi MT Condensed Light", 11.0!)
-        Me.LBCust2.LocationFloat = New DevExpress.Utils.PointFloat(467.606!, 0.0!)
-        Me.LBCust2.Name = "LBCust2"
-        Me.LBCust2.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.LBCust2.SizeF = New System.Drawing.SizeF(355.0423!, 47.0!)
-        Me.LBCust2.StylePriority.UseFont = False
-        Me.LBCust2.StylePriority.UseTextAlignment = False
-        Me.LBCust2.Text = "Nama Customer"
-        Me.LBCust2.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft
-        '
-        'LbTgl2
-        '
-        Me.LbTgl2.Dpi = 254.0!
-        Me.LbTgl2.Font = New System.Drawing.Font("Abadi MT Condensed Light", 11.0!)
-        Me.LbTgl2.LocationFloat = New DevExpress.Utils.PointFloat(127.2168!, 0.0!)
-        Me.LbTgl2.Name = "LbTgl2"
-        Me.LbTgl2.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.LbTgl2.SizeF = New System.Drawing.SizeF(90.56311!, 47.0!)
-        Me.LbTgl2.StylePriority.UseFont = False
-        Me.LbTgl2.StylePriority.UseTextAlignment = False
-        Me.LbTgl2.Text = "Tgl"
-        Me.LbTgl2.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopLeft
         '
         'LBTotRp
         '
@@ -308,7 +280,7 @@ Partial Public Class XRBukuPenj
         Me.LBNo.LocationFloat = New DevExpress.Utils.PointFloat(34.29164!, 0.0!)
         Me.LBNo.Name = "LBNo"
         Me.LBNo.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.LBNo.SizeF = New System.Drawing.SizeF(95.27144!, 47.0!)
+        Me.LBNo.SizeF = New System.Drawing.SizeF(74.10476!, 47.0!)
         Me.LBNo.StylePriority.UseFont = False
         Me.LBNo.StylePriority.UseTextAlignment = False
         XrSummary1.Func = DevExpress.XtraReports.UI.SummaryFunc.RecordNumber
@@ -320,10 +292,10 @@ Partial Public Class XRBukuPenj
         '
         Me.LBTgl.Dpi = 254.0!
         Me.LBTgl.Font = New System.Drawing.Font("Abadi MT Condensed Light", 11.0!)
-        Me.LBTgl.LocationFloat = New DevExpress.Utils.PointFloat(129.5632!, 0.0!)
+        Me.LBTgl.LocationFloat = New DevExpress.Utils.PointFloat(108.3965!, 0.0!)
         Me.LBTgl.Name = "LBTgl"
         Me.LBTgl.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.LBTgl.SizeF = New System.Drawing.SizeF(90.56311!, 47.0!)
+        Me.LBTgl.SizeF = New System.Drawing.SizeF(111.7299!, 47.0!)
         Me.LBTgl.StylePriority.UseFont = False
         Me.LBTgl.StylePriority.UseTextAlignment = False
         Me.LBTgl.Text = "Tgl"
@@ -797,10 +769,10 @@ Partial Public Class XRBukuPenj
         '
         Me.XrLabel5.Dpi = 254.0!
         Me.XrLabel5.Font = New System.Drawing.Font("Abadi MT Condensed Light", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.XrLabel5.LocationFloat = New DevExpress.Utils.PointFloat(220.1262!, 7.9375!)
+        Me.XrLabel5.LocationFloat = New DevExpress.Utils.PointFloat(237.0596!, 7.9375!)
         Me.XrLabel5.Name = "XrLabel5"
         Me.XrLabel5.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.XrLabel5.SizeF = New System.Drawing.SizeF(246.6673!, 52.41667!)
+        Me.XrLabel5.SizeF = New System.Drawing.SizeF(229.734!, 52.41667!)
         Me.XrLabel5.StylePriority.UseFont = False
         Me.XrLabel5.StylePriority.UseTextAlignment = False
         Me.XrLabel5.Text = "No. Faktur Pajak"
@@ -810,10 +782,10 @@ Partial Public Class XRBukuPenj
         '
         Me.XrLabel4.Dpi = 254.0!
         Me.XrLabel4.Font = New System.Drawing.Font("Abadi MT Condensed Light", 11.0!, System.Drawing.FontStyle.Bold)
-        Me.XrLabel4.LocationFloat = New DevExpress.Utils.PointFloat(129.5631!, 7.9375!)
+        Me.XrLabel4.LocationFloat = New DevExpress.Utils.PointFloat(108.3964!, 7.9375!)
         Me.XrLabel4.Name = "XrLabel4"
         Me.XrLabel4.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.XrLabel4.SizeF = New System.Drawing.SizeF(90.56311!, 52.41667!)
+        Me.XrLabel4.SizeF = New System.Drawing.SizeF(128.6631!, 52.41667!)
         Me.XrLabel4.StylePriority.UseFont = False
         Me.XrLabel4.StylePriority.UseTextAlignment = False
         Me.XrLabel4.Text = "Tgl"
@@ -834,7 +806,7 @@ Partial Public Class XRBukuPenj
         Me.XrLabel3.LocationFloat = New DevExpress.Utils.PointFloat(34.29164!, 7.9375!)
         Me.XrLabel3.Name = "XrLabel3"
         Me.XrLabel3.Padding = New DevExpress.XtraPrinting.PaddingInfo(5, 5, 0, 0, 254.0!)
-        Me.XrLabel3.SizeF = New System.Drawing.SizeF(95.27144!, 52.41667!)
+        Me.XrLabel3.SizeF = New System.Drawing.SizeF(74.10477!, 52.41667!)
         Me.XrLabel3.StylePriority.UseFont = False
         Me.XrLabel3.StylePriority.UseTextAlignment = False
         Me.XrLabel3.Text = "No."
@@ -1078,6 +1050,4 @@ Partial Public Class XRBukuPenj
     Friend WithEvents XrLabel18 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents XrLabel17 As DevExpress.XtraReports.UI.XRLabel
     Friend WithEvents LBNilTukar As DevExpress.XtraReports.UI.XRLabel
-    Friend WithEvents LbTgl2 As DevExpress.XtraReports.UI.XRLabel
-    Friend WithEvents LBCust2 As DevExpress.XtraReports.UI.XRLabel
 End Class

@@ -386,12 +386,13 @@ Public Class FPOBJJO
             Me.TBKode.EditValue = "--"
         End If
 
-        Me.CBOJenis.EditValue = ""
+        Me.CBOJenis.EditValue = "PO Marketing"
+        Me.SLUGrup.EditValue = "Job Order"
         Me.SLUSales.EditValue = ""
         Me.SLUSupp.EditValue = ""
         Me.SLUCust.EditValue = ""
-        Me.TBPOCust.EditValue = ""
-        Me.CBOKat.EditValue = ""
+        Me.TBPOCust.EditValue = "-"
+        Me.CBOKat.EditValue = "Lokal"
         Me.SLUMtUang.EditValue = "IDR"
         Me.TBNilTukarRp.EditValue = 1
         Me.RBPPn.EditValue = "Non PPn"
@@ -1399,6 +1400,14 @@ Public Class FPOBJJO
     End Sub
 
     Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
+
+    Private Sub SLUGrup_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGrup.EditValueChanged
+
+    End Sub
+
+    Private Sub CBOKat_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBOKat.SelectedIndexChanged
 
     End Sub
 End Class

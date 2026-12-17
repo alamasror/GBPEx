@@ -1018,7 +1018,7 @@ Partial Class FUtama
         '
         'BBITagihBB
         '
-        Me.BBITagihBB.Caption = "Tagihan Bahan Baku"
+        Me.BBITagihBB.Caption = "DPP Barang Jadi"
         Me.BBITagihBB.Hint = "Tagihan Bahan Baku"
         Me.BBITagihBB.Id = 211
         Me.BBITagihBB.LargeGlyph = Global.KBIS.My.Resources.Resources.TagihanBB
@@ -1559,7 +1559,7 @@ Partial Class FUtama
         '
         'BarSubItem14
         '
-        Me.BarSubItem14.Caption = "DPP Barang Jadi"
+        Me.BarSubItem14.Caption = "Tagihan Bahan Baku"
         Me.BarSubItem14.Hint = "DPP Barang Jadi"
         Me.BarSubItem14.Id = 347
         Me.BarSubItem14.LargeGlyph = Global.KBIS.My.Resources.Resources.TagihanBJ

@@ -315,6 +315,7 @@ Public Class FFtBebas
         End If
 
         Me.TBPajak.EditValue = ""
+        Me.CBOJenis.EditValue = "Penjualan"
         Me.SLUCust.EditValue = ""
         Me.MAlamat.EditValue = ""
         Me.TBKota.EditValue = ""
@@ -1084,6 +1085,10 @@ Public Class FFtBebas
     End Sub
 
     Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
+
+    Private Sub CBOJenis_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBOJenis.SelectedIndexChanged
 
     End Sub
 End Class

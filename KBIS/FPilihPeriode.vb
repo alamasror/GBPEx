@@ -8,6 +8,8 @@ Public Class FPilihPeriode
     Public Sub New(Golongan As String)
         ' This call is required by the Windows Form Designer.
         InitializeComponent()
+        Me.CBOTipePPn.EditValue = "PPn"
+        Me.CBOKat.EditValue = "Lokal"
         Gol = Golongan
         ' Add any initialization after the InitializeComponent() call.
     End Sub
@@ -69,5 +71,13 @@ Public Class FPilihPeriode
         End If
 
         Me.Dispose()
+    End Sub
+
+    Private Sub CBOTipePPn_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBOTipePPn.SelectedIndexChanged
+
+    End Sub
+
+    Private Sub SLUGudang_EditValueChanged(sender As Object, e As EventArgs) Handles SLUGudang.EditValueChanged
+
     End Sub
 End Class

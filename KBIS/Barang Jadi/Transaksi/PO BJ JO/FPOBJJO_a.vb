@@ -14,7 +14,7 @@ Public Class FPOBJJO_a
         Me.GridView1.Focus()
 
         Dim cmsl As SqlDataAdapter
-        cmsl = New SqlDataAdapter("Select B.StyleID,B.ArtCode,ArtName,W.Nama As Warna,Ass As Uk,B.SatID,B.Isi,0.0 As Qty,0.0 As QtyPol,0.0 As Psg,0.0 As PsgPol,Harga As HarSat,HargaCBP As HCBP,0.0 As HarAkhir From M_Brg B Inner Join M_BrgWrn W On B.WrnID=W.WrnID Inner Join M_BrgHarga H On B.ArtCode=H.ArtCode Where B.Aktif='True' and H.Aktif='True' and Grup='" & Grup & "' and Gol='Job Order' and MtUang='" & MtUang & "' and Jenis='" & JnsHarga & "' Order By ArtName,Warna,Cast(dbo.fcRmvNonNumeric(Ass) as decimal)", koneksi)
+        cmsl = New SqlDataAdapter("Select B.ArtCode,ArtName,W.Nama As Warna,Ass As Uk,B.SatID,B.Isi,0.0 As Qty,0.0 As QtyPol,0.0 As Psg,0.0 As PsgPol,Harga As HarSat,HargaCBP As HCBP,0.0 As HarAkhir From M_Brg B Inner Join M_BrgWrn W On B.WrnID=W.WrnID Inner Join M_BrgHarga H On B.ArtCode=H.ArtCode Where B.Aktif='True' and H.Aktif='True' and Grup='" & Grup & "' and Gol='Job Order' and MtUang='" & MtUang & "' and Jenis='" & JnsHarga & "' Order By ArtName,Warna,Cast(dbo.fcRmvNonNumeric(Ass) as decimal)", koneksi)
 
         cmsl.TableMappings.Add("Table", "M_BrgPO")
         DsAddDt = New System.Data.DataSet
@@ -113,4 +113,7 @@ Public Class FPOBJJO_a
         e.ExceptionMode = ExceptionMode.NoAction
     End Sub
 
+    Private Sub GridControl1_Click(sender As Object, e As EventArgs) Handles GridControl1.Click
+
+    End Sub
 End Class

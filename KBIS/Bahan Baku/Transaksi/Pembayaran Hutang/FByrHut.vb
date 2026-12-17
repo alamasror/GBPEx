@@ -277,7 +277,7 @@ Public Class FByrHut
 
         Me.SLUSupp.EditValue = ""
         Me.SLUMtUang.EditValue = "IDR"
-        Me.CBOJenis.EditValue = ""
+        Me.CBOJenis.EditValue = "Non Retur"
         Me.MKet.EditValue = ""
         Me.TBInfo.EditValue = ""
 
@@ -839,4 +839,7 @@ Public Class FByrHut
         End If
     End Sub
 
+    Private Sub CBOJenis_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CBOJenis.SelectedIndexChanged
+
+    End Sub
 End Class

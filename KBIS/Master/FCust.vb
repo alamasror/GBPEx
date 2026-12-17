@@ -842,4 +842,8 @@ Public Class FCust
     Private Sub TBPropFP_EditValueChanged(sender As Object, e As EventArgs) Handles TBPropFP.EditValueChanged
 
     End Sub
+
+    Private Sub SLUJnsCust_EditValueChanged(sender As Object, e As EventArgs) Handles SLUJnsCust.EditValueChanged
+
+    End Sub
 End Class

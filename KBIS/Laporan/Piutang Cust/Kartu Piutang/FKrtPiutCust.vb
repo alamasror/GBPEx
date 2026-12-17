@@ -38,6 +38,8 @@ Public Class FKrtPiutCust
         Me.SLUMtUang.Properties.DataSource = DsMaster.Tables("M_CurrLUE")
         Me.SLUMtUang.Properties.DisplayMember = "MtUang"
         Me.SLUMtUang.Properties.ValueMember = "MtUang"
+        Me.SLUMtUang.EditValue = "IDR"
+
     End Sub
 
     Private Sub GridView1_DoubleClick(ByVal sender As Object, ByVal e As System.EventArgs) Handles GridView1.DoubleClick
@@ -87,6 +89,10 @@ Public Class FKrtPiutCust
 
         Dim XR As New XRKrtPiutCust
         XR.InitializeData(bind)
+
+    End Sub
+
+    Private Sub SLUMtUang_EditValueChanged(sender As Object, e As EventArgs) Handles SLUMtUang.EditValueChanged
 
     End Sub
 End Class

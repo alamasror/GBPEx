@@ -22,10 +22,25 @@ Public Class XRBukuPenj
     Dim SumRFPiut As DevExpress.XtraReports.UI.XRSummary = New DevExpress.XtraReports.UI.XRSummary
     Dim SumRFDPP As DevExpress.XtraReports.UI.XRSummary = New DevExpress.XtraReports.UI.XRSummary
     Dim SumRFPPn As DevExpress.XtraReports.UI.XRSummary = New DevExpress.XtraReports.UI.XRSummary
-
+    Dim Golongan As String
     Dim No As Integer = 0
+   
 
+    Private Sub LBBJ_BeforePrint(sender As Object, e As System.Drawing.Printing.PrintEventArgs) Handles LBBJ.BeforePrint
+
+        If Golongan <> "Lain-Lain" Then
+            Dim Nama As String = Convert.ToString(Me.GetCurrentColumnValue("ArtName"))
+            Dim Kode As String = Convert.ToString(Me.GetCurrentColumnValue("ArtCode"))
+            LBBJ.Text = Nama & " (" & Kode & ")"
+        Else
+            Dim Nama As String = Convert.ToString(Me.GetCurrentColumnValue("ArtName"))
+            LBBJ.Text = Nama
+        End If
+
+
+    End Sub
     Public Sub InitializeData(Gol As String)
+        Golongan = Gol
         If Gol <> "Lain-Lain" Then
             cmsl = New SqlDataAdapter("SPLBukuPenj", koneksi)
             cmsl.SelectCommand.CommandType = CommandType.StoredProcedure
@@ -42,7 +57,7 @@ Public Class XRBukuPenj
             cmsl.SelectCommand.Parameters.Add("@PPn", SqlDbType.VarChar).Value = MainModule.PilihPPn
             cmsl.SelectCommand.Parameters.Add("@Kat", SqlDbType.VarChar).Value = MainModule.PilihKat
         End If
-        
+
         cmsl.SelectCommand.CommandTimeout = 90000
 
         cmsl.TableMappings.AddRange(New System.Data.Common.DataTableMapping() {New System.Data.Common.DataTableMapping("Table", "BukuPenj", New System.Data.Common.DataColumnMapping() {New System.Data.Common.DataColumnMapping("Kode", "Kode"), New System.Data.Common.DataColumnMapping("JualID", "JualID"), New System.Data.Common.DataColumnMapping("Tanggal", "Tanggal"), New System.Data.Common.DataColumnMapping("CustID", "CustID"), New System.Data.Common.DataColumnMapping("Cust", "Cust"), New System.Data.Common.DataColumnMapping("NPWP", "NPWP"), New System.Data.Common.DataColumnMapping("NoPajak", "NoPajak"), New System.Data.Common.DataColumnMapping("ArtCode", "ArtCode"), New System.Data.Common.DataColumnMapping("ArtName", "ArtName"), New System.Data.Common.DataColumnMapping("Psg", "Psg"), New System.Data.Common.DataColumnMapping("Sat", "Sat"), New System.Data.Common.DataColumnMapping("HarSat", "HarSat"), New System.Data.Common.DataColumnMapping("NilTukarRp", "NilTukarRp"), New System.Data.Common.DataColumnMapping("HarSbDisc", "HarSbDisc"), New System.Data.Common.DataColumnMapping("HarSbDiscRp", "HarSbDiscRp"), New System.Data.Common.DataColumnMapping("TotDPP", "TotDPP"), New System.Data.Common.DataColumnMapping("TotPPn", "TotPPn"), New System.Data.Common.DataColumnMapping("HarAkhir", "HarAkhir"), New System.Data.Common.DataColumnMapping("TotPiut", "TotPiut"), New System.Data.Common.DataColumnMapping("TotPiutRp", "TotPiutRp"), New System.Data.Common.DataColumnMapping("DocEx", "DocEx"), New System.Data.Common.DataColumnMapping("TglDocEx", "TglDocEx"), New System.Data.Common.DataColumnMapping("BL", "BL"), New System.Data.Common.DataColumnMapping("TglBL", "TglBL"), New System.Data.Common.DataColumnMapping("LC", "LC")})})
@@ -61,21 +76,35 @@ Public Class XRBukuPenj
         Me.GroupHeader2.GroupFields.AddRange(New DevExpress.XtraReports.UI.GroupField() {New DevExpress.XtraReports.UI.GroupField("Kode", DevExpress.XtraReports.UI.XRColumnSortOrder.Ascending)})
 
         Me.GroupHeader1.Controls.AddRange(New DevExpress.XtraReports.UI.XRControl() {Me.LBNo, Me.LBTgl, Me.LBNoFP, Me.LBCust, Me.LBNPWP})
-        Me.GroupHeader1.GroupFields.AddRange(New DevExpress.XtraReports.UI.GroupField() {New DevExpress.XtraReports.UI.GroupField("JualID", DevExpress.XtraReports.UI.XRColumnSortOrder.Ascending)})
+        'Me.GroupHeader1.GroupFields.AddRange(New DevExpress.XtraReports.UI.GroupField() {New DevExpress.XtraReports.UI.GroupField("LBTgl", DevExpress.XtraReports.UI.XRColumnSortOrder.Ascending)})
+
+        '       Me.GroupHeader1.GroupFields.AddRange(New DevExpress.XtraReports.UI.GroupField() {
+        '    New DevExpress.XtraReports.UI.GroupField("NoPajak", DevExpress.XtraReports.UI.XRColumnSortOrder.Ascending)
+        '})
+
+        Me.GroupHeader1.GroupFields.Clear()
+
+       Me.GroupHeader1.GroupFields.Add(
+     New DevExpress.XtraReports.UI.GroupField(
+         "UrutGrup",
+         DevExpress.XtraReports.UI.XRColumnSortOrder.Ascending
+     )
+ )
 
         Me.LBKode.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Kode")})
-        Me.LBTgl.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Tanggal", "{0:dd}")})
-        Me.LBNoFP.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.JualID")})
+        Me.LBTgl.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Tanggal", "{0:dd/MM}")})
+        Me.LBNoFP.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.NoPajak")})
         Me.LBCust.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Cust")})
-        Me.LBCust2.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Cust")})
+
         Me.LBNPWP.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.NPWP")})
-        Me.LBBJ.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.ArtName")})
-        Me.LbTgl2.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Tanggal", "{0:dd}")})
+        'Me.LBBJ.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.ArtName")})
+
+
 
         If Gol <> "Lain-Lain" Then
             Me.LBQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n0}")})
         Else
-            Me.LBQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n2}")})
+            Me.LBQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n0}")})
         End If
 
         Me.LBSat.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Sat")})
@@ -120,8 +149,8 @@ Public Class XRBukuPenj
             Me.LBRFQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n0}")})
             SumQty.FormatString = "{0:n0}"
         Else
-            Me.LBRFQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n2}")})
-            SumQty.FormatString = "{0:n2}"
+            Me.LBRFQty.DataBindings.AddRange(New DevExpress.XtraReports.UI.XRBinding() {New DevExpress.XtraReports.UI.XRBinding("Text", Nothing, "BukuPenj.Qty", "{0:n0}")})
+            SumQty.FormatString = "{0:n0}"
         End If
 
         SumQty.Running = DevExpress.XtraReports.UI.SummaryRunning.Report
